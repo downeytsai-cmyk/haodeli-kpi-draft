@@ -793,6 +793,148 @@ body{-webkit-text-size-adjust:100%;line-height:1.5;overflow-wrap:anywhere}
  #app #identitySwitch{max-width:52vw}
 }
 @media print{#pageList{display:none!important}#main table{page-break-inside:auto}#main tr{break-inside:avoid}}
+
+:root{--green:#106b59;--green-d:#115344;--mint:#ecf7f2;--mint-2:#c9e3d9;--yellow:#f4c872;--ink:#16352f;--text:#264840;--muted:#526e69;--line:#d3e3dd;--bg:#f1f6f4;--ok:#137055;--warn:#965406;--bad:#b8332e;--radius:16px}
+@layer typography{
+ html #login .login-hero h1{font-size:clamp(26pt,3vw,38pt)!important;line-height:1.35}
+ html #app .page-head h1{font-size:clamp(19pt,2vw,24pt)!important}
+ html #app [data-late]>b,html #app .personal b{font-size:clamp(22pt,2.6vw,29pt)!important;line-height:1.32}
+ html #app .workTitle h2,html #login .sec-title .zh{font-size:19pt!important}
+ html #app .taskLine strong{font-size:17pt!important}
+}
+html body,html #app,html #login{background:#f1f6f4;color:var(--ink)}
+#app .strip{background:#123f38}#app .strip-in{justify-content:space-between;gap:10px;min-height:54px;padding:7px 22px}
+#app #sync{display:flex;align-items:center;gap:10px;color:#ebfaf4;background:none;padding:0;font-weight:500}
+#sync::before{content:"";width:10px;height:10px;background:#94e7bd;border-radius:100%;box-shadow:0 0 0 4px #76deaa23;flex-shrink:0}
+#app #sync.warnSync{color:#ffdc91}#sync.warnSync::before{background:#fbb54b}
+#app .strip-user select{background:#ffffff13;color:white;border:1px solid #ffffff50;padding:4px 10px;border-radius:9px;max-width:290px}#app .strip-user :is(option,optgroup){color:#134037;background:white}
+#app .strip-user:has(select:not([style*="none"])) #userName,#app #roleTag{display:none}
+#app .strip-btn{border-radius:8px;color:#f4fff9;border:1px solid #ffffff54;padding:3px 12px;min-height:36px}
+#app .topbar{box-shadow:0 1px 0 #d7e7df,0 5px 18px #14393906}
+#nav a.on{background:#e3f2ed;color:#105744;border-radius:10px}#nav a:after{display:none}
+#nav a:hover{background:#f3f7f4;border-radius:10px}#nav .count{color:#6d3612;background:#ffe4b3}
+#quick a.on{background:#d7efe5}#quick a{color:#155345}
+#main .page-head{align-items:center;margin:0 0 19px}#main .page-head h1{margin:0}
+#main .dayHead{display:flex;align-items:center;gap:18px;flex-wrap:wrap}#main .dayHead span{color:#4b6861}
+#main .seg{background:#e2ebe7;border:0;padding:4px;gap:3px;border-radius:12px}
+#main .seg button{border:0;border-radius:9px;color:#476359;background:none;padding:7px 16px}
+#main .seg button.on{background:#fff;color:#115448;box-shadow:0 2px 4px #16453520}
+#main .btn{border-radius:10px;padding:9px 16px;line-height:1.4;font-weight:700}
+#main .btn:not(.ghost):not(.bad):not(.danger){background:#126454;border-color:#126454;color:#fff;box-shadow:0 2px 5px #123e3814}
+#main :is(input,select,textarea):not([type=checkbox],[type=radio],[type=file]){border-color:#b8ccc4;border-radius:10px;padding:9px 11px}
+#main :is(input,select,textarea):focus{border-color:#11866c;box-shadow:0 0 0 3px #12856326}
+#main :is(input,textarea).err{border-color:#c83728!important}#main .form-msg:empty{display:none}
+#main :is(.card,.mod,.workPanel,.tile),#login .login-card{border-radius:16px;background:white;border:1px solid #dce8e1;box-shadow:0 3px 12px #14393205}
+#main .card-head h2{color:var(--ink)}#main .card-head p{color:#506c65}
+#main .tbl th{background:#edf5f1;color:#385951}#main .tbl tr:hover td{background:#f5faf7}
+#main .sec-title .en,#main .page-head .eyebrow{display:none}
+#main .sec-title:before{background:#147964;border-radius:3px}
+.dayGrid{display:grid;grid-template-columns:1.12fr 1fr;gap:20px;margin-bottom:18px;align-items:stretch}
+.workPanel{min-width:0;padding:17px 22px}
+.workTitle,.daySummary,.taskLine,.todayClient{display:flex;align-items:center;gap:14px}
+.workTitle{justify-content:space-between;margin:0 0 8px;flex-wrap:wrap}
+.workTitle h2,.workPanel p{margin:0}.workTitle span,.daySummary{color:#537269}
+.workTitle a,.todayClient strong,.clearMsg{color:#0e6956;font-weight:700;text-decoration:none}
+#main .taskLine{flex-direction:row;gap:16px;border:0;border-top:1px solid #e5eee9;color:#183d35;min-height:56px;padding:8px 0;border-radius:0;text-decoration:none;align-items:center}
+#main .taskLine strong,.duePill{min-width:42px;padding:4px 9px;background:#e1f5eb;color:#125644;display:grid;place-items:center;border-radius:10px;font-weight:700}
+#main .taskLine.urgent strong,.dangerPill{background:#ffede7;color:#ae3825}
+#main .taskLine b{white-space:nowrap}
+#main .taskLine span{margin-left:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;word-break:normal;color:#526960}
+.taskLine i{font-style:normal;color:#3c6a60;margin-left:0}.taskLine:hover,.todayClient:hover{background:#f3faf6!important}
+#doneKinds summary{color:#59706a;padding:10px 0 0}
+.orderHero,#main .personal,#login .login-hero{position:relative;color:#fff;border:0;border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 96% -35%,#3f8f78 0,transparent 60%),linear-gradient(128deg,#123b36,#0e594f)}
+.orderHero{display:flex;flex-direction:column;padding:18px 24px;justify-content:center;min-width:0}
+.orderHero a{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;color:white;text-decoration:none}
+.orderHero a:hover b{color:#ffdd96}.orderHero a[data-late]{flex-direction:column;align-items:start}
+.orderHero a[data-late]>b{color:#ffe0a0;font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.orderHero em{font-style:normal;color:#fff;background:#ffffff1a;padding:4px 11px;border-radius:12px}
+.orderHero p{margin:2px 0 9px;color:#cfeae3}
+.orderHero [data-order]{padding:8px 0 3px;gap:3px 12px}.orderHero [data-order] i{width:100%;border-radius:6px;height:5px;background:linear-gradient(90deg,#9fe0c5 var(--share),#ffffff21 var(--share))}
+#main .crmRail{background:white;gap:10px 20px;border-radius:15px;border:1px solid var(--line);margin:0 0 18px;padding:14px 20px;color:#174d43}
+#main .crmRail:hover{border-color:#408671}.crmRail b{display:flex;align-items:center;gap:11px}
+.crmRail b:before{content:"";display:inline-block;width:10px;height:23px;border-radius:5px;background:#1c8e73}
+#main .personal{padding:22px 26px;margin-bottom:18px}
+#main .personal b{color:#ffe0a0}#main .personal span{color:#e8fff4}
+#main .personal .btn-row{display:flex;gap:14px;flex-wrap:wrap}
+#main .personal .btn-row a.btn:not(.ghost){color:#10463c;background:#ffda91;border-color:#ffda91}
+#main .personal a.btn.ghost{border-color:#dafff099;color:white;background:#ffffff10}
+.salesDay{margin-bottom:16px}
+.todayClient{color:#1b4139;text-decoration:none;padding:13px 0;border-top:1px solid #e0ede7}
+.todayClient>div{display:grid;flex:1;gap:4px}.todayClient div span{color:#506c64}
+.daySummary{background:#f3f8f6;flex-wrap:wrap;gap:4px;margin-top:7px;border-radius:10px;padding:9px 14px}
+.daySummary b{color:#10594c}
+.recentCats{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:15px 0}
+.recentCats button{background:#edf6f2;color:#155848;border:1px solid #cbe1d6;border-radius:11px;padding:8px 14px;cursor:pointer;font-weight:700}
+#main .recentCats button:hover{border-color:#137360;background:#ddf3e8}
+#main .crmStats button,.crmRow{border-color:#d5e5dd;border-radius:14px}
+#main .crmStats button.sel{background:#145848;color:#fff;border-color:#145848}
+#main .crmStats button.sel .hot{color:#ffd69b!important}
+#main .crmHint{margin:14px 0;color:#4e6962}
+#main .crmRow{margin:8px 0;padding:15px 18px}
+#main .crmRow:hover{border-color:#6dab92;background:#f3fbf6}
+#main .crmRow>span:first-child b{color:#0f6959}
+#main .crmDealRow p,.crmProfile p{margin:7px 0}
+#main .alert,.notice{border-radius:12px}
+#login .login-body{align-items:stretch;gap:24px;max-width:1380px;padding:26px 30px;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr)}
+#login .login-card{padding:22px 26px}
+#login .login-hero{padding:46px 38px 0;display:flex;flex-direction:column;gap:18px}
+#login .login-hero p,#login .login-hero h1{margin:0;color:#e4f9ef}
+#login .login-hero h1{color:white}#login .login-hero p{line-height:1.7}
+#login .previewActions{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 26px}
+#login .previewActions button{color:white;background:#ffffff0a;border:1px solid #9ad8c2;border-radius:12px;cursor:pointer;padding:13px 20px;font-weight:700}
+#login .previewActions button:first-child{background:#ffdc96;color:#16473c;border-color:#ffdc96}
+#login .city{display:block;width:calc(100% + 76px);margin:auto -38px 0}
+#login .login-card .notice{margin:10px 0;background:#eef6f3;color:#315b53;padding:10px 14px}
+#login .account-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#login .account-btn{padding:10px 14px;border-radius:12px}
+#login .account-btn span{color:#4b665d;line-height:1.4}
+#login .account-group{margin-top:16px}#login .account-btn[data-account=gm] span{color:white}
+#login .login-note{margin-top:12px;color:#44645b}
+#login .topbar{box-shadow:none;border-bottom:1px solid #dde8e2}
+#app .btn,#login button,#main .taskLine,#main .crmRow,.crmStats button,#nav a{transition:background-color .13s,border-color .13s,box-shadow .13s,transform .13s}
+#app .btn:hover,#login button:hover,.crmStats button:hover{box-shadow:0 3px 8px #143b3820;transform:translateY(-1px)}
+:is(button,a,input,select,textarea):focus-visible{outline:3px solid #299d82;outline-offset:3px}
+@media(max-width:1060px){
+ .dayGrid{grid-template-columns:1fr 1fr;gap:12px}
+ #main .taskLine{gap:9px}#login .account-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #app .strip-in{padding:6px 12px}#app .strip-user{gap:7px}
+}
+@media(max-width:960px){
+ #login .login-hero{display:none}#login .login-body{padding:14px}
+ .dayGrid{grid-template-columns:1fr}
+ #app .strip-in{flex-wrap:wrap;justify-content:center;gap:4px 14px}
+ #app .strip-user select{max-width:44vw}
+}
+@media(max-width:760px){
+ #app .strip-in{padding:5px 9px}
+ #app .strip-user{max-width:100%}
+ #app #sync{line-height:1.45;gap:7px}
+ #app #identitySwitch{min-height:39px;max-width:53vw;padding:4px 8px}
+ #app .strip-btn{min-height:39px}
+ #main .page-head{gap:9px;margin:0 0 12px}#main .dayHead{gap:6px 16px}
+ #main[data-view=dashboard] .period{display:flex;gap:6px;flex-wrap:wrap}
+ #main[data-view=dashboard] .seg button{padding:6px 8px}
+ #main[data-view=dashboard] .period select{width:auto;min-width:0;flex:1;padding:5px 4px}
+ #main .dayGrid{margin-bottom:12px}
+ .workPanel,.orderHero{padding:14px}
+ #main .taskLine{gap:8px;min-height:53px}#main .taskLine strong{min-width:34px;padding:3px 6px}
+ #main .taskLine span{max-width:40vw}
+ #main .orderHero [data-order]{gap:5px 8px}
+ #main .personal{padding:18px;margin-bottom:12px}#main .personal .btn-row{width:100%;gap:8px}#main .personal .btn-row a{flex:auto;text-align:center;padding:9px 5px}
+ .todayClient{display:grid;grid-template-columns:1fr auto;gap:10px}
+ .todayClient div{grid-row:1;grid-column:1/-1}.duePill{justify-self:start}
+ .daySummary{display:block;padding:10px}
+ #login .login-card{padding:17px 14px}#login .account-btn{padding:10px}
+ #main .crmRow{padding:13px}
+ #main .crmRail{padding:12px 14px}
+}
+.nextTools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.nextTools button{padding:8px 13px;min-height:46px;background:#e7f2ed;border:1px solid #c3dbd2;border-radius:12px;cursor:pointer;color:#165345}
+.nextTools button:hover{background:#d4ebe0}.returnClient{margin-bottom:12px}
+#main :is(.taskLine,.todayClient):focus-visible{outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.dayGrid,.crmRail,.salesDay,#sync{display:none!important}}
+
 </style>
 </head>
 <body>
@@ -2468,29 +2610,39 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       <header class="topbar"><div class="topbar-in"><span class="brand"><span class="logo-slot" data-logo></span><span class="sys-name">KPI 管理系統<br>個人化試行版</span></span></div></header>
       <div class="login-body">
         <section class="login-hero" aria-label="營運管理">
-          <p class="hero-eyebrow">豪得利科技　／　內勤 KPI 與電子簽核</p>
-          <blockquote id="heroQuote"><p>營運管理工作台</p></blockquote>
-          <p class="periodLabel">${K.TODAY}　｜　${K.weekLabel(K.CUR_WEEK)}</p>
-          <ul class="hero-points">
-            <li><b>日常紀錄</b><span>登錄缺失與客訴，週報自動帶入</span></li>
-            <li><b>週報審核</b><span>週五 18:00 前送出，主管審核</span></li>
-            <li><b>訂單追蹤</b><span>追查逾期金額、承辦人與回報日</span></li>
-          </ul>
+          <p class="hero-eyebrow">豪得利科技　／　CRM 與 KPI</p>
+          <h1>營運管理工作台</h1>
+          <p>從客戶跟進到出貨簽核，<br>一起掌握今天的工作。</p>
+          <div class="previewActions"><button data-preview="gm">看主管總覽 ↗</button><button data-preview="E05">體驗業務操作 ↗</button></div>
+          <svg viewBox="0 0 600 282" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" class="city">
+<defs><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffd69b"/><stop offset="1" stop-color="#f3ad68"/></linearGradient><pattern id="glass" width="24" height="18" patternUnits="userSpaceOnUse"><path d="M4 4h14v8H4z" fill="#c8f1dc" opacity=".57"/></pattern></defs>
+<circle cx="443" cy="102" r="70" fill="url(#sun)"/>
+<g stroke="#a8d0bd" stroke-width="1.7" opacity=".8"><path d="M12 78H141l21-21h120l23 23h79M0 99h110l42 42h120l42-42h59M501 55h40l23-23h36M503 74h50l24-24h23"/><circle cx="139" cy="78" r="5"/><circle cx="282" cy="57" r="5"/><circle cx="110" cy="99" r="5"/></g>
+<path fill="#429480" d="M0 175L116 123l75 48 91-48 58 23 57-35 39 22 90-40 74 34v155H0z"/>
+<g fill="#216e64"><path d="M0 156h70v-42h42v77h47V97h33v72h26v-33h60v146H0zm360 126V133h21V88h42v60h88v-42h51v23h38v153z"/></g>
+<path d="M3 183h85v-56h15v56h75v-64h23v67h115v96H3z" fill="#69b49d"/>
+<path d="M-5 207l79-37v34l76-34v34l75-34v112H-5z" fill="#bae2c8"/>
+<path d="M20 229h184v34H20z" fill="#245b55"/><path d="M28 236h167v20H28z" fill="url(#glass)"/>
+<path d="M219 282V148l93-39 82 34v139" fill="#173f40"/><path d="M219 282V148l93-39v173" fill="#8bceb4"/><path d="M237 159l60-25v131h-60z" fill="#276256"/>
+<path d="M244 164l46-20v115h-46zM324 141l58 19v110h-58z" fill="url(#glass)"/>
+<path d="M375 282v-99l63-24 162 41v82z" fill="#75b49c"/><path d="M438 282V159l162 41v82z" fill="#164c48"/><path d="M451 184l141 34v44H451z" fill="url(#glass)"/>
+<g stroke="#e0f2d6" stroke-width="4"><path d="M601 271H383l-32-32h-56l-32-32H140"/><circle cx="139" cy="207" r="7"/><path d="M0 276h143l19-19h62l19-19h25"/><circle cx="269" cy="238" r="6"/></g></svg>
+
         </section>
         ${ONLINE ? onlineCard() : `<section class="login-card">
       <div class="sec-title"><span class="zh">選擇示範角色</span></div>
-      <p class="notice">操作只會儲存在這個瀏覽器，請勿輸入真實資料。</p>
+      <p class="notice">僅供示範，資料只存在本機瀏覽器。</p>
           <h3 class="account-group">管理身分</h3>
           <div class="account-grid">
-            <button type="button" class="account-btn" data-account="gm"><b>Shih</b><span>主管總覽・最高核准</span></button>
-            <button type="button" class="account-btn" data-account="admin"><b>JIM</b><span>協理・審核與 KPI 規則</span></button>
-            <button type="button" class="account-btn" data-account="data"><b>JERRY</b><span>副理・資料管理</span></button>
+            <button type="button" class="account-btn" data-account="gm"><b>Shih</b><span>最高核准</span></button>
+            <button type="button" class="account-btn" data-account="admin"><b>JIM</b><span>協理・審核</span></button>
+            <button type="button" class="account-btn" data-account="data"><b>JERRY</b><span>副理・資料</span></button>
           </div>
           <h3 class="account-group">員工身分</h3>
           <div class="account-grid">
             ${db().employees.filter(e => e.active).map(e => `<button type="button" class="account-btn" data-account="${e.id}"><b>${esc(e.name)}</b><span>${esc(e.role)}</span></button>`).join('')}
           </div>
-          <p class="login-note">示範時可從頁首切換角色。週報由其他主管核准。</p>
+          <p class="login-note">可從頁首切換角色。請勿輸入真實資料。</p>
         </section>`}
       </div>
       <footer class="foot"><div class="foot-in"><span>© 豪得利科技有限公司・KPI 管理系統</span><span>${ONLINE ? '雲端版・資料存於 Firebase' : '公開示範・今天 ' + K.TODAY.replace(/-/g, '/')}</span></div></footer>`;
@@ -2501,11 +2653,12 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     const enter = acc => {
       guard = null;
       ui.session = acc; saveSession(acc);
-      ui.crm=null;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
+      ui.crm=null;ui.backToClient=false;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
       Object.assign(ui, { bpmTab: 'todo', bpmOpen: null, bpmNew: null, bpmEdit: null, bpmPrefill: null });
       try { safeReplaceState(null, '', '#/' + NAV[role()][0][0]); } catch (e) { /* 預覽環境可能不允許改網址，仍直接顯示內頁 */ }
       render();
     };
+    $$('[data-preview]', L).forEach(b=>b.onclick=()=>enter(b.dataset.preview));
     $$('[data-account]', L).forEach(b => b.onclick = () => enter(b.dataset.account));
 
   }
@@ -2597,7 +2750,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       const acc = prof.role === 'user' ? prof.app_id : prof.role;
       if (prof.app_id && !(K.emp(prof.app_id) && K.emp(prof.app_id).active)) return fail('人員主檔找不到這個帳號對應的人員，或已停用，請洽 Shih（管理者）');
       ui.session = acc; ui.authMode = 'login';
-      ui.crm=null;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
+      ui.crm=null;ui.backToClient=false;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
       Object.assign(ui, { bpmTab: 'todo', bpmOpen: null, bpmNew: null, bpmEdit: null, bpmPrefill: null });
       lastLoad = Date.now();
       if (!/^#\/\w+$/.test(location.hash)) safeReplaceState(null, '', location.pathname + location.search + '#/' + NAV[role()][0][0]);
@@ -2647,16 +2800,17 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       switcher.onchange = () => {
         if (!canLeave()) { switcher.value = ui.session; return; }
         guard = null; ui.session = switcher.value; saveSession(ui.session);
-        ui.crm=null;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
+        ui.crm=null;ui.backToClient=false;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
         Object.assign(ui, { bpmTab: 'todo', bpmOpen: null, bpmNew: null, bpmEdit: null, bpmPrefill: null });
         safeReplaceState(null, '', '#/' + NAV[role()][0][0]);
         render();
       };
     }
-    const pending = Object.values(db().reports).filter(r => r.status === 'submitted').length;
+    const pending = Object.values(db().reports).filter(r => r.status === 'submitted'&&r.empId!==Policy.person(ui.session)).length;
     const myTodo = BPM.pendingFor(ui.session).length;
     const navA = ([id, label]) => `<a href="#/${id}" class="${id === v ? 'on' : ''}${SYS_NAV.has(id) ? ' sys' : ''}" ${SYS_NAV.has(id) ? `title="${label}" aria-label="${label}"` : ''}>${navIcon(id)}<span>${label}</span>${id === 'approve' && pending ? `<b class="count">${pending}</b>` : ''}${id === 'bpm' && myTodo ? `<b class="count">${myTodo}</b>` : ''}</a>`;
     const mainNav = NAV[role()].filter(n => !SYS_NAV.has(n[0])), sysNav = NAV[role()].filter(n => SYS_NAV.has(n[0]));
+    $('#app .strip-in').prepend($('#sync'));
     $('#nav').innerHTML = mainNav.map(navA).join('') + (sysNav.length ? `<span class="nav-sys" aria-label="系統設定">${sysNav.map(navA).join('')}</span>` : '');
     const allPages=$('#pageList')||document.createElement('select');allPages.id='pageList';allPages.setAttribute('aria-label','前往功能頁');allPages.innerHTML=NAV[role()].map(([id,name])=>'<option value="'+id+'">'+name+'</option>').join('');allPages.value=v;allPages.onchange=()=>{location.hash='#/'+allPages.value};$('#nav').before(allPages);
     $('#quick').innerHTML = QUICK[role()].map(([id, label]) => `<a href="#/${id}" class="${id === v ? 'on' : ''}">${navIcon(id)}<span>${label}</span></a>`).join('');
@@ -2688,7 +2842,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     const views = { crm:crmPage, stock: viewStock, bpm: viewBpm, home: viewHome, dashboard: viewDashboard, review: viewReview, approve: viewApprove, logs: viewLogs, rules: viewRules, people: viewPeople, data: viewData, weekly: viewWeekly };
     const main = $('#main');
     main.innerHTML = views[v]();
-    enrich(main,v);
+    enrich(main,v);bindDay(main,v);
     if(v==='crm')bindCRM(main);
     if(v==='bpm'&&$('#bpmForm [data-fk=orderNo]'))creditHint(main);
     const mount = mounts[v];
@@ -2819,18 +2973,19 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     const w = ui.homeWeek;
     const cur = K.getR(e.id, K.CUR_WEEK);
     const STATUS = { draft: '草稿未送出', submitted: '已送出・待審核', approved: '已核准', returned: '被退回・請修改' };
-    const h = new Date().getHours();
+    const h = Number(K.nowStamp().slice(11,13));
     const greet = h < 11 ? '早安' : h < 18 ? '午安' : '晚安';
     const q = quote();
     const ls = K.logStats(e.id, [K.CUR_WEEK]);
     const head = `
       <header class="page-head">
-        <div><p class="eyebrow">MY DASHBOARD・我的首頁</p><h1>${greet}，${esc(e.name)}</h1><p class="head-quote">「${esc(q.t)}」</p></div>
+        <h1>${greet}，${esc(e.name)}</h1><span class="muted">本週缺失 ${ls.miss} 件　客訴 ${ls.complaint} 件</span>
       </header>
-      <section class="status-bar">
-        <div><span class="muted">本週 ${K.weekLabel(K.CUR_WEEK)}</span><b>週報：${!K.firstSubmit(cur)&&K.passed(K.CUR_WEEK)?'已逾期，請立即補交':cur?STATUS[cur.status]:'尚未填寫'}</b><span class="muted">截止 ${K.deadline(K.CUR_WEEK).replace('T', ' ')}・本週已記錄缺失 ${ls.miss} 件、客訴 ${ls.complaint} 件</span></div>
-        <div class="btn-row"><a class="btn ghost" href="#/logs">＋ 記一筆</a><a class="btn" href="#/weekly" data-thisweek>填寫本週週報</a></div>
+      <section class="status-bar personal">
+       <div><span>${K.weekLabel(K.CUR_WEEK)}　週報</span><b>${!K.firstSubmit(cur)&&K.passed(K.CUR_WEEK)?'已逾期，請立即補交':cur?STATUS[cur.status]:'尚未填寫'}</b><span>週五 ${K.deadline(K.CUR_WEEK).slice(5,10).replace('-','/')} 18:00 截止</span></div>
+       <div class="btn-row"><a class="btn" href="#/logs">＋ 記一筆</a><a class="btn ghost" href="#/weekly" data-thisweek>${K.counted(cur)?'查看週報':cur?'繼續填寫':'填寫週報'} ›</a></div>
       </section>
+      ${salesDay(e)}
       ${(() => { const td = window.BPM.pendingFor(e.id), rt = db().forms.filter(f => f.applicant === e.id && f.status === 'returned');
         return (td.length ? `<a class="alert" href="#/bpm" data-btodo>有 <b>${td.length}</b> 張電子表單等你簽核（${td.map(f => window.BPM.TPL[f.type].name).join('、')}）→</a>` : '') +
           (rt.length ? `<a class="alert bad" href="#/bpm" data-bmine>你有 ${rt.length} 張申請被退回，請修改後重新送出 →</a>` : ''); })()}
@@ -2942,7 +3097,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     const tVol = sums.reduce((a, x) => a + x.s.vol, 0);
     const tPts = sums.reduce((a, x) => a + x.s.pts, 0);
     const exp = sums.reduce((a, x) => a + x.s.expected, 0), sub = sums.reduce((a, x) => a + x.s.submitted, 0);
-    const pending = Object.values(db().reports).filter(r => r.status === 'submitted');
+    const pending = Object.values(db().reports).filter(r => r.status === 'submitted'&&r.empId!==Policy.person(ui.session));
     const missing = [];
     for (const e of emps) for (const w of weeks) { const r = K.getR(e.id, w); if (K.eligible(e,w) && K.passed(w) && !K.counted(r) && !K.firstSubmit(r)) missing.push({ e, w }); }
     const imps = K.improvements();
@@ -2969,11 +3124,11 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     }
     return `
       <header class="page-head">
-      <div><p class="eyebrow">主管總覽　｜　績效期間</p><h1>${pLabel()}</h1></div>
+      <div class="dayHead"><h1>主管總覽</h1><span>${K.TODAY.replaceAll("-", "/")}　週${"日一二三四五六"[new Date(K.TODAY).getUTCDay()]}</span></div>
         ${periodPicker()}
       </header>
-      ${attention()}${crmRail()}      <section class="todo" aria-label="待辦事項">${todo.map(t => `<a class="todo-item ${t.n ? (t.bad ? 'is-bad' : 'is-on') : 'is-zero'}" href="${t.href || '#'}" ${t.jump ? `data-jump="${t.jump}"` : ''} ${t.btodo ? 'data-btodo' : ''}><strong class="num">${t.n}</strong><b>${t.label}</b><span>${esc(t.sub)}</span></a>`).join('')}</section>
-      <div class="sec-row"><div class="sec-title"><span class="zh">營運追蹤</span></div><span class="muted small">績效依選期，簽核與改善為目前狀態，庫存依最新月報</span></div>
+      ${teamToday(todo)}${crmRail()}
+      <div class="sec-row"><div class="sec-title"><span class="zh">營運追蹤</span></div><span class="muted">${pLabel()} 績效 · 簽核與改善依目前狀態</span></div>
       <section class="mods">
         ${modPanel('review', '績效 KPI', '績效檢核表', [
           { k: '團隊綜合達成率', href:'#/dashboard',jump:'staff',v: precise(avg), s: LIGHT[K.lightOf(avg)], cls: 'l-' + K.lightOf(avg) },
@@ -3465,7 +3620,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     const weekOpts = ['<option value="all">全部週次</option>'];
     for (let w = K.CUR_WEEK; w >= 1; w--) weekOpts.push(`<option value="${w}" ${String(w) === String(ui.logWeek) ? 'selected' : ''}>${K.weekLabel(w)}</option>`);
     return `
-      <header class="page-head"><div><p class="eyebrow">日常紀錄</p><h1>發生當下，花 10 秒記一筆</h1></div></header>
+      <header class="page-head"><div><p class="eyebrow">日常紀錄</p><h1>記錄工作與異常</h1></div></header>
       <section class="card">
         <div class="card-head row"><div><h2>${editing ? '修改紀錄' : '新增紀錄'}</h2><p>${editing ? `修改 ${esc(ed.date)} 的「${esc(ed.cat)}」${needReason ? '；這一週的週報已送出，修改需寫更正原因並會留下紀錄' : ''}` : '錯誤、延遲、客訴，或處理完一件異常／詢價時登錄。週報會自動帶入。'}</p></div>
           ${editing ? '<button type="button" class="btn ghost sm" id="logCancel">取消修改</button>' : ''}</div>
@@ -3868,7 +4023,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     bpm(root) {
       revokeAtt(); hydrate(root);
       const go = patch => { Object.assign(ui, patch); render(); };
-      $$('[data-btab]', root).forEach(b => b.onclick = () => go({ bpmTab: b.dataset.btab, bpmOpen: null, bpmNew: null, bpmEdit: null, bpmPrefill: null }));
+      $$('[data-btab]', root).forEach(b => b.onclick = () => go({ backToClient:false,bpmTab: b.dataset.btab, bpmOpen: null, bpmNew: null, bpmEdit: null, bpmPrefill: null }));
       $$('[data-fopen]', root).forEach(b => b.onclick = () => go({ bpmOpen: b.dataset.fopen }));
       $$('[data-fnew]', root).forEach(b => b.onclick = () => go({ bpmNew: b.dataset.fnew, bpmPrefill: null }));
       const back = $('#bpmBack', root); if (back) back.onclick = () => go({ bpmOpen: null });
@@ -4310,14 +4465,6 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
      b.lastElementChild.onclick=()=>location.reload()
     }
   };
-  function attention(){
-    const m=latest(),s=ST().snaps?.[m],list=lateOrders(m),rt=Object.values(db().reports).filter(x=>x.status==='returned');
-    return `<section class="ops"><div><small>逾期未交訂單 · ${m||'未登錄'}</small>
-    <a href="#/stock" data-late><b>${s?money(s.overdueAmt):'—'}</b>　${s?.overdueCnt??'—'} 筆 ›</a>
-    <small>${s?'月報登錄 '+esc(s.at?.replace('T',' ')||'時間待確認'):'請由庫存管理登錄月報'}</small></div>
-    <div><small>優先追蹤 · 依金額排序</small>${list.filter(o=>o.status!=='已結案').slice(0,3).map(o=>`<a href="#/stock" data-order="${esc(o.id)}">${esc(o.customer)} · ${esc(K.emp(o.owner)?.name)}　${money(o.amount)} ›</a>`).join('')||'尚無未結案明細'}</div>
-    <div><small>目前待補 · 跨期</small><a href="#/approve"><b>${rt.length}</b> 份退回週報</a><small>${rt.slice(0,3).map(r=>esc(K.emp(r.empId)?.name)+' W'+r.week).join('、')||'沒有待補件'}</small></div></section>`
-  }
   function quality(sums){
    return `<details class="card" id="quality"><summary>缺失與客訴來源　即時缺失 ${sums.reduce((n,x)=>n+x.s.rawMiss,0)} 件，尚未配對 ${sums.reduce((n,x)=>n+x.s.rawMiss-x.s.miss,0)} 件</summary>
    <p>涵蓋 ${sums.filter(x=>x.s.matched.length).length} 人、${sums.reduce((n,x)=>n+x.s.matched.length,0)} 人週。各職別分母不同，合併率只供觀察。重審中沿用上次核准內容。計算僅納入同人、同週、已送出且有處理量的紀錄。未配對的異常仍列在下方。</p>
@@ -4546,14 +4693,14 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
    ${crmInput('nextDate','下次跟進日',x.nextDate||K.TODAY,'date')}
    ${crmInput('nextAction','下一步',x.nextAction)}
    ${crmInput('reason','未成交原因',x.reason)}
-   <p>洽談中請排定下一步。成交須有 PO、金額和品項，未成交請填原因。結案後保留原紀錄。</p>
+   <p>成交後可直接帶入出貨申請。結案後保留原紀錄。</p>
    ${crmActions('儲存商機')}</form>`
   }
   function crmHistory(c,items){
    const logs=db().activities.filter(a=>a.clientId===c.id).reverse().sort((a,b)=>b.at.localeCompare(a.at));
    return `<section class="card"><h2>聯絡紀錄 · ${logs.length}</h2>${c.active?`<form class="crmForm" id="crmContact">
     ${crmSelect('kind','聯絡方式',['電話','拜訪','Email','LINE','會議','其他'])}
-    <label>關聯商機<select name="dealId"><option value="">一般聯繫</option>${items.filter(Policy.openDeal).map(x=>`<option value="${esc(x.id)}">${esc(x.title)}</option>`).join('')}</select></label>
+    <label>關聯商機（安排跟進時選擇）<select name="dealId"><option value="">一般聯繫，僅記錄本次</option>${items.filter(Policy.openDeal).map(x=>`<option value="${esc(x.id)}">${esc(x.title)}</option>`).join('')}</select></label>
     <label class="wide">聯絡結果 *<textarea required name="summary" rows="2" maxlength="1500" placeholder="客戶回覆、報價或待確認事項"></textarea></label>
     ${crmInput('nextDate','下次聯絡日','','date') }${crmInput('nextAction','下一步')}
     <div class="actions"><span class="crmError" role="alert"></span><button type="submit" class="btn">記錄聯絡</button></div></form>`:''}
@@ -4647,7 +4794,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       const x=db().deals.find(x=>x.id===b.dataset.crmship);
       const v={customer:c.name,orderNo:x.po,shipType:'一般出貨',items:x.items,amount:x.amount};
       v.credit=Policy.creditOf(db(),c,v)?.status||'';
-      Object.assign(ui,{bpmNew:'ship',bpmOpen:null,bpmEdit:null,bpmTab:'new',bpmPrefill:v});
+      Object.assign(ui,{backToClient:true,bpmNew:'ship',bpmOpen:null,bpmEdit:null,bpmTab:'new',bpmPrefill:v});
       location.hash='#/bpm'
     });
     on('[data-crmopen]',b=>{Object.assign(ui,{bpmNew:null,bpmEdit:null,bpmTab:'mine',bpmOpen:b.dataset.crmopen});location.hash='#/bpm'});
@@ -4658,6 +4805,41 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
        $$('[data-terms]').forEach(b=>b.hidden=!b.dataset.terms.includes(Policy.norm(s.query)));
        $('#crmNone').hidden=!!$('[data-terms]:not([hidden])')
      };$('#crmQuery').oninput=filter;filter()
+    }
+    const dealForm=$('#crmDeal'),contact=$('#crmContact');
+    if(dealForm){
+      const phase=dealForm.elements.namedItem('phase');
+      const reflect=changed=>{
+        const won=phase.value==='已成交',lost=phase.value==='未成交';
+        for(const key of ['nextDate','nextAction','reason','po','items']){
+          const field=dealForm.elements.namedItem(key);
+          field.closest('label').hidden=key==='reason'?!lost:key.startsWith('next')?won||lost:lost;
+          field.required=key.startsWith('next')?!won&&!lost:key==='reason'?lost:won
+        }
+        if(changed&&(won||lost)){
+          const close=dealForm.elements.namedItem('closeDate');if(!close.value||close.value>K.TODAY)close.value=K.TODAY
+        }
+      };
+      reflect(false);phase.onchange=()=>reflect(true)
+    }
+    if(contact){
+      const select=contact.elements.namedItem('dealId'),buttons=document.createElement('div');
+      buttons.className='nextTools wide';buttons.innerHTML='<span>安排下次聯繫</span><button type="button" data-after="1">明天</button><button type="button" data-after="3">三天後</button><button type="button" data-after="7">一週後</button>';
+      contact.querySelector('.actions').before(buttons);
+      const selection=()=>{
+        const linked=!!select.value;
+        for(const key of ['nextAction','nextDate']){
+          const control=contact.elements.namedItem(key);
+          control.closest('label').hidden=!linked;control.required=linked;
+          if(!linked)control.value=''
+        }
+        buttons.hidden=!linked;
+      };
+      select.onchange=selection;selection();
+      for(const b of $$('[data-after]',buttons))b.onclick=()=>{
+        contact.elements.namedItem('nextDate').value=K.iso(Date.parse(K.TODAY)+Number(b.dataset.after)*86400000);
+        contact.elements.namedItem('nextAction').focus();dirty=true
+      }
     }
     for(const f of $$('form.crmForm',root)){
      f.oninput=()=>dirty=true;
@@ -4688,7 +4870,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       const msg=Policy.checkSale(table,v,old,d,actor,K.TODAY);if(msg)return fail(msg);
       if(old)Object.assign(old,v);else d[table].push(v);
       if(update)Object.assign(d.deals.find(x=>x.id===update.id),update);
-      await save('已儲存'+(table==='clients'?'客戶':table==='deals'?'商機':'聯絡紀錄'),{client:table==='clients'?v.id:s.client,form:false,owner:'',deal:''})
+      await save('已儲存'+(table==='clients'?'客戶':table==='deals'?'商機':'聯絡紀錄'),{client:table==='clients'?v.id:s.client,form:false,owner:table==='clients'&&s.owner&&s.owner!==v.owner?'':s.owner,deal:''})
      }
     }
     if($('#crmFile')){
@@ -4721,6 +4903,70 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       notice.textContent=info?'主檔建議「'+info.status+'」 · '+c.source+'（'+c.asOf+'） · 額度 '+money(c.limit)+' · 應收 '+money(c.balance)+' · 簽核中 '+money(info.pending)+' · 逾期 '+money(c.overdue):'未核對信用資料。請向主管確認，正式工作區須先建檔及完成當日對帳。';
     };
     f.addEventListener('input',check);check()
+  }
+
+
+  function teamToday(todo){
+   const m=latest(),stock=ST().snaps?.[m],list=lateOrders(m).filter(o=>o.status!=='已結案').slice(0,3);
+   const returned=Object.values(db().reports).filter(r=>r.status==='returned');
+   const {late,today}=crmData(true);
+   const rows=todo.concat([{label:'逾期跟進',sub:late.length?'查看客戶':'商機',n:late.length,bad:true,crm:'late',href:'#/crm'},{label:'今天聯絡',sub:'到期商機',n:today.length,crm:'today',href:'#/crm'}]);
+   if(role()!=='data')rows.push({label:'退回待補',sub:'週報',n:returned.length,href:'#/approve',recheck:true});
+   const action=t=>`<a href="${t.href||'#'}" class="todo-item taskLine ${t.bad&&t.n?'urgent':''}" ${t.jump?'data-jump="'+t.jump+'"':''} ${t.btodo?'data-btodo':''} ${t.crm?'data-crmlink="'+t.crm+'"':''} ${t.recheck?'data-recheck':''}>
+    <strong>${t.n}</strong><b>${t.label}</b><span>${esc(t.sub)}</span><i>›</i></a>`;
+   const active=rows.filter(t=>t.n).sort((a,b)=>Number(!!b.bad)-Number(!!a.bad)||b.n-a.n),idle=rows.filter(t=>!t.n);
+   return `<div class="dayGrid">
+     <section class="workPanel"><div class="workTitle"><h2>優先處理</h2><span>${active.length?'共 '+active.length+' 類':'已處理完畢'}</span></div>
+     ${active.map(action).join('')||'<p class="clearMsg">目前沒有待處理事項</p>'}
+     ${idle.length?`<details id="doneKinds"><summary>其餘 ${idle.length} 類無待辦</summary>${idle.map(action).join('')}</details>`:''}</section>
+     <section class="orderHero">
+       <a href="#/stock" data-late><span>逾期未交訂單　${m||'尚無月報'}</span><b>${stock&&stock.overdueAmt!=null?money(stock.overdueAmt):'待登錄'} <em>${stock?.overdueCnt!=null?stock.overdueCnt+' 筆':''} ↗</em></b></a>
+       <p>${stock?'月報更新 '+esc(stock.at?.replace('T',' ')||'日期待確認'):'請至庫存管理登錄月報'}</p>
+       ${list.map(o=>`<a href="#/stock" data-order="${esc(o.id)}"><span>${esc(o.customer.replace('（示範）',''))} · ${esc(K.emp(o.owner)?.name)}</span><b>${money(o.amount)} ›</b><i style="--share:${Math.max(1,Math.round(o.amount/list[0].amount*100))}%"></i></a>`).join('')||'<p>沒有未結案的訂單明細</p>'}
+     </section>
+   </div>`
+  }
+  function salesDay(e){
+   const {byId,open}=crmData(true);
+   const today=open.filter(x=>x.nextDate<=K.TODAY).slice(0,4);
+   const next=today.length?today:open.slice(0,1);
+   const actions=db().activities.filter(x=>x.by===e.id&&x.at.startsWith(K.TODAY));
+   const logs=db().logs.filter(x=>x.empId===e.id&&x.date===K.TODAY);
+   return `<section class="workPanel salesDay"><div class="workTitle"><h2>${today.length?'待聯絡客戶':'接下來的聯絡安排'}</h2><a href="#/crm" data-crmlink="open">全部商機 ›</a></div>
+    ${next.map(x=>{const c=byId.get(x.clientId);return `<a class="todayClient" href="#/crm" data-touchclient="${esc(c.id)}" data-touchdeal="${esc(x.id)}">
+     <span class="duePill ${x.nextDate<K.TODAY?'dangerPill':''}">${x.nextDate===K.TODAY?'今天':x.nextDate<K.TODAY?'逾 '+(Date.parse(K.TODAY)-Date.parse(x.nextDate))/86400000+' 天':x.nextDate.slice(5)}</span>
+     <div><b>${esc(c.name)} · ${esc(c.contact)}</b><span>${esc(x.title)}　${esc(x.nextAction)}</span></div><strong>記錄聯絡 ›</strong>
+    </a>`}).join('')||'<p>目前沒有排定的聯絡。<a href="#/crm">建立客戶或新增商機 ›</a></p>'}
+    <div class="daySummary">今天已記錄　聯絡 <b>${actions.length}</b> 次　日常 <b>${logs.length}</b> 筆</div>
+   </section>`
+  }
+  function bindDay(root,v){
+   for(const a of $$('[data-crmlink],[data-touchclient],.crmRail',root))a.addEventListener('click',()=>{
+     ui.crm=null;Object.assign(crmState(),{focus:a.dataset.crmlink||'all',client:a.dataset.touchclient||'',link:a.dataset.touchdeal||''})
+   });
+   for(const a of $$('[data-recheck]',root))a.onclick=()=>ui.showReturned=true;
+   if(v==='approve'&&ui.showReturned){const d=$('#searchReview')?.closest('details');if(d)d.open=true;ui.showReturned=false}
+   if(v==='crm'&&crmState().link){
+     const link=crmState().link;crmState().link='';
+     requestAnimationFrame(()=>{
+       const form=$('#crmContact');if(!form)return;
+       const field=$('[name=dealId]',form);field.value=link;field.dispatchEvent(new Event('change',{bubbles:true}));
+       form.scrollIntoView({block:'center'});$('[name=summary]',form).focus({preventScroll:true})
+     })
+   }
+   if(v==='bpm'&&ui.backToClient&&$('#bpmForm [data-fk=orderNo]')){
+    const a=document.createElement('a');a.className='btn ghost returnClient';a.href='#/crm';a.textContent='‹ 返回客戶與商機';root.prepend(a);
+   }
+   if(v==='logs'&&$('#logForm')&&!ui.logEditId){
+     const el=$('#lCat'),recent=[...new Set(db().logs.filter(l=>l.empId===(role()==='user'?ui.session:$('#lEmp').value)).sort((a,b)=>b.date.localeCompare(a.date)).map(l=>l.cat))].filter(x=>[...el.options].some(o=>o.value===x)).slice(0,3);
+     if(recent.length){
+       const tools=document.createElement('div');tools.className='recentCats';tools.innerHTML='<span>常用類別</span>'+recent.map(x=>`<button type="button" data-category="${esc(x)}">${esc(x)}</button>`).join('');
+       $('#logForm').before(tools);
+       for(const btn of $$('[data-category]',tools))btn.onclick=()=>{
+         el.value=btn.dataset.category;el.dispatchEvent(new Event('change',{bubbles:true}));el.dispatchEvent(new Event('input',{bubbles:true}));$('#lDesc').focus()
+       }
+     }
+   }
   }
 
 
