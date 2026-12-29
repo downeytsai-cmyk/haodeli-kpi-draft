@@ -1,14 +1,13 @@
 <!doctype html>
 <html lang="zh-Hant-TW">
-<head>
-<meta name="robots" content="noindex,nofollow">
+<head><meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KPI 管理系統（雲端版）｜豪得利科技</title>
+<title>KPI 管理系統｜豪得利科技</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23287A3B'/%3E%3Cpath d='M12 11h8v10h8V11h8v26h-8V27h-8v10h-8z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+
+
+
 <style>
 /* 豪得利品牌色：取自官網 acedelly.com */
 :root {
@@ -620,6 +619,57 @@ a.mc:hover { background: #FAFDFB; }
   .ag { grid-template-columns: 78px 1fr 70px 40px; font-size: 13px; }
   .quick a { font-size: 12px; }
 }
+
+#pageList{display:none}@media(max-width:760px){#pageList{display:block;position:absolute;right:12px;top:5px;max-width:47%;border-color:#bdd8c9;color:#134737;font-weight:600;padding:6px 10px;min-height:38px}.topbar .topbar-in{position:relative}.topbar .logo-slot{margin-right:auto}.ops a[data-order]{min-height:35px}.ops>div:last-child{gap:7px}#main .ord summary{font-size:15px;line-height:1.6}#nav a{min-height:44px}#main input,#main button,#main select{scroll-margin:146px 0 108px}}
+button.peek{display:none}@media(max-width:760px){button.peek{display:block}}[hidden]{display:none!important}
+#sync{font-size:13px;padding:6px 16px;line-height:1.45;text-align:center;background:#e5f3ef;color:#155646;font-weight:700}
+#sync.warnSync,#saveFailure{background:#fff0df;color:#982c10}
+#saveFailure{position:sticky;top:0;z-index:80;padding:14px}
+.strip-quote{display:none}.strip-in{justify-content:flex-end}.strip-user{max-width:100%}
+.ops{display:grid;grid-template-columns:1.1fr 1.45fr 1fr;background:#123e3b;color:#fff;border-radius:14px;margin:0 0 16px;overflow:hidden}
+.ops>div{padding:17px 20px;display:grid;align-content:start;gap:5px}.ops>div+div{border-left:1px solid #ffffff36}
+.ops small{color:#c2e7dc;font-size:13px}.ops b{display:inline-block;font-size:25px;color:#ffdc95}.ops a{color:#fff;font-size:14px;line-height:1.65;text-decoration:none}.ops a:hover{text-decoration:underline}
+section,details,[id]{scroll-margin-top:126px}
+summary{cursor:pointer;font-weight:700;color:#225e50;padding:11px 0}details+details,.approval{border-top:1px solid #d8e3df}
+.approval{padding:9px 0}.notice,#quality{background:#f0f7f8;color:#214f51;padding:14px;border-radius:10px;margin:12px 0}
+#orders h2{margin-bottom:10px}.ord summary{line-height:1.8}.ord .form-grid{padding:12px 0}
+#orders form{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));align-items:end;gap:12px}
+#orders label{display:grid;gap:5px}#orders :is(input,select),#bpmForm>select{width:100%;min-width:0}
+#bpmForm>select{margin-bottom:15px}.approval button{margin-left:10px}
+#main{min-width:0} .mod .mc:hover{background:#f1f8f5}
+@media(max-width:760px){
+.strip-user #userName{display:none}.strip-in{justify-content:center}.strip-user select{max-width:48vw}
+#main{padding:14px 12px 122px}.topbar .topbar-in{gap:4px}.topbar .logo-img{height:30px}
+.nav{scrollbar-width:thin}.tabs{flex-wrap:wrap!important;overflow:visible!important;gap:4px}
+.tabs button{min-height:42px;flex:1 1 95px;padding:6px!important;font-size:14px}
+.head-quote,.page-head .eyebrow{display:none}.page-head{margin-bottom:10px;gap:6px}
+.ops{grid-template-columns:1fr 1fr;margin-bottom:10px}.ops>div{gap:2px;padding:11px}.ops>div:first-child{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff35}
+.ops>div:nth-child(2){grid-column:1/-1}.ops>div:last-child{grid-column:1/-1;display:flex;align-items:center;gap:9px;padding-top:0}
+.ops a{font-size:13px}.ops b{font-size:19px}.ops small{font-size:12px}.ops>div+div{border:0}
+.todo{gap:7px!important}.todo .todo-item{padding:9px 12px;min-height:0}.todo .todo-item strong{font-size:20px}
+.stack table,.stack tbody,.stack tr{width:100%!important;display:block!important;min-width:0!important}
+.stack thead{display:none}.stack tr{padding:10px 0!important;border-bottom:2px solid #d0ded9}
+.stack tr td{border:0!important;display:grid!important;grid-template-columns:minmax(66px,30%) minmax(0,1fr);gap:2px 8px;padding:4px 0!important;text-align:left!important;white-space:normal!important;overflow-wrap:anywhere;width:auto!important;min-width:0!important;line-height:1.6}
+.stack tr td:before{content:attr(data-label);font-size:12px;color:#45665a;font-weight:600;grid-row:1}
+.stack tr td>*{grid-column:2}.stack td>*{max-width:100%!important;min-width:0!important}.stack input,.stack select{width:100%!important}
+.stack tr.folded td:nth-child(n+4):not(:last-of-type){display:none!important}
+.stack tr .peek{grid-column:2;font-size:13px;text-align:left;background:#eff8f4;color:#116050;border:0;border-radius:4px;padding:4px 8px;min-height:34px}
+.stack .btn-row,.stack .row-form{flex-wrap:wrap!important;gap:5px}.stack button{min-height:40px}
+.stack .row-form input{flex:1 1 100%}.stack tr td:empty{display:none!important}.stack tr td br{display:none}
+#main .actions.sticky,#wkForm .actions{position:static!important;margin-bottom:14px;padding-bottom:12px}
+#main .actions .btn,.quick a,button.btn{min-height:44px}
+#toast{bottom:88px!important}input,textarea,select{font-size:16px!important;max-width:100%}
+#main .card{padding:14px}#main .sec-title .en{display:none}
+#main .stack{overflow:visible}#app .quick{padding-bottom:env(safe-area-inset-bottom)}#orders form{grid-template-columns:1fr}
+}
+#login>.strip{display:none}#login .periodLabel{margin:20px 0;color:#316453;font-size:16px}
+#login [data-account=gm]{color:white;background:#154c41;border-color:#154c41}#login [data-account=gm] span{color:#dcf5e6}
+#login .account-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:9px}
+#login .account-grid:first-of-type{margin-top:10px}
+#login .account-btn{padding:10px;overflow-wrap:anywhere}
+#login .login-body{padding-block:26px}
+@media(max-width:760px){#login .login-hero{display:none}#login .login-body{padding:14px 12px}#login .login-card{padding:16px}#login .account-btn{padding:10px}}
+@media print{#sync,.quick{display:none}}
 </style>
 </head>
 <body>
@@ -627,7 +677,7 @@ a.mc:hover { background: #FAFDFB; }
 <div id="login" class="login" hidden></div>
 
 <!-- 系統主畫面 -->
-<div id="app" hidden>
+<div id="app" hidden><div id="sync" role="status"></div>
   <div class="strip">
     <div class="strip-in">
       <p class="strip-quote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l5 4V6L6 10zm13.5 2a4.5 4.5 0 00-2.5-4v8a4.5 4.5 0 002.5-4z"/></svg><span id="stripQuote"></span></p>
@@ -636,20 +686,170 @@ a.mc:hover { background: #FAFDFB; }
   </div>
   <header class="topbar">
     <div class="topbar-in">
-      <a class="brand" href="#/" aria-label="豪得利科技 KPI 管理系統個人化試行版">
+      <a class="brand" href="#/" aria-label="豪得利科技 KPI 管理系統營運管理">
         <span class="logo-slot" data-logo></span>
-        <span class="sys-name">KPI 管理系統<br>個人化試行版</span>
+        <span class="sys-name">KPI 管理系統<br>營運管理</span>
       </a>
       <nav id="nav" class="nav" aria-label="主選單"></nav>
     </div>
   </header>
   <main id="main" class="main"></main>
   <aside id="quick" class="quick" aria-label="快速功能"></aside>
-  <footer class="foot"><div class="foot-in"><span id="demoInfo"></span><span>個人化試行版：資料只存在這台裝置的瀏覽器</span></div></footer>
+  <footer class="foot"><div class="foot-in"><span id="demoInfo"></span><span>請依上方同步狀態確認儲存結果</span></div></footer>
 </div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script>if (!/[?&]demo=1/.test(location.search)) location.replace(location.pathname + "?demo=1" + location.hash);</script>
 
+
+
+
+<!--BOOT-->
+<script>if(window.HDL_SERVER){
+window.HDL_FILES={
+ async put(id,f){const r=await Core.Store.request('file/'+id,{method:'POST',body:f,headers:{'Content-Type':'application/octet-stream'}});return r.ok},
+ async get(id){await Core.Store.flush();return (await Core.Store.request('file/'+id)).blob()},
+ async del(){} // 已上傳附件由資料庫保留供稽核
+};
+}
+</script>
+<script>(function(g){
+'use strict';
+const person=id=>({admin:'E01',data:'E02'}[id]||id),eq=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+const norm=s=>String(s??'').normalize('NFKC').replace(/\s+/g,'').toUpperCase();
+const date=s=>/^\d{4}-\d\d-\d\d$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().startsWith(s);
+function checkForm(type,v,id,d,except){
+ if(type==='leave'){
+  if(!date(v.from)||!date(v.to)||v.to<v.from)return '結束日不得早於開始日';
+  if(!Number.isInteger(+v.hours)||v.hours<1||v.hours>8*(1+(Date.parse(v.to)-Date.parse(v.from))/86400000))return '請假時數須為正整數，每日上限 8 小時';
+  if(person(id)===v.agent||!d.employees.some(e=>e.active&&e.id===v.agent))return '請選其他在職同事代理';
+ }
+ if(type==='ship'){
+  if(!norm(v.customer)||!norm(v.orderNo)||!norm(v.items)||!date(v.shipDate)||!Number.isSafeInteger(+v.amount)||+v.amount<1)return '請填寫客戶、PO、出貨日期、正整數金額及品項';
+  const prior=d.forms.filter(f=>f.id!==except&&f.type==='ship'&&['running','approved','returned'].includes(f.status)&&norm(f.values.customer)===norm(v.customer)&&norm(f.values.orderNo)===norm(v.orderNo));
+  if(v.shipType==='分批出貨'){
+   if(!norm(v.batch)||![v.qty,v.ordered].every(x=>Number.isSafeInteger(+x)&&+x>0))return '分批請填批號、本批件數與原單總件數';
+   if(prior.some(f=>f.values.shipType!=='分批出貨'||!f.values.batch||norm(f.values.batch)===norm(v.batch)||+f.values.ordered!==+v.ordered))return '重複批號、原單數量不同或已有整單出貨，請核對原單';
+   if(prior.reduce((s,f)=>s+Number(f.values.qty),Number(v.qty))>+v.ordered)return '本批超過剩餘可出量';
+  }else if(prior.length)return '相同客戶及 PO 已送過，請查看原單或核對分批';
+ }
+ return '';
+}
+function rules(S){
+ if(!(S.thresholds.green>S.thresholds.yellow&&S.thresholds.yellow>0&&S.thresholds.green<=100))return '門檻須介於 0 至 100，綠燈應高於黃燈';
+ for(const k of S.kpis)if(!Number.isFinite(k.weight)||k.weight<0||k.weight>100||!Number.isFinite(k.target)||k.target<=0||(k.formula==='ratio'&&k.target>100))return k.id+' 權重限 0–100，目標須大於零，比率不可超過 100%';
+ for(const role of new Set(S.kpis.map(k=>k.role)))if(Math.abs(S.kpis.filter(k=>k.role===role).reduce((s,k)=>s+k.weight,0)-100)>1e-6)return role+' 權重合計須為 100%';
+ if(S.points.bonusMax<0)return '加分上限須為非負數';
+ if(Object.values(S.points).some(v=>!Number.isSafeInteger(v)||Math.abs(v)>100))return '積分須為 −100 到 100 間整數';
+ return '';
+}
+function stock(m,s,now){
+ if(!/^\d{4}-(0[1-9]|1[012])$/.test(m)||m>now.slice(0,7))return '不可發布未來月份';
+ const wh=Object.values(s.wh);
+ if(wh.length!==3||[...wh,s.dead,s.cogs,s.overdueAmt,s.overdueCnt,s.transitAmt,s.transitQty].some(v=>v!=null&&(!Number.isSafeInteger(v)||v<0)))return '請確認三倉與各項數字為非負整數';
+ if(s.dead>wh.reduce((a,b)=>a+b,0))return '呆滯料金額不得超過三倉總庫存';
+ if(!!s.overdueAmt!==!!s.overdueCnt)return '逾期筆數和金額須同時填列';
+ return '';
+}
+const lists=['employees','logs','forms','logFixes','orders'],maps=['reports','track','evals','bpmDrafts'],singles=['stock','settings','ruleLog'];
+function rows(d,k){return lists.includes(k)?Object.fromEntries((d[k]||[]).map(x=>[x.id,x])):maps.includes(k)?d[k]||{}:{one:d[k]}}
+function diff(a,b){
+ const out=[];
+ for(const k of [...lists,...maps,...singles]){
+  const x=rows(a,k),y=rows(b,k);
+  for(const id of new Set([...Object.keys(x),...Object.keys(y)]))if(!eq(x[id],y[id]))out.push([k,id,x[id]??null,y[id]??null]);
+ }
+ return out
+}
+const fail=m=>{throw Error(m)};
+function merge(d,patch,actor,K,B){
+ let next=JSON.parse(JSON.stringify(d)); const mgr=['gm','admin','data'].includes(actor),boss=['gm','admin'].includes(actor);
+ for(const [k,id,old,v] of patch){
+  if(![...lists,...maps,...singles].includes(k)||typeof id!=='string'||id in Object.prototype||!id||id.length>170)fail('欄位無效');
+  const actual=rows(next,k)[id]??null;
+  if(!eq(actual,old))fail('資料已由其他人更新，未覆蓋。請重新整理後比對');
+  if(lists.includes(k)&&v&&v.id!==id)fail('編號不一致');
+  if(k==='logs'){
+   for(const x of [old,v].filter(Boolean)){
+    if(!mgr&&x.empId!==actor)fail('限本人紀錄');
+    const w=K.dateToWeek(x.date);
+    if(!date(x.date)||w<1||w>K.CUR_WEEK||x.date>K.TODAY||!Number.isSafeInteger(x.qty)||x.qty<1)fail('日期或件數不符');
+    if(K.counted(d.reports[x.empId+'|'+w]))fail('該週已送審或鎖定，請先由主管退回重審');
+   }
+  }else if(k==='reports'){
+   if(!v||id!==v.empId+'|'+v.week||!Number.isInteger(v.week)||v.week<1||v.week>K.CUR_WEEK)fail('週次無效');
+   const emp=d.employees.find(e=>e.id===v.empId);if(!emp||!K.eligible(emp,v.week))fail('非考核期間');
+   let expectedHistory=old?.history;
+   if(old?.status==='approved'&&v.status==='returned'){
+     const {history,...prior}=old;
+     prior.snapshotLogs=K.logStats(v.empId,[v.week]).list;
+     expectedHistory=[...(history||[]),prior];
+   }
+   if(!eq(v.history,expectedHistory))fail('核准歷程不符');
+   if(['submitted','approved'].includes(old?.status)){
+    if(!boss||person(actor)===v.empId||!['approved','returned'].includes(v.status))fail('本人不得審核，請改由其他主管處理');
+    if(old.status==='approved'&&v.status!=='returned')fail('已鎖定');
+    for(const f of ['values','notes','issues','firstSubmittedAt','submittedAt','position'])if(!eq(old[f],v[f]))fail('審核時不得修改原始內容');
+    if(v.status==='approved'&&(v.approvedBy!==actor||!Number.isInteger(v.bonus)||v.bonus<0||v.bonus>d.settings.points.bonusMax||!eq(v.rules,K.ruleSnapshot(null,v.position.role))))fail('核准人、加分或計分規則不符');
+    if(v.status==='returned'&&(v.returnedBy!==actor||!v.comment?.trim()))fail('請提供退回原因');
+   }else{
+    if(actor!==v.empId||!['draft','submitted','returned'].includes(v.status)||v.bonus||!eq(v.position,old?.position||K.position(emp)))fail('僅本人可填寫本人週報');
+    if(old?.firstSubmittedAt&&old.firstSubmittedAt!==v.firstSubmittedAt)fail('不可改寫首送時間');
+    if(v.status==='submitted'&&!v.notes?.done?.trim())fail('請補完成重點');
+    if(v.adjust&&!v.adjust.reason?.trim()&&v.status==='submitted')fail('請填寫調整原因');
+    for(const kpi of K.kpisFor(v.position.role)){
+     const val=v.values?.[kpi.id],fields=kpi.formula==='ratio'?['den','num']:kpi.formula==='lower'?['count','sum']:['value'];
+     for(const f of fields){
+       const n=val?.[f];if(n===''&&v.status!=='submitted')continue;
+       if(!Number.isFinite(n)||n<0||f!=='sum'&&!Number.isSafeInteger(n))fail('指標數值不符 '+kpi.id);
+     }
+     if(val.den!==''&&val.num!==''&&val.num>val.den||val.count===0&&val.sum>0)fail('指標總數不符');
+    }
+   }
+  }else if(k==='forms'){
+   if(!v)fail('不可刪除表單');
+   const f=JSON.parse(JSON.stringify(old));
+   if(!old||old.status==='returned'&&v.round>old.round){
+    if(v.applicant!==actor||old&&old.applicant!==actor)fail('申請人不符');
+    const msg=B.validate(v.type,v.values,actor,id);if(msg)fail(msg);
+    if(!old){
+     const expected=B.create(v.type,v.values,actor,v.createdAt);d.forms.shift();
+     expected.id=id;expected.no=v.no;
+     if(!eq(expected,v))fail('送件流程不符');
+     if(next.forms.some(x=>x.no===v.no))fail('單號重複，請重整');
+    }else{B.resubmit(f,v.values,actor,v.submittedAt);if(!eq(f,v))fail('重送不符')}
+   }else{
+    const s=old.steps[old.cur],entry=v.log[old.log.length];if(!s||!entry)fail('此單已結案');
+    if(v.status==='withdrawn')B.withdraw(f,actor,entry.at);
+    else if(v.status==='returned')B.reject(f,actor,entry.comment,entry.at);
+    else B.approve(f,actor,entry.comment,entry.at,v.steps[old.cur].files||[]);
+    if(!eq(f,v))fail('簽核內容不符');
+   }
+  }else if(k==='evals'){
+   if(!boss||id.startsWith(person(actor)+'|')||v?.by!==actor)fail('請交由其他主管評核');
+  }else if(k==='employees'){
+   if(!mgr||!v||!v.name.trim()||!/^E\d+$/.test(id)||!K.C.roles.includes(v.role)||v.start&&!date(v.start)||v.end&&(!date(v.end)||v.start&&v.end<v.start))fail('人員或到離職日不符');
+  }else if(k==='settings'){
+   if(!boss)fail('限主管修改規則');const msg=rules(v);if(msg)fail(msg);
+  }else if(k==='stock'){
+   if(!mgr)fail('限主管管理庫存');
+   for(const [m,s] of Object.entries(v.snaps||{})){if(eq(old?.snaps?.[m],s))continue;const msg=stock(m,s,K.TODAY);if(msg)fail(msg)}
+  }else if(k==='track'){
+   if(!mgr&&(!v||v.doneBy!==actor||v.verAt||v.verResult||!K.improvements().some(x=>x.key===id&&x.empId===actor&&['open','late'].includes(x.status))))fail('改善事項權限不符');
+  }else if(k==='bpmDrafts'){if(!id.startsWith(actor+'|'))fail('非本人草稿')}
+  else if(k==='logFixes'){if(!mgr&&(old||v?.empId!==actor||v.status!=='open'))fail('更正申請無效')}
+  else if(k==='orders'){
+    if(!v||!v.po.trim()||!v.customer.trim()||!v.items.trim()||!Number.isSafeInteger(v.amount)||v.amount<1||!date(v.due)||v.due>K.TODAY||v.follow&&!date(v.follow)||!d.employees.some(e=>e.id===v.owner))fail('訂單或承辦人資料不符');
+    if(!old&&next.orders.some(o=>o.month===v.month&&norm(o.customer)===norm(v.customer)&&norm(o.po)===norm(v.po)))fail('同月已有此訂單');
+    if(!mgr&&(!old||old.owner!==actor||!v||Object.keys({...old,...v}).some(f=>!['status','note','follow','updatedAt'].includes(f)&&!eq(old[f],v[f]))))fail('限承辦人回報');
+  }else if(!boss)fail('權限不足');
+  if(lists.includes(k)){const a=next[k]||=[],i=a.findIndex(x=>x.id===id);if(i>=0)v?a.splice(i,1,v):a.splice(i,1);else if(v)k==='forms'?a.unshift(v):a.push(v);next[k]=a}
+  else if(maps.includes(k)){next[k]||={};if(v===null)delete next[k][id];else next[k][id]=v}
+  else next[k]=v;
+ }
+ return next;
+}
+g.Policy={person,eq,diff,merge,rules,stock,checkForm,date};
+})(globalThis);
+</script>
 <script>
 /* 豪得利 內勤 KPI 管理系統：規則設定
  * 豪得利個人化試行版：依 JIM、JERRY、LALA、Sizuka、Emily、Kate、Larry 七人職務設定 7 個職位、28 項 KPI。目標與權重為試行建議，待 Shih 核定。
@@ -777,7 +977,10 @@ window.KPI_CONFIG = {
         { k: 'orderNo', label: '客戶 PO／訂單號', type: 'text', req: true },
         { k: 'shipType', label: '出貨類別', type: 'select', options: ['一般出貨', '急件出貨', '分批出貨', '樣品出貨', '借貨出貨'], req: true },
         { k: 'shipDate', label: '預計出貨日', type: 'date', req: true },
-        { k: 'amount', label: '出貨金額（未稅）', type: 'number', unit: '元', min: 0, step: 1 },
+        { k: 'amount', label: '出貨金額（未稅）', type: 'number', unit: '元', req:true, min: 1, step: 1 },
+      {k:'batch',label:'分批批號（分批必填）',type:'text'},
+      {k:'qty',label:'本批件數（分批必填）',type:'number',min:1,step:1},
+      {k:'ordered',label:'原單總件數（分批必填）',type:'number',min:1,step:1},
         { k: 'credit', label: '客戶信用狀況', type: 'select', options: ['正常', '超過信用額度', '有逾期帳款'], req: true },
         { k: 'items', label: '品項／數量／出貨地點', type: 'textarea', req: true },
         { k: 'files', label: '附件（訂單、出貨明細）', type: 'file' }
@@ -794,7 +997,7 @@ window.KPI_CONFIG = {
         { k: 'from', label: '開始日期', type: 'date', req: true },
         { k: 'to', label: '結束日期', type: 'date', req: true },
         { k: 'hours', label: '請假時數', type: 'number', unit: '小時', min: 1, step: 1, req: true },
-        { k: 'agent', label: '職務代理人', type: 'text', req: true },
+        { k: 'agent', label: '職務代理人', type: 'emp', req: true },
         { k: 'reason', label: '事由', type: 'textarea', req: true },
         { k: 'files', label: '附件（證明文件，選填）', type: 'file' }
       ],
@@ -934,7 +1137,7 @@ window.KPI_CONFIG = {
 
 // 個人化試行版：用真實日期，年度＝今天所在的 ISO 週年度
 {
-  const d = new Date(), t = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+  const d=new Date(Date.now()+8*3600000),t=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate());
   const thu = t + (3 - (new Date(t).getUTCDay() + 6) % 7) * 864e5; // 同一週的週四決定所屬年度
   window.KPI_CONFIG.year = new Date(thu).getUTCFullYear();
   window.KPI_CONFIG.demoToday = null;
@@ -946,9 +1149,9 @@ window.KPI_CONFIG = {
  * 目前存在瀏覽器 localStorage；正式版把 Store 換成雲端資料庫即可，計算與畫面不必改。
  */
 (function () {
-  const C = window.KPI_CONFIG;
-  const DEMO = /[?&]demo=1/.test(location.search);   // 給業主看版面：用另一份示範資料，不動正式資料
-  const STORE_KEY = 'acedelly-kpi-personalized-v1' + (DEMO ? '-demo' : '');
+  const DEMO = !window.HDL_SERVER || window.HDL_SEED;
+  const C=window.KPI_CONFIG;
+
   const DAY = 864e5;
   // ISO 第 1 週的週一（含 1/4 的那一週）；2027 年剛好是 1/4
   const J4 = Date.UTC(C.year, 0, 4);
@@ -967,15 +1170,16 @@ window.KPI_CONFIG = {
   function localISO(d) {
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   }
-  const TODAY = C.demoToday || localISO(new Date());
+  const taipei=()=>new Date(Date.now()+8*3600000).toISOString().slice(0,16);
+  const TODAY=C.demoToday||taipei().slice(0,10);
   const WEEKS = dateToWeek(new Date(Date.UTC(C.year, 11, 28)).toISOString().slice(0, 10)); // 52 或 53 週
   const CUR_WEEK = Math.min(WEEKS, Math.max(1, dateToWeek(TODAY)));
   const weekLabel = n => `第 ${n} 週（${md(weekMon(n))}–${md(weekMon(n) + 6 * DAY)}）`;
   const deadline = n => iso(weekMon(n) + 4 * DAY) + 'T18:00';
-  function nowStamp() {
-    const d = new Date();
-    return TODAY + 'T' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
-  }
+  function nowStamp(){return taipei();}
+
+
+
   function periodWeeks(type, val) {
     const out = [];
     for (let w = 1; w <= WEEKS; w++) {
@@ -1098,32 +1302,11 @@ window.KPI_CONFIG = {
     hasPending: () => pending > 0 || offline,
     loadRemote,
     flush: () => queuePush(),
-    load() {
-      if (ON) { db = emptyDb(); takeSnap(); return db; }
-      try {
-        const raw = localStorage.getItem(STORE_KEY);
-        if (raw) { db = JSON.parse(raw); if (db && db.version === 1) { if (migrate(db)) Store.save(); return db; } }
-      } catch (e) { /* 無法讀取時改用示範資料 */ }
-      db = seed();
-      migrate(db);
-      Store.save();
-      return db;
-    },
+    load(){db=window.HDL_INITIAL||seed();migrate(db);return db;},
+    adopt(d){db=d;return db;}, seed, migrate, emptyDb,
     // 回傳是否真的寫入成功；失敗時保留錯誤訊息，讓畫面告知使用者（不再假裝成功）
     lastError: null,
-    save() {
-      if (ON) { queuePush(); return true; }   // 線上：先更新畫面，背景寫入；結果由 flush() 或 onReject／onOffline 回報
-      try { localStorage.setItem(STORE_KEY, JSON.stringify(db)); Store.lastError = null; return true; }
-      catch (e) { Store.lastError = e; return false; }
-    },
-    // 儲存失敗時把記憶體內的資料還原成上一次成功保存的版本
-    rollback() {
-      if (ON) { return db; }               // 線上由 app 重新向雲端載入
-      try { const raw = localStorage.getItem(STORE_KEY); if (raw) { const d = JSON.parse(raw); if (d && d.version === 1) { migrate(d); db = d; } } } catch (e) { /* 維持現狀 */ }
-      return db;
-    },
-    reset() { db = seed(); migrate(db); return Store.save() ? db : db; },
-    replace(data) { const prev = db; db = data; migrate(db); if (!Store.save()) { db = prev; return false; } return true; },
+    save(){return true},rollback(){},
     get db() { return db; }
   };
 
@@ -1131,10 +1314,12 @@ window.KPI_CONFIG = {
   function migrate(d) {
     let changed = false;
     if (!d.stock) { d.stock = {}; changed = true; }
-    d.ruleLog = d.ruleLog || [];
+    d.ruleLog ||= []; d.logFixes ||= []; d.bpmDrafts ||= {}; d.orders ||= []; d.year ||= C.year; d.forms ||= [];
     for (const key in d.reports) {
       const r = d.reports[key];
-      if (r.submittedAt && !r.firstSubmittedAt) { r.firstSubmittedAt = r.submittedAt; changed = true; }
+      const person=d.employees.find(e=>e.id===r.empId);
+      if(person&&!r.position)r.position=position(person);
+            if (r.submittedAt && !r.firstSubmittedAt) { r.firstSubmittedAt = r.submittedAt; changed = true; }
       if (r.status === 'approved' && !r.rules) {
         const e = d.employees.find(x => x.id === r.empId);
         if (e) { r.rules = ruleSnapshot(d.settings, e.role); changed = true; }
@@ -1149,7 +1334,7 @@ window.KPI_CONFIG = {
         (r.issues || []).forEach((i, n) => {
           if (!i.due) return;
           const k = `R|${r.empId}|${r.week}|${i.kpi}`;
-          if (i.due <= '2027-03-12') d.track[k] = { doneAt: i.due + 'T16:00', doneBy: r.empId, doneNote: '已依對策執行，近兩週未再發生', verAt: i.due + 'T17:30', verBy: 'admin', verResult: '有效', verNote: '' };
+          if (i.due <= TODAY) d.track[k] = { doneAt: i.due + 'T16:00', doneBy: r.empId, doneNote: '已依對策執行，近兩週未再發生', verAt: i.due + 'T17:30', verBy: 'admin', verResult: '有效', verNote: '' };
           else if (i.due < TODAY && (r.week + n) % 2 === 0) d.track[k] = { doneAt: i.due + 'T15:00', doneBy: r.empId, doneNote: '核對清單已上線使用', verAt: null, verResult: null, verNote: '' };
         });
       }
@@ -1177,6 +1362,12 @@ window.KPI_CONFIG = {
   const emp = id => db.employees.find(e => e.id === id);
   const rKey = (empId, w) => empId + '|' + w;
   const getR = (empId, w) => db.reports[rKey(empId, w)];
+  function position(e){return {role:e.role,dept:e.dept,company:e.company}}
+  function at(e,w){return {...e,...getR(e.id,w)?.position}}
+  function eligible(e,w){const fri=deadline(w).slice(0,10);return !!getR(e.id,w)||((!e.start||e.start<=fri)&&(!e.end||e.end>=fri)&&(e.active||!!e.end))}
+  const passed=w=>nowStamp()>deadline(w);
+  function forPeriod(e,weeks){const w=weeks.slice().reverse().find(x=>counted(getR(e.id,x)));return w?at(e,w):e}
+
   const counted = r => !!r && (r.status === 'submitted' || r.status === 'approved');
   const logWeek = l => dateToWeek(l.date);
   const catsFor = role => C.logCats.filter(c => c.roles === 'all' || c.roles.includes(role));
@@ -1216,8 +1407,29 @@ window.KPI_CONFIG = {
   }
 
   // 多週彙總時，每週依該週適用的規則（已核准＝核准當時的快照）合併目標與權重
-  function kpiSummary(e, weeks) {
+  // 重審期間沿用最後核准週報與其日常明細，重新核准時才切換。
+  function official(e,weeks,calc) {
+    const pending=weeks.map(w=>getR(e.id,w)).filter(r=>r&&r.status!=='approved'&&r.history?.length);
+    if(!pending.length)return calc();
+    const original=db;
+    try{
+      db={...db,reports:{...db.reports}};
+      for(const r of pending){
+        const prior=r.history.at(-1);
+        db.reports[rKey(e.id,r.week)]=prior;
+        db.logs=db.logs.filter(l=>l.empId!==e.id||logWeek(l)!==r.week).concat(prior.snapshotLogs);
+      }
+      return calc()
+    }finally{db=original}
+  }
+  function kpiSummary(e,weeks){return official(e,weeks,()=>computeKpi(e,weeks))}
+  function computeKpi(e, weeks) {
     const rs = weeks.map(w => getR(e.id, w)).filter(counted);
+    const jobs=new Set(rs.map(r=>r.position?.role||e.role));
+    if(jobs.size>1){const groups=[...jobs].map(job=>kpiSummary({...e,role:job},weeks.filter(w=>at(e,w).role===job)));
+      const good=groups.filter(g=>g.comp!=null),n=good.reduce((s,g)=>s+g.weeksWithData,0),comp=n?good.reduce((s,g)=>s+g.comp*g.weeksWithData,0)/n:null;
+      return {comp,rows:groups.flatMap(g=>g.rows),light:lightOf(comp),weeksWithData:rs.length,mixed:true}}
+    e=forPeriod(e,weeks);
     const rules = rs.map(rulesOf);
     const th = rules.length ? rules[rules.length - 1].thresholds : db.settings.thresholds;
     let ws = 0, sc = 0;
@@ -1259,18 +1471,20 @@ window.KPI_CONFIG = {
     return { list, miss, complaint, external };
   }
 
-  function weekPoints(e, w) {
+  function weekPoints(e,w){return official(e,[w],()=>computePoints(e,w))}
+  function computePoints(e, w) {
     const r = getR(e.id, w);
     const P = rulesOf(r).points;
     const out = { week: w, submit: 0, light: 0, lightKey: 'none', miss: 0, complaint: 0, bonus: 0, total: 0, status: '' };
-    const first = firstSubmit(r);
+    if(!eligible(e,w))return {...out,status:'非考核期間'};
+        const first = firstSubmit(r);
     // 準時與否看「第一次送出」：主管退回後修正重送，不會因此變成逾期或未交
     const onTime = !!first && first <= deadline(w);
     if (first && !counted(r)) {            // 曾送出、被退回後修正中（含存成草稿）
       out.submit = onTime ? P.onTime : P.late;
       out.status = '退回修正中' + (onTime ? '' : '（逾期）');
     } else if (!counted(r)) {
-      if (w < CUR_WEEK) { out.submit = P.missing; out.status = '未交'; }
+      if (passed(w)) { out.submit = P.missing; out.status = '未交'; }
       else out.status = r ? (r.status === 'returned' ? '退回' : '草稿') : '填寫中';
     } else {
       out.submit = onTime ? P.onTime : P.late;
@@ -1287,19 +1501,24 @@ window.KPI_CONFIG = {
     return out;
   }
 
-  function periodSummary(e, weeks) {
+  function periodSummary(e,weeks){return official(e,weeks,()=>computePeriod(e,weeks))}
+  function computePeriod(e, weeks) {
     const ks = kpiSummary(e, weeks);
-    const ls = logStats(e.id, weeks);
-    const volK = kpisFor(e.role).find(k => k.volume);
-    let vol = 0;
-    if (volK) for (const w of weeks) { const r = getR(e.id, w); if (counted(r) && r.values && r.values[volK.id]) vol += Number(r.values[volK.id].den) || 0; }
+    const all=logStats(e.id,weeks);
+    let vol=0;const units=new Set(),matched=[];
+    for(const w of weeks){
+      const r=getR(e.id,w),k=kpisFor(at(e,w).role).find(x=>x.volume),n=Number(r?.values?.[k?.id]?.den);
+      if(counted(r)&&k&&n>0){vol+=n;matched.push(w);units.add(k.collect.den)}
+    }
+    const ls=logStats(e.id,matched),volK=kpisFor(forPeriod(e,weeks).role).find(k=>k.volume);
+    if(units.size>1)vol=0;
     const pts = weeks.map(w => weekPoints(e, w));
     const yearPts = periodWeeks('year').reduce((s, w) => s + weekPoints(e, w).total, 0);
-    const expected = weeks.filter(w => w < CUR_WEEK || counted(getR(e.id, w))).length;
-    const submitted = weeks.filter(w => counted(getR(e.id, w))).length;
+    const expected=weeks.filter(w=>eligible(e,w)&&(passed(w)||firstSubmit(getR(e.id,w)))).length;
+    const submitted=weeks.filter(w=>firstSubmit(getR(e.id,w))).length;
     return Object.assign({}, ks, {
-      logs: ls.list, miss: ls.miss, complaint: ls.complaint, external: ls.external,
-      vol, volLabel: volK ? volK.collect.den : '處理件數',
+      logs:all.list,rawMiss:all.miss,rawComplaint:all.complaint,matched,miss:ls.miss,complaint:ls.complaint,external:all.external,
+      vol, volLabel: units.size>1?'跨職位分開統計':volK ? volK.collect.den : '處理件數',
       missRate: vol ? ls.miss / vol * 100 : null,
       compRate: vol ? ls.complaint / vol * 100 : null,
       ptsWeeks: pts, pts: pts.reduce((s, p) => s + p.total, 0), yearPts, expected, submitted
@@ -1362,7 +1581,7 @@ window.KPI_CONFIG = {
   function demoStock(R) {
     const snaps = {}, Yr = C.year;
     let a = 41.5e6, b = 18.2e6, c = 9.6e6, dead = 7.9e6;
-    for (let m = 1; m <= 12; m++) {
+    for (let m = 1; m <= (Yr<+TODAY.slice(0,4)?12:+TODAY.slice(5,7)); m++) {
       const mm = Yr + '-' + String(m).padStart(2, '0');
       a *= 0.985 + R() * 0.02; b *= 0.98 + R() * 0.025; c *= 0.985 + R() * 0.02; dead *= 0.965 + R() * 0.03;
       snaps[mm] = { wh: (() => { const w = (C.stock || {}).warehouses || ['台北倉', '台南倉', '海外倉'], o = {}; [a, b, c].forEach((v, i) => { if (w[i]) o[w[i]] = Math.round(v); }); return o; })(), dead: Math.round(dead),
@@ -1394,7 +1613,15 @@ window.KPI_CONFIG = {
         kpis: C.kpis.map(k => Object.assign({}, k, { collect: Object.assign({}, k.collect) }))
       }
     };
-    data.stock = DEMO ? demoStock(R) : {};
+    data.stock=DEMO?demoStock(R):{};data.year=C.year;data.orders=[];
+    if(DEMO) for(const [month,snap] of Object.entries(data.stock.snaps)){
+      let rest=snap.overdueAmt;
+      for(let j=0;j<snap.overdueCnt;j++){
+        const amount=j===snap.overdueCnt-1?rest:Math.floor(snap.overdueAmt*(1.45-j*.9/(snap.overdueCnt-1))/snap.overdueCnt);
+        rest-=amount;
+        data.orders.push({id:month+'-'+j,month,po:'DEMO-'+month+'-'+(j+1),customer:['東景','西海','南星','北林'][j%4]+'（示範）',owner:j%2?'E05':'E06',amount,due:month+'-'+String(j+1).padStart(2,'0'),items:'示範端子一批',credit:'待確認',note:'',follow:'',status:month===Object.keys(data.stock.snaps).at(-1)?'待追蹤':'已結案'})
+      }
+    }
     if (!DEMO) return data; // 個人化試行版從空白績效資料開始，不產生虛構週報或日常紀錄；?demo=1 才產生示範資料
     let lid = 1;
     const addLog = o => data.logs.push(Object.assign({ id: 'L' + (lid++), qty: 1, value: '', resp: '本人', desc: '', createdBy: o.empId }, o));
@@ -1490,9 +1717,9 @@ window.KPI_CONFIG = {
   }
 
   window.Core = {
-    C, Store, CAT, TODAY, CUR_WEEK, WEEKS, iso, md, weekMon, weekMonth, weekQuarter, dateToWeek, weekLabel, deadline, nowStamp,
+    at,position,forPeriod,eligible,passed,taipei,    C, Store, CAT, TODAY, CUR_WEEK, WEEKS, iso, md, weekMon, weekMonth, weekQuarter, dateToWeek, weekLabel, deadline, nowStamp,
     periodWeeks, periodLabel, kpis, kpisFor, kpiById, emp, rKey, getR, counted, logWeek, catsFor,
-    lightOf, achOf, evalKpi, kpiSummary, logStats, weekPoints, periodSummary, prefill,
+    lightOf, achOf, evalKpi, computeKpi, kpiSummary, logStats, weekPoints, periodSummary, prefill,
     ruleSnapshot, rulesOf, firstSubmit, logCounts, improvements, IMP_STATUS
   };
 })();
@@ -1551,6 +1778,7 @@ window.KPI_CONFIG = {
     const v = derived(type, Object.assign({ _applicant: applicant }, values));
     return t.flow.filter(f => condOk(f.when, v)).map(f => {
       let id = resolve(f.who, v), note = f.note || '';
+      if(Policy.person(id)===Policy.person(applicant)){id=applicant==='gm'?'admin':'gm';note='本人迴避，改派上級或代理人';}
       // 執行關卡（用印、提供文件、下單、撥款）不能因為「申請人就是執行人」而略過：改由代理人執行，避免漏蓋章、漏登記
       if (f.exec && id === applicant) { id = C.execProxy || 'admin'; note = (note ? note + '；' : '') + '申請人為執行人，改由代理人'; }
       return { name: f.name, who: id, note, self: id === applicant, exec: !!f.exec, seal: !!f.seal, sealReturn: !!f.sealReturn };
@@ -1636,12 +1864,14 @@ window.KPI_CONFIG = {
   const overdue = f => waitDays(f) >= (C.bpmSla || 2);
 
   // 驗證表單欄位
-  function validate(type, v, applicant) {
+  function validate(type,v,applicant,except){
+    const invalid=Policy.checkForm(type,v,applicant,db(),except);if(invalid)return invalid;
     const t = TPL[type], miss = [];
     const empty = x => x === '' || x == null || (Array.isArray(x) && !x.length);
     for (const fd of t.fields) if (fd.req && empty(v[fd.k])) miss.push(fd.label);
     if (miss.length) return '請填寫：' + miss.join('、');
-    for (const fd of t.fields) if (fd.type === 'number' && v[fd.k] !== '' && Number(v[fd.k]) < (fd.min || 0)) return `${fd.label}不能小於 ${fd.min}`;
+    for (const fd of t.fields) if (fd.type === 'number' && v[fd.k] != null && v[fd.k] !== '' && Number(v[fd.k]) < (fd.min || 0)) return `${fd.label}不能小於 ${fd.min}`;
+    for(const fd of t.fields)if(fd.type==='select'&&v[fd.k]&&!fd.options.includes(v[fd.k]))return '請核對'+fd.label;
     if (type === 'seal' && String(v.takeOut).startsWith('是') && !v.returnDate) return '印章攜出時請填寫預計歸還日';
     if (v.returnDate && v.returnDate < K.TODAY) return '預計歸還日不能早於今天';
     if (v.agent && v.agent === applicant) return '指定的人不能是自己';
@@ -1651,7 +1881,7 @@ window.KPI_CONFIG = {
   /* ---------- 示範資料 ---------- */
   // ?demo=1 的示範表單（客戶、品名皆為虛構）：n＝已核准幾關，日期相對今天
   function demoForms() {
-    const day = n => { const t = new Date(K.TODAY + 'T00:00'); t.setDate(t.getDate() + n); return t.toISOString().slice(0, 10); };
+    const day=n=>new Date(Date.parse(K.TODAY)+n*86400000).toISOString().slice(0,10);
     const mk = (type, applicant, values, d0, n) => { const f = create(type, values, applicant, day(d0) + 'T09:30');
       for (let i = 0; i < n && f.status === 'running'; i++) approve(f, f.steps[f.cur].who, '', day(d0 + i + 1 > 0 ? 0 : d0 + i + 1) + 'T15:00'); };
     mk('ship', 'E05', { customer: '宏鈺電子（示範）', orderNo: 'PO-26121', shipType: '急件出貨', shipDate: day(1), amount: 286000, credit: '正常', items: '端子 0.64 mm × 50,000' }, -1, 0);
@@ -1659,8 +1889,8 @@ window.KPI_CONFIG = {
     mk('ship', 'E05', { customer: '群創精密（示範）', orderNo: 'PO-26098', shipType: '一般出貨', shipDate: day(-6), amount: 98000, credit: '正常', items: '殼體 6P × 8,000' }, -9, 3);
     mk('purchase', 'E04', { item: '日本原廠連接器（示範）', qty: 30000, amount: 420000, vendor: '日本原廠', purpose: '1 月訂單備料' }, -2, 1);
     mk('purchase', 'E07', { item: '棧板與包材', qty: 200, amount: 18000, vendor: '', purpose: '倉庫耗材補充' }, -1, 0);
-    mk('leave', 'E06', { leaveType: '特休', from: day(5), to: day(6), hours: 16, agent: 'Emily', reason: '年度特休' }, -1, 0);
-    mk('leave', 'E03', { leaveType: '事假', from: day(-10), to: day(-10), hours: 4, agent: 'JERRY', reason: '家中事務' }, -12, 3);
+    mk('leave', 'E06', { leaveType: '特休', from: day(5), to: day(6), hours: 16, agent: 'E05', reason: '年度特休' }, -1, 0);
+    mk('leave', 'E03', { leaveType: '事假', from: day(-10), to: day(-10), hours: 4, agent: 'E02', reason: '家中事務' }, -12, 3);
     mk('misc', 'E02', { subject: '客戶年度降價 3% 申請（示範）', stype: '價格／條件例外', amount: 150000, content: '客戶要求 2027 年度單價調降 3%', suggest: '以年度採購量 ≥ 50 萬件為條件同意' }, -5, 1);
   }
   function seed() {
@@ -1706,8 +1936,8 @@ window.KPI_CONFIG = {
   const FORMS_VER = 2;
   function ensure() {
     const d = db();
-    if (K.Store.online) { if (!Array.isArray(d.forms)) d.forms = []; return; } // 線上試行版不產生示範表單
-    if (/[?&]demo=1/.test(location.search) && !(d.forms || []).length && !d.demoForms) { d.forms = []; d.demoForms = 1; d.formsVer = FORMS_VER; demoForms(); K.Store.save(); return; }
+    if (K.Store.online || window.HDL_SERVER&&!window.HDL_SEED) { if (!Array.isArray(d.forms)) d.forms = []; return; } // 線上試行版不產生示範表單
+    if ((!window.HDL_SERVER||window.HDL_SEED) && !(d.forms || []).length && !d.demoForms) { d.forms = []; d.demoForms = 1; d.formsVer = FORMS_VER; demoForms(); K.Store.save(); return; }
     if (!Array.isArray(d.forms) || d.formsVer !== FORMS_VER || d.forms.some(f => !TPL[f.type])) { d.forms = Array.isArray(d.forms) ? d.forms.filter(f => TPL[f.type]) : []; d.formsVer = FORMS_VER; K.Store.save(); return; }
     // 舊表單的關卡補上執行旗標（依範本的關卡名稱對應）
     let changed = false;
@@ -1733,7 +1963,7 @@ window.KPI_CONFIG = {
 
   /* ---------- 附件：檔案本體存在 IndexedDB（容量大），表單只記錄檔案資訊 ---------- */
   const FILE_MAX = (C.bpmFileMaxMB || 10) * 1024 * 1024, FILE_COUNT = C.bpmFileMaxCount || 10;
-  const Files = K.Store.online ? (() => {
+  const Files = window.HDL_SERVER && window.HDL_FILES ? window.HDL_FILES : K.Store.online ? (() => {
     // 線上試行版：存在雲端私有儲存區 attachments，讀取權限依表單可見範圍
     const bk = () => K.Store.sb.storage.from('attachments');
     const chk = r => { if (r.error) throw new Error(r.error.message || '雲端附件存取失敗'); return r.data; };
@@ -1795,11 +2025,119 @@ window.KPI_CONFIG = {
 })();
 
 </script>
+<script>(function(){
+const K=Core,S=K.Store,host=!!window.HDL_SERVER,key='hdl-v2-'+K.C.year,copy=x=>JSON.parse(JSON.stringify(x));
+let base,version=0,inflight=0,chain=Promise.resolve(),fault='',at='',external=false,lastRead=Date.now();
+const say=(msg,bad=false)=>{let el=document.getElementById('sync');if(!el)return;el.textContent=msg;el.classList.toggle('warnSync',bad)};
+const status=()=>say((host?(HDL_BOOT.sample?'多人試用 · 示範資料':'共用資料'):'示範限定 · 本機')+' ｜ '+(fault|| (inflight?'儲存中…':external?'有更新，請先完成輸入再重整': '已確認 '+at)),!!fault||external);
+let local;
+function openDb(){
+ return new Promise((ok,no)=>{
+   const req=indexedDB.open('haodeli-kpi-demo-v2',1);
+   req.onupgradeneeded=()=>req.result.createObjectStore('years');
+   req.onerror=()=>no(req.error);
+   req.onsuccess=()=>{local=req.result;ok()}
+ })
+}
+// 同年度的讀取、版本檢查與寫入在單一 IndexedDB 交易完成。
+function transaction(year,change){
+ return new Promise((ok,no)=>{
+   const tx=local.transaction('years',change?'readwrite':'readonly'),years=tx.objectStore('years'),query=years.get(year);
+   let result,problem;
+   query.onsuccess=()=>{
+     try{
+       const current=query.result?JSON.parse(query.result):null;
+       result=change?change(current):current;
+       if(change&&current!==result)years.put(JSON.stringify(result),year);
+     }catch(e){problem=e;tx.abort()}
+   };
+   tx.onabort=()=>no(problem||tx.error||Error('交易未完成'));
+   tx.oncomplete=()=>ok(result)
+ })
+}
+const updates=!host&&'BroadcastChannel' in window?new BroadcastChannel(key):null;
+if(updates)updates.onmessage=()=>S.refresh();
+S.history=year=>transaction(year);
+const init=S.load.bind(S);
+S.load=async()=>{
+ if(!host)await openDb();
+ const payload=host?window.HDL_BOOT:await transaction(K.C.year,current=>{
+   if(current)return current;
+   const d=init();d.formsVer=2;BPM.ensure();return {version:1,data:d}
+ });
+ version=payload.version;S.adopt(payload.data);
+ base=copy(S.db);at=K.nowStamp().slice(11);status();return S.db;
+};
+function error(e){fault=e.message||'儲存失敗';status();window.hdlNotice?.(fault+'。請保留輸入並重新整理比對。','err')}
+async function request(path,options={}){
+ const r=await fetch('/api/'+path,{cache:'no-store',...options,headers:{...options.headers,'X-HDL-Login':HDL_BOOT.profile.role}});
+ if(r.status===401){location.reload();throw Error('請重新登入')}
+ if(!r.ok)throw Error((await r.text()).slice(0,180)||'未完成儲存');
+ return r
+}
+const post=async(path,obj)=>(await request(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(obj)})).json();
+
+S.save=(msg)=>{
+ if(!base)return true;
+ if(fault){error(Error(fault));return false}
+ const snap=copy(S.db),patch=Policy.diff(base,snap),actor=window.hdlActor?.();
+ if(!patch.length){if(msg)chain.then(()=>{if(!fault)window.hdlNotice(msg)});return true}
+ if(K.taipei().slice(0,10)!==K.TODAY){error(Error('日期已變，請重新整理'));return false}
+ const before=base;base=snap;inflight++;status();
+ chain=chain.then(async()=>{
+   if(fault)return;
+   const resp=host?await post('write',{actor,patch,year:K.C.year}):await transaction(K.C.year,now=>{
+     if(!now)throw Error('本機資料不存在');
+     const prev=S.db;
+     try{S.adopt(now.data);const data=Policy.merge(now.data,patch,actor,K,BPM);
+       return {data,version:now.version+1};
+     }finally{S.adopt(prev)}
+   });
+   updates?.postMessage(resp.version);
+   if(resp.version!==version+1)external=true;
+   version=resp.version;at=K.nowStamp().slice(11);
+   if(resp.refresh)external=true;
+   if(msg)window.hdlNotice(msg);
+ }).catch(e=>{base=before;error(e);window.hdlRecover?.(patch)}).finally(()=>{inflight--;status()});
+ return true;
+};
+S.rollback=()=>S.adopt(copy(base));S.hasPending=()=>!!inflight;S.flush=async()=>{await chain;return !fault};
+S.request=request;S.post=post;
+S.reset=async()=>{await transaction(K.C.year,now=>{if(now.version!==version)throw Error('資料已有變更，請重整');const d=init();d.formsVer=2;BPM.ensure();return {data:d,version:version+1}});updates?.postMessage(version+1);location.reload()};
+S.restore=async data=>{if(!await S.flush())throw Error('請先完成同步');if(host)throw Error('共用還原請使用管理工具');
+ await transaction(K.C.year,now=>{if(now.version!==version)throw Error('有其他修改');return {version:version+1,data}});updates?.postMessage(version+1);location.reload()};
+S.refresh=async()=>{
+ if(inflight||fault||!base||!window.hdlActor?.())return;
+ try{
+  let next;
+  if(host){const r=await request('state?since='+(external?-1:version),{signal:AbortSignal.timeout(4000)});if(r.status!==204)next=await r.json()}
+  else next=await transaction(K.C.year);
+  if(inflight||fault)return;lastRead=Date.now();
+  if(next&&(next.version>version||external)){
+    if(next.data.year!==K.C.year)return location.reload();
+    if(window.hdlBusy?.()){external=true;return status()}
+    version=next.version;base=copy(next.data);S.adopt(next.data);external=false;window.hdlRedraw?.();
+  }
+  at=K.nowStamp().slice(11);status()
+ }catch(e){say('離線或同步失敗 ｜ 上次確認 '+at,true)}
+};
+let stamp=K.nowStamp();
+setInterval(()=>{
+ const n=K.nowStamp();
+ if(n.slice(0,10)!==K.TODAY){if(!inflight&&!window.hdlBusy?.())location.reload();else say('已跨日，請保留輸入並重新整理',true);return}
+ if(n!==stamp&&!window.hdlBusy?.()){stamp=n;window.hdlRedraw?.()}
+ if(Date.now()-lastRead>=1600)S.refresh()
+},1000);
+addEventListener('focus',S.refresh);
+addEventListener('offline',()=>say('離線 ｜ 上次確認 '+at,true));addEventListener('online',S.refresh);
+addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValue=''}});
+})();
+</script>
 <script>
 /* 畫面層：三層權限（管理者／資料庫層／使用者）與各頁面 */
-(function () {
+(async function () {
   const K = window.Core, C = K.C;
-  K.Store.load();
+  try{await K.Store.load()}catch(e){document.body.textContent='無法開啟工作區，請確認瀏覽器允許網站儲存資料後重試。'+e.message;return}
   const db = () => K.Store.db;
   const ONLINE = K.Store.online, sb = K.Store.sb;   // 雲端版（Firebase）；否則為單機示範
   const safeReplaceState = (state, title, url) => { try { history.replaceState(state, title, url); } catch (e) { /* 預覽環境不允許改網址時略過，不影響畫面切換 */ } };
@@ -1824,17 +2162,8 @@ window.KPI_CONFIG = {
     clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), kind === 'err' ? 7000 : 2200);
   }
   // 寫入瀏覽器儲存；失敗時還原到上次成功保存的資料並明確告知，畫面上的輸入保留不動
-  function saveOk(msg) {
-    if (ONLINE) {
-      // 線上：畫面先更新，雲端確認寫入後才顯示成功；被拒絕或斷線由 Store 的回呼處理
-      K.Store.flush().then(ok => { if (ok && msg) toast(msg); });
-      return true;
-    }
-    if (K.Store.save()) { if (msg) toast(msg); return true; }
-    K.Store.rollback();
-    toast('儲存失敗：瀏覽器儲存空間已滿或被封鎖，這次的修改「沒有」保存。請先到資料管理匯出備份，再重新整理。', 'err');
-    return false;
-  }
+  function saveOk(msg){return K.Store.save(msg)}
+  window.hdlNotice=toast;
   function download(name, text, type) {
     const blob = new Blob([text], { type });
     const a = document.createElement('a');
@@ -1842,15 +2171,15 @@ window.KPI_CONFIG = {
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
-  const csv = rows => '﻿' + rows.map(r => r.map(c => { const s = String(c == null ? '' : c); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }).join(',')).join('\n');
+  const csv = rows => '﻿' + rows.map(r => r.map(c => { const raw = String(c == null ? '' : c),s=typeof c==='string'&&/^\s*[=+@-]/.test(raw)&&!Number.isFinite(Number(raw))?"'"+raw:raw; return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }).join(',')).join('\n');
 
   /* ---------- 身分與權限 ---------- */
-  const SESSION_KEY = 'acedelly-kpi-personalized-session';
-  function loadSession() { try { return localStorage.getItem(SESSION_KEY) || null; } catch (e) { return null; } }
-  function saveSession(v) { try { localStorage.setItem(SESSION_KEY, v || 'logged-out'); } catch (e) { /* 忽略 */ } }
+  const SESSION_KEY='hdl-role-v2';
+  function loadSession() { try { return sessionStorage.getItem(SESSION_KEY) || null; } catch (e) { return null; } }
+  function saveSession(v) { try { sessionStorage.setItem(SESSION_KEY, v || 'logged-out'); } catch (e) { /* 忽略 */ } }
   const ui = {
-    session: (() => { const saved = loadSession(); return saved === 'logged-out' ? null : (saved || 'gm'); })(), // 首次開啟預設以 Shih 進入；登出後重新整理仍停在登入頁
-    period: { type: 'month', val: K.weekMonth(Math.max(1, K.CUR_WEEK - 1)) },
+    session: window.HDL_SERVER?HDL_BOOT.profile.role:(loadSession()==='logged-out'?null:loadSession()),
+    period: { type: 'month', val: K.weekMonth(Math.max(1, K.CUR_WEEK)) },
     reviewEmp: null, weeklyWeek: K.CUR_WEEK, logWeek: K.CUR_WEEK, logEmp: 'all', approveOpen: null,
     homeWeek: null, loginTab: 'emp', quoteIdx: null,
     bpmTab: 'todo', bpmOpen: null, bpmNew: null, bpmEdit: null, bpmPrefill: null, bpmFilter: { type: 'all', status: 'running' },
@@ -1932,22 +2261,22 @@ window.KPI_CONFIG = {
       <div class="strip"><div class="strip-in"><p class="strip-quote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l5 4V6L6 10zm13.5 2a4.5 4.5 0 00-2.5-4v8a4.5 4.5 0 002.5-4z"/></svg><span>每週五 18:00 前送出週報，準時就有積分 ${sign(db().settings.points.onTime)}</span></p></div></div>
       <header class="topbar"><div class="topbar-in"><span class="brand"><span class="logo-slot" data-logo></span><span class="sys-name">KPI 管理系統<br>個人化試行版</span></span></div></header>
       <div class="login-body">
-        <section class="login-hero" aria-label="今日激勵">
-          <p class="hero-eyebrow">TODAY'S MOTIVATION・今日激勵</p>
-          <blockquote id="heroQuote"><p>${esc(q.t)}</p>${q.a ? `<footer>${esc(q.a)}</footer>` : ''}</blockquote>
-          <button type="button" class="link-btn" id="nextQuote">換一句 →</button>
+        <section class="login-hero" aria-label="營運管理">
+          <p class="hero-eyebrow">豪得利科技　／　內勤 KPI 與電子簽核</p>
+          <blockquote id="heroQuote"><p>營運管理工作台</p></blockquote>
+          <p class="periodLabel">${K.TODAY}　｜　${K.weekLabel(K.CUR_WEEK)}</p>
           <ul class="hero-points">
-            <li><b>每天 10 秒</b><span>發生當下記一筆，週報自動帶入</span></li>
-            <li><b>每週一份</b><span>週五 18:00 前送出，主管審核</span></li>
-            <li><b>看得見進步</b><span>每週曲線、長條圖追蹤達成率</span></li>
+            <li><b>日常紀錄</b><span>登錄缺失與客訴，週報自動帶入</span></li>
+            <li><b>週報審核</b><span>週五 18:00 前送出，主管審核</span></li>
+            <li><b>訂單追蹤</b><span>追查逾期金額、承辦人與回報日</span></li>
           </ul>
         </section>
         ${ONLINE ? onlineCard() : `<section class="login-card">
-          <div class="sec-title"><span class="zh">選擇帳號登入</span><span class="en">LOGIN</span></div>
-          <p class="muted small">個人化試行版不用密碼，直接點選要進入的身分。</p>
+      <div class="sec-title"><span class="zh">選擇示範角色</span></div>
+      <p class="notice">操作只會儲存在這個瀏覽器，請勿輸入真實資料。</p>
           <h3 class="account-group">管理身分</h3>
           <div class="account-grid">
-            <button type="button" class="account-btn" data-account="gm"><b>Shih</b><span>最高核准</span></button>
+            <button type="button" class="account-btn" data-account="gm"><b>Shih</b><span>主管總覽・最高核准</span></button>
             <button type="button" class="account-btn" data-account="admin"><b>JIM</b><span>協理・審核與 KPI 規則</span></button>
             <button type="button" class="account-btn" data-account="data"><b>JERRY</b><span>副理・資料管理</span></button>
           </div>
@@ -1955,15 +2284,12 @@ window.KPI_CONFIG = {
           <div class="account-grid">
             ${db().employees.filter(e => e.active).map(e => `<button type="button" class="account-btn" data-account="${e.id}"><b>${esc(e.name)}</b><span>${esc(e.role)}</span></button>`).join('')}
           </div>
-          <p class="login-note">員工登入後看到：我的首頁、週報、日常紀錄、我的績效。管理身分登入後看到：團隊總覽、週報審核、績效檢核表、規則與資料。</p>
+          <p class="login-note">示範時可從頁首切換角色。週報由其他主管核准。</p>
         </section>`}
       </div>
-      <footer class="foot"><div class="foot-in"><span>© 豪得利科技有限公司・KPI 管理系統（雲端版）</span><span>${ONLINE ? '雲端版・資料存於 Firebase' : '個人化試行版・今天 ' + K.TODAY.replace(/-/g, '/')}</span></div></footer>`;
+      <footer class="foot"><div class="foot-in"><span>© 豪得利科技有限公司・KPI 管理系統</span><span>${ONLINE ? '雲端版・資料存於 Firebase' : '公開示範・今天 ' + K.TODAY.replace(/-/g, '/')}</span></div></footer>`;
     fillLogos(L);
-    $('#nextQuote', L).onclick = () => {
-      ui.quoteIdx = (ui.quoteIdx + 1) % QUOTES.length; const n = quote();
-      $('#heroQuote', L).innerHTML = `<p>${esc(n.t)}</p>${n.a ? `<footer>${esc(n.a)}</footer>` : ''}`;
-    };
+
     if (ONLINE) return bindOnlineLogin(L);
     $$('[data-ltab]', L).forEach(b => b.onclick = () => { ui.loginTab = b.dataset.ltab; renderLogin(); });
     const enter = acc => {
@@ -2104,7 +2430,7 @@ window.KPI_CONFIG = {
     const switcher = $('#identitySwitch');
     if (switcher) {
       // 雲端版：只能在「自己的管理身分」與「自己的員工身分」之間切換（JIM/JERRY 填自己的週報）
-      const prof = ONLINE ? K.Store.profile : null;
+      const prof=window.HDL_SERVER?HDL_BOOT.profile:null;
       const ownMgr = prof ? MANAGERS.filter(m => m[0] === prof.role) : MANAGERS;
       const ownEmp = prof ? db().employees.filter(e => e.active && e.id === prof.app_id)
                           : db().employees.filter(e => e.active);
@@ -2126,12 +2452,10 @@ window.KPI_CONFIG = {
     const navA = ([id, label]) => `<a href="#/${id}" class="${id === v ? 'on' : ''}${SYS_NAV.has(id) ? ' sys' : ''}" ${SYS_NAV.has(id) ? `title="${label}" aria-label="${label}"` : ''}>${navIcon(id)}<span>${label}</span>${id === 'approve' && pending ? `<b class="count">${pending}</b>` : ''}${id === 'bpm' && myTodo ? `<b class="count">${myTodo}</b>` : ''}</a>`;
     const mainNav = NAV[role()].filter(n => !SYS_NAV.has(n[0])), sysNav = NAV[role()].filter(n => SYS_NAV.has(n[0]));
     $('#nav').innerHTML = mainNav.map(navA).join('') + (sysNav.length ? `<span class="nav-sys" aria-label="系統設定">${sysNav.map(navA).join('')}</span>` : '');
+    const allPages=$('#pageList')||document.createElement('select');allPages.id='pageList';allPages.setAttribute('aria-label','前往功能頁');allPages.innerHTML=NAV[role()].map(([id,name])=>'<option value="'+id+'">'+name+'</option>').join('');allPages.value=v;allPages.onchange=()=>{location.hash='#/'+allPages.value};$('#nav').before(allPages);
     $('#quick').innerHTML = QUICK[role()].map(([id, label]) => `<a href="#/${id}" class="${id === v ? 'on' : ''}">${navIcon(id)}<span>${label}</span></a>`).join('');
-    $('#demoInfo').textContent = ONLINE ? `雲端版・資料存於 Firebase・${ui.authEmail || ''}・今天 ${K.TODAY.replace(/-/g, '/')}（${K.weekLabel(K.CUR_WEEK)}）` : `個人化試行版・今天 ${K.TODAY.replace(/-/g, '/')}（${K.weekLabel(K.CUR_WEEK)}）`;
-    const sq = $('#stripQuote');
-    const show = () => { const q = quote(); sq.textContent = q.t + (q.a ? '　— ' + q.a : ''); };
-    show(); clearInterval(quoteTimer);
-    quoteTimer = setInterval(() => { ui.quoteIdx = (ui.quoteIdx + 1) % QUOTES.length; sq.classList.add('fade'); setTimeout(() => { show(); sq.classList.remove('fade'); }, 300); }, 9000);
+    $('#demoInfo').textContent=(window.HDL_SERVER?'多人版':'示範資料，請勿輸入真實個資')+' ・ '+K.TODAY+' ・ '+K.weekLabel(K.CUR_WEEK);
+    $('#stripQuote').textContent='';
     fillLogos($('#app'));
   }
 
@@ -2158,11 +2482,12 @@ window.KPI_CONFIG = {
     const views = { stock: viewStock, bpm: viewBpm, home: viewHome, dashboard: viewDashboard, review: viewReview, approve: viewApprove, logs: viewLogs, rules: viewRules, people: viewPeople, data: viewData, weekly: viewWeekly };
     const main = $('#main');
     main.innerHTML = views[v]();
+    enrich(main,v);
     const mount = mounts[v];
     if (mount) mount(main);
     $$('[data-btodo],[data-bmine]', main).forEach(x => x.addEventListener('click', () => Object.assign(ui, { bpmTab: x.hasAttribute('data-bmine') ? 'mine' : 'todo', bpmOpen: null, bpmNew: null, bpmEdit: null })));
     bindPeriod(main);
-    $$('[data-jump]', main).forEach(b => b.onclick = ev => { ev.preventDefault(); const t = document.getElementById(b.dataset.jump); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    $$('[data-jump]', main).forEach(b => b.onclick = ev => { ev.preventDefault(); const t = document.getElementById(b.dataset.jump); if(t?.tagName==='DETAILS')t.open=true;if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     window.scrollTo(0, 0);
     return true;
   }
@@ -2183,7 +2508,7 @@ window.KPI_CONFIG = {
   }
   function bindPeriod(root) {
     $$('[data-ptype]', root).forEach(b => b.onclick = () => {
-      const t = b.dataset.ptype, w = Math.max(1, K.CUR_WEEK - 1);
+      const t = b.dataset.ptype, w = Math.max(1, K.CUR_WEEK);
       ui.period = { type: t, val: t === 'week' ? w : t === 'month' ? K.weekMonth(w) : t === 'quarter' ? K.weekQuarter(w) : C.year };
       render();
     });
@@ -2295,13 +2620,13 @@ window.KPI_CONFIG = {
         <div><p class="eyebrow">MY DASHBOARD・我的首頁</p><h1>${greet}，${esc(e.name)}</h1><p class="head-quote">「${esc(q.t)}」</p></div>
       </header>
       <section class="status-bar">
-        <div><span class="muted">本週 ${K.weekLabel(K.CUR_WEEK)}</span><b>週報：${cur ? STATUS[cur.status] : '尚未填寫'}</b><span class="muted">截止 ${K.deadline(K.CUR_WEEK).replace('T', ' ')}・本週已記錄缺失 ${ls.miss} 件、客訴 ${ls.complaint} 件</span></div>
-        <div class="btn-row"><a class="btn ghost" href="#/logs">＋ 記一筆</a><a class="btn" href="#/weekly">填寫本週週報</a></div>
+        <div><span class="muted">本週 ${K.weekLabel(K.CUR_WEEK)}</span><b>週報：${!K.firstSubmit(cur)&&K.passed(K.CUR_WEEK)?'已逾期，請立即補交':cur?STATUS[cur.status]:'尚未填寫'}</b><span class="muted">截止 ${K.deadline(K.CUR_WEEK).replace('T', ' ')}・本週已記錄缺失 ${ls.miss} 件、客訴 ${ls.complaint} 件</span></div>
+        <div class="btn-row"><a class="btn ghost" href="#/logs">＋ 記一筆</a><a class="btn" href="#/weekly" data-thisweek>填寫本週週報</a></div>
       </section>
       ${(() => { const td = window.BPM.pendingFor(e.id), rt = db().forms.filter(f => f.applicant === e.id && f.status === 'returned');
         return (td.length ? `<a class="alert" href="#/bpm" data-btodo>有 <b>${td.length}</b> 張電子表單等你簽核（${td.map(f => window.BPM.TPL[f.type].name).join('、')}）→</a>` : '') +
           (rt.length ? `<a class="alert bad" href="#/bpm" data-bmine>你有 ${rt.length} 張申請被退回，請修改後重新送出 →</a>` : ''); })()}
-      ${myImprovements(e)}`;
+      ${ordersPanel(true)}${myImprovements(e)}`;
     if (!w) return head + '<section class="card"><p class="empty">還沒有送出的週報，送出第一份週報後這裡會出現圖表。</p></section>';
     const s = K.kpiSummary(e, [w]);
     const wp = K.weekPoints(e, w);
@@ -2401,7 +2726,7 @@ window.KPI_CONFIG = {
   /* ---------- 總覽（管理者、資料庫層） ---------- */
   function viewDashboard() {
     const weeks = pWeeks();
-    const emps = db().employees.filter(e => e.active);
+    const emps=db().employees.filter(e=>weeks.some(w=>K.eligible(e,w))).map(e=>K.forPeriod(e,weeks));
     const sums = emps.map(e => ({ e, s: K.periodSummary(e, weeks) }));
     const comps = sums.filter(x => x.s.comp != null);
     const avg = comps.length ? comps.reduce((a, x) => a + x.s.comp, 0) / comps.length : null;
@@ -2411,7 +2736,7 @@ window.KPI_CONFIG = {
     const exp = sums.reduce((a, x) => a + x.s.expected, 0), sub = sums.reduce((a, x) => a + x.s.submitted, 0);
     const pending = Object.values(db().reports).filter(r => r.status === 'submitted');
     const missing = [];
-    for (const e of emps) for (const w of weeks) { const r = K.getR(e.id, w); if (w < K.CUR_WEEK && !K.counted(r) && !K.firstSubmit(r)) missing.push({ e, w }); }
+    for (const e of emps) for (const w of weeks) { const r = K.getR(e.id, w); if (K.eligible(e,w) && K.passed(w) && !K.counted(r) && !K.firstSubmit(r)) missing.push({ e, w }); }
     const imps = K.improvements();
     const impReview = imps.filter(it => it.status === 'review').length, impLate = imps.filter(it => it.status === 'late').length;
     const fixes = (db().logFixes || []).filter(x => x.status === 'open').length;
@@ -2436,28 +2761,29 @@ window.KPI_CONFIG = {
     }
     return `
       <header class="page-head">
-        <div><p class="eyebrow">MANAGER DASHBOARD・主管總覽</p><h1>${pLabel()}</h1><p class="head-quote">「${esc(quote().t)}」</p></div>
+      <div><p class="eyebrow">主管總覽　｜　績效期間</p><h1>${pLabel()}</h1></div>
         ${periodPicker()}
       </header>
-      <section class="todo" aria-label="待辦事項">${todo.map(t => `<a class="todo-item ${t.n ? (t.bad ? 'is-bad' : 'is-on') : 'is-zero'}" href="${t.href || '#'}" ${t.jump ? `data-jump="${t.jump}"` : ''} ${t.btodo ? 'data-btodo' : ''}><strong class="num">${t.n}</strong><b>${t.label}</b><span>${esc(t.sub)}</span></a>`).join('')}</section>
-      <div class="sec-row"><div class="sec-title"><span class="zh">模組總覽</span><span class="en">MODULES</span></div><span class="muted small">點標題進入各模組；數字＝${pLabel()}（庫存為最新月報）</span></div>
+      ${attention()}      <section class="todo" aria-label="待辦事項">${todo.map(t => `<a class="todo-item ${t.n ? (t.bad ? 'is-bad' : 'is-on') : 'is-zero'}" href="${t.href || '#'}" ${t.jump ? `data-jump="${t.jump}"` : ''} ${t.btodo ? 'data-btodo' : ''}><strong class="num">${t.n}</strong><b>${t.label}</b><span>${esc(t.sub)}</span></a>`).join('')}</section>
+      <div class="sec-row"><div class="sec-title"><span class="zh">營運追蹤</span></div><span class="muted small">績效依選期，簽核與改善為目前狀態，庫存依最新月報</span></div>
       <section class="mods">
         ${modPanel('review', '績效 KPI', '績效檢核表', [
-          { k: '團隊綜合達成率', v: pct(avg), s: LIGHT[K.lightOf(avg)], cls: 'l-' + K.lightOf(avg) },
-          { k: '週報繳交率', v: exp ? pct(sub / exp * 100, 0) : '—', s: `${sub}／${exp} 份` },
-          { k: '本期積分合計', v: sign(tPts), s: `${emps.length} 位內勤人員` },
+          { k: '團隊綜合達成率', href:'#/dashboard',jump:'staff',v: precise(avg), s: LIGHT[K.lightOf(avg)], cls: 'l-' + K.lightOf(avg) },
+          { k: '週報繳交率', href:'#/dashboard',jump:'staff',v: exp ? precise(sub / exp * 100) : '—', s: `${sub}／${exp} 份・依首送` },
+          { k: '本期積分合計', href:'#/dashboard',jump:'staff',v: sign(tPts), s: `${emps.length} 位內勤人員` },
           { k: '紅燈指標', v: String(issues.length), s: '本期未達標項目', bad: issues.length > 0, href: '#/dashboard', jump: 'issueList' }])}
         ${modPanel('bpm', '簽核中心', '電子簽核', bpmCatCells(), `待我簽核 ${bTd.length} 件${bOd ? `・<b class="bad">${bOd} 件逾時</b>` : ''}`)}
         ${modPanel('stock', '庫存管理', '庫存儀表板', stockCells())}
         ${modPanel('logs', '異常與改善', '日常紀錄', [
-          { k: '缺失率', v: tVol ? pct(tMiss / tVol * 100, 2) : '—', s: `缺失 ${tMiss} 件／處理 ${tVol.toLocaleString()} 件` },
-          { k: '客訴', v: tComp + ' 件', s: tVol ? '客訴率 ' + pct(tComp / tVol * 100, 2) : '本期', bad: tComp > 0 },
+        {k:'同週缺失率',href:'#/dashboard',jump:'quality',v:tVol?pct(tMiss/tVol*100,2):'—',s:'已報 '+tMiss+'／'+tVol+' 件・各職別明細'},
+        {k:'即時客訴',href:'#/dashboard',jump:'quality',v:sums.reduce((n,x)=>n+x.s.rawComplaint,0)+' 件',s:'含尚未交週報的紀錄'},
           { k: '改善待驗收', v: String(impReview), s: '員工已回報完成', href: '#/dashboard', jump: 'impTrack' },
           { k: '改善逾期', v: String(impLate), s: '超過預計完成日', bad: impLate > 0, href: '#/dashboard', jump: 'impTrack' }])}
       </section>
+      ${quality(sums)}
       <div class="sec-row"><div class="sec-title"><span class="zh">績效分析</span><span class="en">KPI ANALYTICS</span></div></div>
       ${(() => {
-        const rw = recentWeeks(12);
+        const rw=weeks.slice(-12);
         const per = emps.map(e => rw.map(w => K.kpiSummary(e, [w]).comp));
         const team = rw.map((_, i) => avgOf(per.map(p => p[i])));
         const focus = weeks[weeks.length - 1];
@@ -2466,7 +2792,7 @@ window.KPI_CONFIG = {
         return `
       <div class="grid2">
         <section class="card">
-          <div class="card-head"><h2>團隊每週綜合達成率曲線</h2><p>粗線＝團隊平均；細線＝個人（滑鼠移上去看姓名）</p></div>
+          <div class="card-head"><h2>所選期間最近 12 週達成率</h2><p>粗線＝團隊平均；細線＝個人（滑鼠移上去看姓名）</p></div>
           ${lineChart({ labels: rw.map(w => 'W' + w), series: [{ name: '團隊平均', vals: team }].concat(emps.map((e, i) => ({ name: e.name, vals: per[i] }))), hl, aria: '團隊近 12 週綜合達成率' })}
           <p class="chart-note"><span class="key k-g"></span>綠線 ${db().settings.thresholds.green}% 達標　<span class="key k-y"></span>黃線 ${db().settings.thresholds.yellow}% 需留意</p>
         </section>
@@ -2489,14 +2815,14 @@ window.KPI_CONFIG = {
         ${dayChart(emps.map(e => e.id), K.CUR_WEEK)}
       </section>`; })()}
       <section class="card">
-        <div class="card-head row"><div><h2>人員績效</h2><p>單項計分上限 100%；綜合達成率 = 各項計分 × 權重</p></div>
+        <div class="card-head row"><div><h2 id="staff">人員績效 · 部門篩選僅適用本表</h2><p>單項計分上限 100%；綜合達成率 = 各項計分 × 權重</p></div>
           <div class="head-tools"><select id="dashDept" aria-label="部門"><option value="all">全部部門</option>${depts.map(d => `<option ${d === ui.dashDept ? 'selected' : ''}>${esc(d)}</option>`).join('')}</select>
           <select id="dashSort" aria-label="排序">${[['risk', '風險優先'], ['comp', '達成率高到低'], ['pts', '積分高到低'], ['missing', '缺交多到少']].map(o => `<option value="${o[0]}" ${ui.dashSort === o[0] ? 'selected' : ''}>${o[1]}</option>`).join('')}</select></div></div>
         <div class="table-wrap"><table class="tbl">
           <thead><tr><th>人員</th><th>職位／部門</th><th class="r">綜合達成率</th><th>燈號</th><th class="r">缺失率</th><th class="r">客訴率</th><th class="r">本期積分</th><th class="r">年度累計</th><th class="r">週報</th><th></th></tr></thead>
           <tbody>${tableRows.map(({ e, s }) => `<tr>
             <td><b>${esc(e.name)}</b></td><td class="muted">${esc(e.role)}<br>${esc(e.dept)}</td>
-            <td class="r num">${pct(s.comp)}</td><td>${light(s.light)}</td>
+            <td class="r num">${precise(s.comp)}</td><td>${light(s.light)}</td>
             <td class="r num">${pct(s.missRate, 2)}</td><td class="r num">${pct(s.compRate, 2)}</td>
             <td class="r num">${sign(s.pts)}</td><td class="r num">${sign(s.yearPts)}</td>
             <td class="r num">${s.submitted}／${s.expected}</td>
@@ -2542,7 +2868,7 @@ window.KPI_CONFIG = {
   const ST = () => db().stock || (db().stock = {});
   const money = v => v == null || isNaN(v) ? '—' : 'NT$ ' + Math.round(v).toLocaleString('zh-TW');
   const wan = v => v == null || isNaN(v) ? '—' : (v >= 1e8 ? (v / 1e8).toFixed(2) + ' 億' : Math.round(v / 1e4).toLocaleString('zh-TW') + ' 萬');
-  const months = () => Object.keys(ST().snaps || {}).sort();
+  const months = () => Object.keys(ST().snaps || {}).filter(m=>m<=K.TODAY.slice(0,7)).sort();
   function stockCalc(m) {
     const st = ST(), snaps = st.snaps || {}, s = snaps[m];
     if (!s) return null;
@@ -2572,7 +2898,7 @@ window.KPI_CONFIG = {
     if (!ui.stockMonth || !ms.includes(ui.stockMonth)) ui.stockMonth = ms[ms.length - 1] || K.TODAY.slice(0, 7);
     const m = ui.stockMonth, c = stockCalc(m), whs = (C.stock || {}).warehouses || ['台北倉', '台南倉', '海外倉'];
     const sign1 = v => v == null ? '—' : (v > 0 ? '+' : '') + v.toFixed(1) + '%';
-    const prog = (chg, tg) => { if (chg == null) return ''; const p = Math.max(0, Math.min(100, chg / tg * 100)); return `<div class="prog"><i style="width:${p.toFixed(0)}%"></i></div><em>達成 ${p.toFixed(0)}%（目前 ${sign1(chg)}）</em>`; };
+    const prog = (chg, tg) => { if (chg == null) return ''; const p = Math.max(0, Math.min(100, chg / tg * 100)); return `<div class="prog"><i style="width:${p.toFixed(0)}%"></i></div><em>達成 ${precise(p)}（目前 ${sign1(chg)}）</em>`; };
     const card = (k, v, sub, extra = '', cls = '') => `<div class="sk ${cls}"><span>${k}</span><strong class="num">${v}</strong><em>${sub}</em>${extra}</div>`;
     const cards = c ? [
       card('三倉總庫存', money(c.total), whs.map(w => `${w} ${wan((c.s.wh || {})[w])}`).join('・')),
@@ -2631,6 +2957,7 @@ window.KPI_CONFIG = {
       </header>
       ${snapForm}${baseForm}
       ${c ? `<section class="sk-grid">${cards}</section>` : `<section class="card"><p class="empty">還沒有庫存月報。${canStock() ? '請按「＋ 登錄月報」輸入月底的各倉庫存金額；呆滯料可直接匯入 ERP 的「貨品庫存呆滯報表」。' : ''}</p></section>`}
+      ${ordersPanel(false,m)}
       <div class="grid2">
         <section class="card"><div class="card-head"><h2>近 12 個月庫存走勢</h2><p>總庫存與呆滯料金額；綠線＝年度庫存目標</p></div>${chart}</section>
         <section class="card"><div class="card-head row"><div><h2>呆滯料帳齡</h2><p>${dl ? `${esc(dl.source || '')}・製表 ${esc(dl.asOf || '')}・${rows.length} 項・合計 ${wan(dTot)}` : '尚未匯入呆滯料表'}</p></div>
@@ -2698,10 +3025,10 @@ window.KPI_CONFIG = {
   }
   function viewReview() {
     const isUser = role() === 'user';
-    const emps = db().employees.filter(e => e.active);
+    const emps=db().employees.filter(e=>e.active||pWeeks().some(w=>K.getR(e.id,w)));
     if (isUser) ui.reviewEmp = ui.session;
-    if (!ui.reviewEmp || !K.emp(ui.reviewEmp)) ui.reviewEmp = emps[0].id;
-    const e = K.emp(ui.reviewEmp);
+    if(!emps.length)return '<p>此期間無在職人員</p>';    if (!ui.reviewEmp || !K.emp(ui.reviewEmp)) ui.reviewEmp = emps[0].id;
+    const e=K.forPeriod(K.emp(ui.reviewEmp),pWeeks());
     const weeks = pWeeks();
     const s = K.periodSummary(e, weeks);
     const subs = subPeriods();
@@ -2726,7 +3053,7 @@ window.KPI_CONFIG = {
           <div><span>考核期間</span><b>${pLabel()}</b></div><div><span>週報</span><b>${s.submitted}／${s.expected} 份</b></div>
         </div>
         <div class="tiles in-sheet">
-          <div class="tile"><span>綜合達成率</span><strong>${pct(s.comp)}</strong>${light(s.light)}</div>
+          <div class="tile"><span>綜合達成率</span><strong>${precise(s.comp)}</strong>${light(s.light)}</div>
           <div class="tile"><span>缺失率</span><strong>${pct(s.missRate, 2)}</strong><em>本人 ${s.miss} 件／${esc(s.volLabel)} ${s.vol.toLocaleString()}</em></div>
           <div class="tile"><span>客訴率</span><strong>${pct(s.compRate, 2)}</strong><em>本人客訴 ${s.complaint} 件</em></div>
           <div class="tile"><span>本期積分</span><strong>${sign(s.pts)}</strong><em>年度累計 ${sign(s.yearPts)}</em></div>
@@ -2778,8 +3105,8 @@ window.KPI_CONFIG = {
           : '<p class="empty">本期沒有缺失或客訴紀錄。</p>'}
       </section>
       <section class="card">
-        <div class="card-head"><h2>六、主管評語</h2>${ev.at ? `<p>最後更新 ${esc(ev.at.replace('T', ' '))}</p>` : ''}</div>
-        ${['admin', 'gm'].includes(role())
+        <div class="card-head"><h2>六、主管評語</h2>${ev.at ? `<p>${esc(ev.by||'')}　最後更新 ${esc(ev.at.replace('T', ' '))}</p>` : ''}</div>
+        ${['admin', 'gm'].includes(role())&&Policy.person(ui.session)!==e.id
           ? `<textarea id="evText" rows="4" placeholder="本期表現、需要改善的地方、下期重點">${esc(ev.comment || '')}</textarea><div class="actions"><button class="btn" id="evSave">儲存評語</button></div>`
           : `<p class="${ev.comment ? '' : 'empty'}">${esc(ev.comment || '主管尚未填寫評語。')}</p>`}
       </section>`;
@@ -2787,7 +3114,7 @@ window.KPI_CONFIG = {
 
   /* ---------- 週報審核（管理者） ---------- */
   function weekReportDetail(e, w, r) {
-    const s = K.kpiSummary(e, [w]);
+    const s = K.computeKpi(e, [w]);
     const ls = K.logStats(e.id, [w]);
     return `
       <div class="table-wrap"><table class="tbl">
@@ -2812,11 +3139,12 @@ window.KPI_CONFIG = {
     const P = db().settings.points;
     return `
       <header class="page-head"><div><p class="eyebrow">週報審核</p><h1>待審核 ${list.length} 份</h1></div></header>
-      ${list.length ? list.map(r => { const e = K.emp(r.empId); const key = K.rKey(r.empId, r.week); const open = ui.approveOpen === key;
+      ${recheckPanel()}
+      ${list.length ? list.map(r => { const e = K.at(K.emp(r.empId),r.week); const key = K.rKey(r.empId, r.week); const open = ui.approveOpen === key&&Policy.person(ui.session)!==r.empId;
         const first = K.firstSubmit(r), late = first > K.deadline(r.week);
         return `<section class="card">
           <div class="card-head row"><div><h2>${esc(e.name)}・${K.weekLabel(r.week)}</h2><p>${esc(e.role)}｜首次送出 ${esc(first.replace('T', ' '))}${r.resubmittedAt ? `｜修正重送 ${esc(r.resubmittedAt.replace('T', ' '))}` : ''}${late ? '<span class="badge warn">逾期</span>' : '<span class="badge ok">準時</span>'}</p></div>
-            <button class="btn ${open ? 'ghost' : ''}" data-toggle="${key}">${open ? '收合' : '開啟審核'}</button></div>
+            <button class="btn ${open ? 'ghost' : ''}" ${Policy.person(ui.session)===r.empId?'disabled title="請交由其他主管核准"':''} data-toggle="${key}">${open ? '收合' : Policy.person(ui.session)===r.empId?'本人迴避':'開啟審核'}</button></div>
           ${open ? `${weekReportDetail(e, r.week, r)}
             <div class="approve-form">
               <label>主管加分（0～${P.bonusMax}）<select id="bonus">${Array.from({ length: P.bonusMax + 1 }, (_, i) => `<option value="${i}" ${Number(r.bonus) === i ? 'selected' : ''}>${i ? '+' + i : 0}</option>`).join('')}</select></label>
@@ -2846,7 +3174,7 @@ window.KPI_CONFIG = {
     };
   }
   function viewWeekly() {
-    const e = me();
+    const e=K.at(me(),ui.weeklyWeek);
     const w = ui.weeklyWeek;
     const r = K.getR(e.id, w);
     const editable = !r || r.status === 'draft' || r.status === 'returned';
@@ -2854,7 +3182,7 @@ window.KPI_CONFIG = {
     const vals = (r && r.values) || {};
     const STATUS = { draft: ['草稿', ''], submitted: ['已送出・待審核', 'warn'], approved: ['已核准・已鎖定', 'ok'], returned: ['已退回・請修改', 'bad'] };
     const st = r ? STATUS[r.status] : ['尚未填寫', ''];
-    const weeksOpt = []; for (let x = K.CUR_WEEK; x >= 1; x--) { const rr = K.getR(e.id, x); weeksOpt.push(`<option value="${x}" ${x === w ? 'selected' : ''}>${K.weekLabel(x)}・${rr ? STATUS[rr.status][0] : (x < K.CUR_WEEK ? '未交' : '尚未填寫')}</option>`); }
+    const weeksOpt = []; for (let x = K.CUR_WEEK; x >= 1; x--) { if(!K.eligible(e,x))continue;const rr = K.getR(e.id, x); weeksOpt.push(`<option value="${x}" ${x === w ? 'selected' : ''}>${K.weekLabel(x)}・${rr ? STATUS[rr.status][0] : (K.passed(x) ? '未交' : '尚未填寫')}</option>`); }
     const dis = editable ? '' : 'disabled';
     const field = (k, f, label, val, extra = '') => `<label class="fld"><span>${esc(label)}</span><input type="number" min="0" step="${f === 'sum' ? '0.1' : '1'}" inputmode="decimal" data-k="${k.id}" data-f="${f}" value="${val === undefined || val === null ? '' : val}" ${dis} ${extra}></label>`;
     const rows = K.kpisFor(e.role).map(k => {
@@ -2911,21 +3239,21 @@ window.KPI_CONFIG = {
   function viewLogs() {
     const isUser = role() === 'user';
     const emps = db().employees.filter(e => e.active);
-    const formEmp = isUser ? me() : K.emp(ui.logFormEmp) || emps[0];
+    const formEmp = isUser ? me() : K.emp(ui.logFormEmp) || emps[0]; if(!formEmp)return '<p>尚無在職人員</p>';
     ui.logFormEmp = formEmp.id;
     const cats = K.catsFor(formEmp.role);
     const weekSet = ui.logWeek === 'all' ? null : Number(ui.logWeek);
     let list = db().logs.filter(l => (isUser ? l.empId === ui.session : (ui.logEmp === 'all' || l.empId === ui.logEmp)) && (!weekSet || K.logWeek(l) === weekSet));
     list = list.sort((a, b) => a.date === b.date ? (a.id < b.id ? 1 : -1) : (a.date < b.date ? 1 : -1));
     const locked = l => K.counted(K.getR(l.empId, K.logWeek(l)));
-    const canDel = l => role() !== 'user' || (l.empId === ui.session && !locked(l));
+    const canDel=l=>!locked(l)&&(role()!=='user'||l.empId===ui.session);
     const editing = ui.logEditId ? db().logs.find(l => l.id === ui.logEditId && canDel(l)) : null;
     if (!editing) ui.logEditId = null;
     const fix = ui.logFixId ? (db().logFixes || []).find(x => x.id === ui.logFixId) : null;
     const fixes = (db().logFixes || []).filter(x => x.status === 'open' && (isUser ? x.empId === ui.session : true));
     const openFix = id => (db().logFixes || []).some(x => x.logId === id && x.status === 'open');
     const ed = editing || {};
-    const needReason = !isUser && editing && locked(editing);
+    const needReason=!isUser&&editing&&(locked(editing)||fix);
     const weekOpts = ['<option value="all">全部週次</option>'];
     for (let w = K.CUR_WEEK; w >= 1; w--) weekOpts.push(`<option value="${w}" ${String(w) === String(ui.logWeek) ? 'selected' : ''}>${K.weekLabel(w)}</option>`);
     return `
@@ -2949,7 +3277,7 @@ window.KPI_CONFIG = {
       ${fixes.length ? `<section class="card"><div class="card-head"><h2>更正申請（${fixes.length}）</h2><p>${isUser ? '已送出週報的紀錄要更正，由主管或資料管理員處理' : '員工對已送出週報的紀錄提出更正，請修改或結案'}</p></div>
         <div class="table-wrap"><table class="tbl"><thead><tr><th>申請時間</th>${isUser ? '' : '<th>人員</th>'}<th>紀錄</th><th>更正內容</th><th></th></tr></thead>
         <tbody>${fixes.map(x => { const l = db().logs.find(y => y.id === x.logId) || {}; return `<tr><td class="num">${esc(x.at.replace('T', ' '))}</td>${isUser ? '' : `<td>${esc((K.emp(x.empId) || {}).name)}</td>`}<td>${esc(l.date || '（已刪除）')} ${esc(l.cat || '')} × ${esc(l.qty || '')}・${esc(l.resp || '')}</td><td>${esc(x.reason)}</td>
-          <td>${isUser ? '<span class="muted small">處理中</span>' : `<div class="btn-row"><button class="btn sm" data-fix-edit="${x.id}">修改這筆</button><button class="btn sm ghost" data-fix-close="${x.id}">不需更正</button></div>`}</td></tr>`; }).join('')}</tbody></table></div></section>` : ''}
+          <td>${isUser ? '<span class="muted small">處理中</span>' : `<div class="btn-row"><button class="btn sm" data-fix-edit="${x.id}">${locked(l)?'退回重審':'修改這筆'}</button><button class="btn sm ghost" data-fix-close="${x.id}">不需更正</button></div>`}</td></tr>`; }).join('')}</tbody></table></div></section>` : ''}
       <section class="card">
         <div class="card-head row"><h2>紀錄清單（${list.length} 筆）</h2>
           <div class="head-tools"><select id="lfWeek" aria-label="週次">${weekOpts.join('')}</select>
@@ -2961,7 +3289,7 @@ window.KPI_CONFIG = {
             return `<tr class="${l.id === ui.logEditId ? 'editing' : ''}"><td class="num">${l.date}</td>${isUser ? '' : `<td>${esc((K.emp(l.empId) || {}).name)}</td>`}<td>${esc(l.cat)}</td><td><span class="kind k-${esc(c.kind)}">${esc(c.kind)}</span></td>
             <td class="r num">${l.qty}</td><td class="r num">${l.value === '' || l.value == null ? '' : l.value}</td><td>${esc(l.resp)}</td><td>${esc(l.desc)}${(l.edits || []).length ? `<br><span class="muted small" title="${esc(hist)}">已修改 ${l.edits.length} 次</span>` : ''}</td>
             <td>${ct.yes ? '是' : '<span class="muted">否</span>'}<br><span class="muted small">${ct.why}</span></td>
-            <td><div class="btn-row">${canDel(l) ? `<button class="btn sm ghost" data-edit-log="${l.id}">修改</button><button class="btn sm ghost" data-del-log="${l.id}">刪除</button>` : (isUser && l.empId === ui.session ? (openFix(l.id) ? '<span class="muted small">更正申請中</span>' : `<button class="btn sm ghost" data-fix-log="${l.id}">申請更正</button>`) : '')}</div></td></tr>`; }).join('')}</tbody>
+            <td><div class="btn-row">${canDel(l) ? `<button class="btn sm ghost" data-edit-log="${l.id}">修改</button><button class="btn sm ghost" data-del-log="${l.id}">刪除</button>` : (isUser && l.empId === ui.session ? (openFix(l.id) ? '<span class="muted small">更正申請中</span>' : `<button class="btn sm ghost" data-fix-log="${l.id}">申請更正</button>`) : '<span class="muted">需退回重審</span>')}</div></td></tr>`; }).join('')}</tbody>
         </table></div>` : '<p class="empty">這段期間沒有紀錄。</p>'}
       </section>`;
   }
@@ -2999,7 +3327,7 @@ window.KPI_CONFIG = {
         </div>
       </section>
       ${(db().ruleLog || []).length ? `<section class="card"><div class="card-head"><h2>規則異動紀錄</h2><p>最近 5 次</p></div><ul class="plain">${db().ruleLog.slice(-5).reverse().map(x => `<li>${esc(x.at.replace('T', ' '))}・${esc(x.by)}・${x.retro ? `追溯重算 ${x.n} 份已核准週報` : '僅套用未核准週報'}</li>`).join('')}</ul></section>` : ''}
-      ${edit ? '<div class="actions sticky"><p class="form-msg" id="rulesMsg" role="alert"></p><label class="chk"><input type="checkbox" id="rulesRetro"> 追溯重算已核准週報</label><button class="btn" id="rulesSave">儲存規則</button></div>' : ''}`;
+      ${edit ? '<div class="actions sticky"><p class="form-msg" id="rulesMsg" role="alert"></p><span class="muted">已核准版本永久保留</span><button class="btn" id="rulesSave">儲存規則</button></div>' : ''}`;
   }
 
   /* ---------- 人員管理 ---------- */
@@ -3009,14 +3337,14 @@ window.KPI_CONFIG = {
     return `
       <header class="page-head"><div><p class="eyebrow">人員管理</p><h1>豪得利人員主檔</h1></div></header>
       <section class="card">
-        <div class="card-head"><h2>人員清單</h2><p>停用的人員保留歷史資料，但不再出現在總覽與週報</p></div>
+       <div class="card-head"><h2>人員與考核期間</h2><p>週五落在任職區間才列應交。職位異動自下一份新建週報生效，既有週報保留當時職位。</p></div>
         <div class="table-wrap"><table class="tbl">
-          <thead><tr><th>編號</th><th>姓名</th><th>職位</th><th>部門</th><th>所屬公司</th><th>狀態</th></tr></thead>
+          <thead><tr><th>編號</th><th>姓名</th><th>職位</th><th>部門</th><th>所屬公司</th><th>起算日</th><th>結束日</th><th>狀態</th></tr></thead>
           <tbody>${emps.map(e => `<tr data-emp="${e.id}"><td class="muted">${e.id}</td>
             <td><input type="text" data-pf="name" value="${esc(e.name)}"></td>
             <td>${sel(C.roles, e.role, 'data-pf="role"')}</td><td>${sel(C.depts, e.dept, 'data-pf="dept"')}</td>
             <td>${sel(C.companies, e.company, 'data-pf="company"')}</td>
-            <td><label class="chk"><input type="checkbox" data-pf="active" ${e.active ? 'checked' : ''}> 啟用</label></td></tr>`).join('')}</tbody>
+      <td><input type="date" data-pf="start" value="${esc(e.start||'')}"></td><td><input type="date" data-pf="end" value="${esc(e.end||'')}"></td>            <td><label class="chk"><input type="checkbox" data-pf="active" ${e.active ? 'checked' : ''}> 啟用</label></td></tr>`).join('')}</tbody>
         </table></div>
         <div class="actions"><button class="btn ghost" id="addEmp">新增人員</button><button class="btn" id="saveEmp">儲存</button></div>
       </section>${ONLINE && role() === 'gm' ? `
@@ -3093,11 +3421,9 @@ window.KPI_CONFIG = {
         </div>
       </section>
       <section class="card">
-        <div class="card-head"><h2>${ONLINE ? '備份' : '備份與還原'}</h2><p>${ONLINE ? '資料存在 Firebase 雲端資料庫，可隨時下載本年度的完整備份（不含附件檔案）' : '個人化試行版資料存在這台電腦的瀏覽器；正式多人使用需改存雲端資料庫'}</p></div>
-        <div class="btn-row">
-          <button class="btn ghost" id="backup">下載完整備份（JSON）</button>
-          ${ONLINE ? '' : `<label class="btn ghost file">還原備份<input type="file" id="restore" accept="application/json,.json"></label>
-          <button class="btn danger" id="resetDemo">重設為個人化初始資料</button>`}
+      <div class="card-head"><h2>備份與復原</h2><p>包含本年度表單及附件，缺檔將中止。請妥善保管備份。${window.HDL_SERVER?'共用服務還原需由本機管理員離線執行。':'舊示範資料保留在原儲存區。'}</p></div>
+      <div class="btn-row"><button id="backup" class="btn">下載年度備份（含附件）</button>
+      ${window.HDL_SERVER?'':`<label class="btn ghost">還原備份<input id="restore" type="file" accept=".json" hidden></label><button class="btn ghost" id="resetDemo">重設本年示範資料</button>`}
         </div>
       </section>`;
   }
@@ -3124,7 +3450,7 @@ window.KPI_CONFIG = {
   const revokeAtt = () => { attUrls.forEach(u => URL.revokeObjectURL(u)); attUrls = []; };
   function hydrate(scope) {
     const ids = new Set($$('[data-att-open],[data-att-dl],[data-att-img]', scope).map(el => el.dataset.attOpen || el.dataset.attDl || el.dataset.attImg));
-    ids.forEach(id => B.Files.get(id).then(blob => {
+    ids.forEach(id => Promise.resolve().then(()=>B.Files.get(id)).then(blob => {
       const els = $$(`[data-att-open="${id}"],[data-att-dl="${id}"],[data-att-img="${id}"]`, scope);
       if (!blob) { els.forEach(el => { if (el.tagName === 'IMG') el.remove(); else { el.removeAttribute('href'); el.classList.add('off'); el.title = ONLINE ? '無法讀取此附件（沒有權限或已刪除）' : '這個瀏覽器沒有此檔案內容（可能是在其他電腦上傳）'; } }); return; }
       const url = URL.createObjectURL(blob); attUrls.push(url);
@@ -3172,7 +3498,7 @@ window.KPI_CONFIG = {
     const a = `data-fk="${fd.k}"`;
     let input;
     if (fd.type === 'select') input = `<select ${a}><option value="">請選擇</option>${fd.options.map(o => `<option ${o === val ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select>`;
-    else if (fd.type === 'emp') input = `<select ${a}><option value="">請選擇</option>${db().employees.filter(e => e.active && e.id !== ui.session).map(e => `<option value="${e.id}" ${e.id === val ? 'selected' : ''}>${esc(e.name)}（${esc(e.role)}）</option>`).join('')}</select>`;
+    else if (fd.type === 'emp') input = `<select ${a}><option value="">請選擇</option>${db().employees.filter(e => e.active && e.id !== Policy.person(ui.session)).map(e => `<option value="${e.id}" ${e.id === val ? 'selected' : ''}>${esc(e.name)}（${esc(e.role)}）</option>`).join('')}</select>`;
     else if (fd.type === 'kpi') { const ks = role() === 'user' ? K.kpisFor(me().role) : K.kpis();
       input = `<select ${a}><option value="">請選擇</option>${ks.map(k => `<option value="${k.id}" ${k.id === val ? 'selected' : ''}>${esc(k.name)}（${k.id}）</option>`).join('')}</select>`; }
     else if (fd.type === 'week') { const o = []; for (let w = K.CUR_WEEK; w >= 1; w--) o.push(`<option value="${w}" ${String(w) === String(val) ? 'selected' : ''}>${K.weekLabel(w)}</option>`); input = `<select ${a}>${o.join('')}</select>`; }
@@ -3302,7 +3628,7 @@ window.KPI_CONFIG = {
     stock(root) {
       const go = p => { Object.assign(ui, p); render(); };
       const sel = $('#stockMonth', root); if (sel) sel.onchange = () => go({ stockMonth: sel.value });
-      const nb = $('#stockNew', root); if (nb) nb.onclick = () => { const ms = months(); let n = K.TODAY.slice(0, 7); if (ms.includes(n)) { const [y, mo] = ms[ms.length - 1].split('-').map(Number); n = mo === 12 ? (y + 1) + '-01' : y + '-' + String(mo + 1).padStart(2, '0'); } go({ stockEdit: n, stockBase: false }); };
+    $('#stockNew',root).onclick=()=>go({stockEdit:K.TODAY.slice(0,7),stockBase:false});
       const eb = $('#stockEditBtn', root); if (eb) eb.onclick = () => go({ stockEdit: ui.stockMonth, stockBase: false });
       const bb = $('#stockBaseBtn', root); if (bb) bb.onclick = () => go({ stockBase: true, stockEdit: null });
       const sc = $('#stockCancel', root); if (sc) sc.onclick = () => go({ stockEdit: null });
@@ -3311,12 +3637,14 @@ window.KPI_CONFIG = {
       if (sf) sf.onsubmit = ev => { ev.preventDefault(); const fd = new FormData(sf), st = ST(); st.snaps = st.snaps || {};
         const mo = fd.get('month'), n = k => fd.get(k) === '' ? null : +fd.get(k), wh = {};
         for (const [k, v] of fd.entries()) if (k.startsWith('wh:')) wh[k.slice(3)] = +v || 0;
-        const dl = st.deadList, dead = n('dead') ?? (dl ? Math.round(dl.rows.reduce((s, x) => s + x.value, 0)) : 0);
+      const dead=n('dead');if(dead==null)return toast('請核對並填寫本月呆滯料金額','err');
+      const msg=Policy.stock(mo,{wh,dead,cogs:n('cogs'),overdueAmt:n('overdueAmt'),overdueCnt:n('overdueCnt'),transitAmt:n('transitAmt'),transitQty:n('transitQty')},K.TODAY);
+      if(msg)return toast(msg,'err');if(st.snaps[mo]&&!confirm('覆核後更新 '+mo+' 既有月報？'))return;
         st.snaps[mo] = { wh, dead, cogs: n('cogs'), overdueAmt: n('overdueAmt'), overdueCnt: n('overdueCnt'), transitAmt: n('transitAmt'), transitQty: n('transitQty'), note: fd.get('note') || '', by: ui.session, at: K.nowStamp() };
         if (saveOk('已儲存 ' + mo + ' 庫存月報')) go({ stockEdit: null, stockMonth: mo }); };
       const bf = $('#baseForm', root);
       if (bf) bf.onsubmit = ev => { ev.preventDefault(); const fd = new FormData(bf), st = ST();
-        st.base = { year: +fd.get('year'), stock: +fd.get('stock'), dead: +fd.get('dead') }; st.targets = { stock: +fd.get('tStock'), dead: +fd.get('tDead') };
+      if(+fd.get('dead')>+fd.get('stock')||['tStock','tDead'].some(k=>+fd.get(k)>=0||+fd.get(k)<-100))return toast('請核對年初金額及降幅（−100 至 0 之間）','err');        st.base = { year: +fd.get('year'), stock: +fd.get('stock'), dead: +fd.get('dead') }; st.targets = { stock: +fd.get('tStock'), dead: +fd.get('tDead') };
         if (saveOk('已更新年度基準與目標')) go({ stockBase: false }); };
       const df = $('#deadFile', root);
       if (df) df.onchange = async () => { const f = df.files[0]; if (!f) return;
@@ -3404,7 +3732,7 @@ window.KPI_CONFIG = {
         let busy = false;
         form.onsubmit = async ev => {
           ev.preventDefault(); if (busy) return;
-          const v = read(), err = B.validate(type, v, ui.session);
+          const v = read(), err = B.validate(type, v, ui.session,editing?.id);
           if (err) { msg.textContent = err; return; }
           const btn = $('button[type=submit]', form), label = btn.textContent;
           busy = true; btn.disabled = true;
@@ -3418,7 +3746,7 @@ window.KPI_CONFIG = {
             if (editing) { B.resubmit(editing, v, ui.session, at); id = editing.id; }
             else id = B.create(type, v, ui.session, at).id;
             clearTimeout(dt); if (db().bpmDrafts) delete db().bpmDrafts[dKey];
-            if (!saveOk(editing ? '已重新送出' : '已送出申請')) { await B.dropFiles(stored); return; }
+            if (!saveOk(editing ? '已重新送出' : '已送出申請') || !await K.Store.flush()) { await B.dropFiles(stored); return; }
             done = true;
             // 修改時移除的舊附件：沒有其他表單（例如轉開的用印單）使用時才刪除檔案本體
             if (before) for (const k in upl) B.dropFiles((before[k] || []).map(B.fileMeta).filter(m => m.id && !attUsed(m.id)));
@@ -3468,7 +3796,7 @@ window.KPI_CONFIG = {
       const sv = $('#evSave', root);
       if (sv) sv.onclick = () => {
         const d = db(); d.evals = d.evals || {};
-        d.evals[`${ui.reviewEmp}|${ui.period.type}|${ui.period.val}`] = { comment: $('#evText').value.trim(), at: K.nowStamp() };
+        d.evals[`${ui.reviewEmp}|${ui.period.type}|${ui.period.val}`] = { by:ui.session,comment: $('#evText').value.trim(), at: K.nowStamp() };
         if (saveOk('評語已儲存')) render();
       };
     },
@@ -3476,20 +3804,20 @@ window.KPI_CONFIG = {
       $$('[data-toggle]', root).forEach(b => b.onclick = () => { ui.approveOpen = ui.approveOpen === b.dataset.toggle ? null : b.dataset.toggle; render(); });
       $$('[data-approve]', root).forEach(b => b.onclick = () => {
         const r = db().reports[b.dataset.approve];
-        r.status = 'approved'; r.bonus = Number($('#bonus').value); r.comment = $('#cmt').value.trim(); r.approvedAt = K.nowStamp();
-        r.rules = K.ruleSnapshot(null, K.emp(r.empId).role); // 鎖定核准當下的計分規則，日後改規則不影響這一週
+      if(!r||r.status!=='submitted'||Policy.person(ui.session)===r.empId)return toast('禁止本人審核','err');r.approvedBy=ui.session;        r.status = 'approved'; r.bonus = Number($('#bonus').value); r.comment = $('#cmt').value.trim(); r.approvedAt = K.nowStamp();
+      r.rules=K.ruleSnapshot(null,r.position.role);
         if (saveOk('已核准並鎖定')) { ui.approveOpen = null; render(); }
       });
       $$('[data-return]', root).forEach(b => b.onclick = () => {
         const c = $('#cmt').value.trim();
         if (!c) { toast('退回時請填寫主管意見'); $('#cmt').focus(); return; }
         const r = db().reports[b.dataset.return];
-        r.status = 'returned'; r.comment = c; r.returnedAt = K.nowStamp();
+      if(Policy.person(ui.session)===r.empId)return toast('禁止本人審核','err');r.returnedBy=ui.session;        r.status = 'returned'; r.comment = c; r.returnedAt = K.nowStamp();
         if (saveOk('已退回，準時與否仍以首次送出時間計算')) { ui.approveOpen = null; render(); }
       });
     },
     weekly(root) {
-      const e = me();
+    const e=K.at(me(),ui.weeklyWeek);
       const week = ui.weeklyWeek;
       $('#wkSel', root).onchange = ev => { ui.weeklyWeek = Number(ev.target.value); if (!render()) { ui.weeklyWeek = week; ev.target.value = week; } };
       const form = $('#wkForm', root);
@@ -3517,7 +3845,7 @@ window.KPI_CONFIG = {
           if (row.light === 'r') reds.push(row);
         }
         const comp = ws ? sc / ws : null;
-        $('#liveTotal', root).innerHTML = `<span>當週綜合</span><b class="num">${pct(comp)}</b>${light(K.lightOf(comp))}`;
+        $('#liveTotal', root).innerHTML = `<span>${ws<100?'暫算・已計權重 '+ws+'%':'當週綜合'}</span><b class="num">${pct(comp)}</b>${light(K.lightOf(comp))}`;
         // 和最新日常紀錄比對：先存草稿、後補紀錄時，提醒並可一鍵更新
         diffs = [];
         if (editable) {
@@ -3577,14 +3905,14 @@ window.KPI_CONFIG = {
         if (numErrors(data).length) { if (auto) { auto.textContent = '有欄位需修正，尚未自動儲存'; auto.className = 'auto-state bad'; } return false; }
         const key = K.rKey(e.id, week), old = db().reports[key] || {};
         if (old.status === 'submitted' || old.status === 'approved') { dirty = false; return true; }
-        db().reports[key] = Object.assign({}, old, data, { empId: e.id, week, status: old.status === 'returned' ? 'returned' : 'draft', bonus: old.bonus || 0, autoAt: K.nowStamp(), adjust: adjustOf() });
+        db().reports[key] = Object.assign({}, old, data, { position:old.position||K.position(e),empId: e.id, week, status: old.status === 'returned' ? 'returned' : 'draft', bonus: old.bonus || 0, autoAt: K.nowStamp(), adjust: adjustOf() });
         if (!K.Store.save()) {
           K.Store.rollback();
           if (auto) { auto.textContent = '自動儲存失敗：修改尚未保存，請匯出備份'; auto.className = 'auto-state bad'; }
           return false;
         }
         dirty = false;
-        if (auto) { auto.textContent = '已自動儲存草稿 ' + clock(); auto.className = 'auto-state'; }
+      if(auto){auto.textContent='正在保存…';K.Store.flush().then(ok=>auto.textContent=ok?'已儲存草稿 '+clock():'尚未儲存，請保留輸入')}
         return true;
       }
       if (editable) {
@@ -3603,13 +3931,13 @@ window.KPI_CONFIG = {
           const missing = [];
           for (const k of K.kpisFor(e.role)) { const v = data.values[k.id]; if (Object.values(v).some(x => x === '')) { missing.push(k.name); Object.keys(v).filter(f => v[f] === '').forEach(f => { const el = fe(k, f); if (el) el.classList.add('err'); }); } }
           const badIssue = data.issues.filter(i => !i.cause || !i.action || !i.due);
-          if (missing.length) { msg.textContent = '請補齊：' + missing.join('、'); return; }
+          if (missing.length) { msg.textContent = '請補齊：' + missing.join('、'); $('.err',root)?.focus(); toast(msg.textContent,'err');return; }
           if (badIssue.length) {
             msg.textContent = '紅燈指標請填寫異常原因、改善對策與預計完成日：' + badIssue.map(i => K.kpiById(i.kpi).name).join('、');
             badIssue.forEach(i => $$(`[data-issue="${i.kpi}"] [data-i]`, root).forEach(el => { if (!el.value.trim()) el.classList.add('err'); }));
-            return;
+            $('.err',root)?.focus();toast('請補齊紅燈指標的改善資料','err');return;
           }
-          if (!data.notes.done) { msg.textContent = '請填寫本週完成重點'; $('#nDone', root).classList.add('err'); return; }
+          if (!data.notes.done) { msg.textContent = '請填寫本週完成重點'; $('#nDone', root).classList.add('err');$('#nDone',root).focus();toast(msg.textContent,'err');return; }
           const adj = adjustOf();
           if (adj && !adj.reason) { msg.textContent = '週報數字和日常紀錄不一致：請按「依最新日常紀錄更新」，或說明刻意不同的原因'; $('#adjReason', root).classList.add('err'); $('#syncBox', root).scrollIntoView({ block: 'center' }); return; }
         }
@@ -3619,7 +3947,7 @@ window.KPI_CONFIG = {
         const now = K.nowStamp(), sub = status === 'submitted';
         // 首次送出時間永遠保留：退回後修正重送，準時與否仍看第一次送出
         db().reports[key] = Object.assign({}, old, data, {
-          empId: e.id, week, status,
+        position:old.position||K.position(e),empId:e.id,week,status,
           submittedAt: sub ? now : old.submittedAt,
           firstSubmittedAt: old.firstSubmittedAt || (sub ? now : undefined),
           resubmittedAt: sub && old.firstSubmittedAt ? now : old.resubmittedAt,
@@ -3649,7 +3977,9 @@ window.KPI_CONFIG = {
         d.logFixes.push({ id: 'X' + Date.now().toString(36), logId: l.id, empId: l.empId, reason, at: K.nowStamp(), status: 'open' });
         if (saveOk('已送出更正申請，主管或資料管理員處理後會更新')) render();
       });
-      $$('[data-fix-edit]', root).forEach(b => b.onclick = () => { const x = db().logFixes.find(y => y.id === b.dataset.fixEdit); ui.logFixId = x.id; ui.logEditId = x.logId; ui.logWeek = 'all'; render(); });
+    $$('[data-fix-edit]',root).forEach(b=>b.onclick=()=>{const x=db().logFixes.find(y=>y.id===b.dataset.fixEdit),l=db().logs.find(z=>z.id===x.logId);if(!l)return;
+      const key=K.rKey(l.empId,K.logWeek(l));if(K.counted(db().reports[key]))return reopen(key);
+      ui.logFixId=x.id;ui.logEditId=x.logId;ui.logWeek='all';render()});
       $$('[data-fix-close]', root).forEach(b => b.onclick = () => {
         const note = (prompt('結案說明（例如：確認原紀錄正確）') || '').trim(); if (!note) return;
         const x = db().logFixes.find(y => y.id === b.dataset.fixClose); Object.assign(x, { status: 'closed', doneAt: K.nowStamp(), doneBy: ui.session, note });
@@ -3664,7 +3994,7 @@ window.KPI_CONFIG = {
         const val = $('#lVal', root).value, qty = Number($('#lQty', root).value);
         if (!date || date > K.TODAY || K.dateToWeek(date) < 1) { msg.textContent = '日期需在今年度、且不晚於今天'; return; }
         const rep = K.getR(empId, K.dateToWeek(date));
-        if (role() === 'user' && K.counted(rep)) { msg.textContent = '這一週的週報已送出，新增或改到這一週請按清單上的「申請更正」'; return; }
+      if(K.counted(rep)||editing&&K.counted(K.getR(empId,K.logWeek(editing)))){msg.textContent='已送審或鎖定，請由其他主管在週報審核退回重審後再更正';return}
         if (!Number.isInteger(qty) || qty < 1) { msg.textContent = '件數須為 1 以上的整數'; return; }
         if (c.valueLabel && (val === '' || Number(val) < 0)) { msg.textContent = '請填寫' + c.valueLabel + '（不可為負數）'; return; }
         if (editing) {
@@ -3681,9 +4011,9 @@ window.KPI_CONFIG = {
         }
         const d = db();
         // 線上多人同時新增，編號改用時間＋亂數避免撞號
-        const id = ONLINE ? 'L' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6) : 'L' + (d.logs.reduce((m, l) => Math.max(m, Number(l.id.slice(1)) || 0), 0) + 1);
+      const id='L'+crypto.randomUUID();
         d.logs.push({ id, empId, date, cat, qty, value: c.valueLabel ? Number(val) : '', resp: $('#lResp', root).value, desc: $('#lDesc', root).value.trim(), createdBy: ui.session });
-        if (saveOk('已新增一筆紀錄')) { ui.logWeek = String(K.dateToWeek(date)); render(); }
+        if (saveOk('已新增一筆紀錄')) { try{sessionStorage.removeItem(logKey())}catch{}ui.logWeek = String(K.dateToWeek(date)); render(); }
       };
       $$('[data-del-log]', root).forEach(b => b.onclick = () => {
         if (!confirm('確定刪除這筆紀錄？')) return;
@@ -3701,30 +4031,30 @@ window.KPI_CONFIG = {
           const w = $(`[data-kw="${k.id}"]`, root), t = $(`[data-kt="${k.id}"]`, root), s = $(`[data-ks="${k.id}"]`, root);
           if (w) k.weight = Number(w.value); if (t) k.target = Number(t.value); if (s) k.source = s.value.trim();
         }
-        const bad = C.roles.filter(rn => next.filter(k => k.role === rn).reduce((a, k) => a + k.weight, 0) !== 100);
-        if (bad.length) { $('#rulesMsg', root).textContent = '權重合計需為 100%：' + bad.join('、'); return; }
-        const retro = !!($('#rulesRetro', root) && $('#rulesRetro', root).checked);
-        if (retro && !confirm('追溯重算會讓已核准週報改用新規則，歷史分數與燈號可能改變。確定嗎？')) return;
-        S.kpis = next; S.thresholds = { green: g, yellow: y };
-        $$('[data-pt]', root).forEach(i => { S.points[i.dataset.pt] = Number(i.value); });
-        const d = db(); let n = 0;
-        if (retro) for (const r of Object.values(d.reports)) { const e = K.emp(r.empId); if (r.status === 'approved' && e) { r.rules = K.ruleSnapshot(S, e.role); n++; } }
-        d.ruleLog = d.ruleLog || [];
-        d.ruleLog.push({ at: K.nowStamp(), by: ui.session, retro, n });
-        if (saveOk(retro ? `規則已儲存，並追溯重算 ${n} 份已核准週報` : '規則已儲存：已核准的週報維持核准當時的規則，待審與新週報依新規則計算')) render();
+      const why=Policy.rules({thresholds:{green:g,yellow:y},points:S.points,kpis:next});if(why){$('#rulesMsg',root).textContent=why;return}
+
+      const pts={...S.points};$$('[data-pt]',root).forEach(i=>pts[i.dataset.pt]=Number(i.value));
+      const proposed={thresholds:{green:g,yellow:y},points:pts,kpis:next},problem=Policy.rules(proposed);
+      if(problem||pts.bonusMax<0){$('#rulesMsg').textContent=problem||'加分上限不可為負';return}
+      if(!confirm('儲存後立即生效，影響 '+Object.values(db().reports).filter(r=>r.status==='submitted').length+' 份待審週報與新週報。已核准不變，確認發布？'))return;
+      db().ruleLog.push({by:ui.session,at:K.nowStamp(),before:S});db().settings=proposed;if(saveOk('已發布新版本'))render();
       };
     },
     people(root) {
       $('#addEmp', root).onclick = () => {
         const d = db(); const n = d.employees.reduce((m, e) => Math.max(m, Number(e.id.slice(1))), 0) + 1;
-        d.employees.push({ id: 'E' + String(n).padStart(2, '0'), name: '新人員', role: C.roles[0], dept: C.depts[0], company: '待確認', active: true });
+        d.employees.push({ id: 'E' + String(n).padStart(2, '0'), name: '新人員', role: C.roles[0], dept: C.depts[0], company: '待確認', active:true,start:K.TODAY });
         if (saveOk()) render();
       };
       $('#saveEmp', root).onclick = () => {
-        for (const tr of $$('[data-emp]', root)) {
-          const e = K.emp(tr.dataset.emp);
+      const updated=structuredClone(db().employees);        for (const tr of $$('[data-emp]', root)) {
+        const e=updated.find(x=>x.id===tr.dataset.emp);
           for (const el of $$('[data-pf]', tr)) e[el.dataset.pf] = el.type === 'checkbox' ? el.checked : el.value.trim();
-        }
+        if(!e.name||e.end&&e.start&&e.end<e.start)return toast('姓名不可空白或日期順序不符','err');
+        if(!e.active&&!e.end)e.end=K.TODAY;
+        if(e.end&&e.start&&e.end<e.start)return toast('請核對考核期間','err');
+      }
+      if(!updated.some(x=>x.active))return toast('至少保留一名在職人員','err');db().employees=updated;
         if (saveOk('人員資料已儲存')) render();
       };
       if (ONLINE && role() === 'gm') loadAccounts(root);
@@ -3734,15 +4064,15 @@ window.KPI_CONFIG = {
         const t = b.dataset.exp, d = db();
         if (t === 'summary') {
           const rows = [['期間', '人員', '職位', '部門', '綜合達成率%', '燈號', '缺失件數', '缺失率%', '客訴件數', '客訴率%', '本期積分', '年度累計積分', '週報繳交']];
-          for (const e of d.employees.filter(x => x.active)) { const s = K.periodSummary(e, pWeeks());
+        for(const e of d.employees.filter(x=>pWeeks().some(w=>K.eligible(x,w))).map(x=>K.forPeriod(x,pWeeks()))){const s=K.periodSummary(e,pWeeks());
             rows.push([pLabel(), e.name, e.role, e.dept, s.comp == null ? '' : s.comp.toFixed(1), LIGHT[s.light], s.miss, s.missRate == null ? '' : s.missRate.toFixed(2), s.complaint, s.compRate == null ? '' : s.compRate.toFixed(2), s.pts, s.yearPts, s.submitted + '/' + s.expected]); }
           download(`內勤績效彙總_${pLabel()}.csv`, csv(rows), 'text/csv');
         } else if (t === 'reports') {
-          const rows = [['週次', '人員', '職位', '狀態', '送出時間', 'KPI', '欄位1', '值1', '欄位2', '值2', '主管加分', '主管意見']];
-          for (const r of Object.values(d.reports).sort((a, b) => a.week - b.week)) { const e = K.emp(r.empId);
+          const rows = [['週次', '人員', '職位', '狀態', '送出時間', 'KPI', '欄位1', '值1', '欄位2', '值2', '主管加分', '主管意見','年度','首次送出','核准人','核准時間']];
+          for (const r of Object.values(d.reports).sort((a, b) => a.week - b.week)) { const e = K.at(K.emp(r.empId),r.week);
             for (const k of K.kpisFor(e.role)) { const v = (r.values || {})[k.id] || {}; const c = k.collect;
               const pair = k.formula === 'ratio' ? [c.den, v.den, c.num, v.num] : k.formula === 'lower' ? [c.count, v.count, c.sum, v.sum] : [c.value, v.value, '', ''];
-              rows.push([r.week, e.name, e.role, r.status, r.submittedAt || '', k.name].concat(pair, [r.bonus || 0, r.comment || ''])); } }
+              rows.push([r.week, e.name, e.role, r.status, r.submittedAt || '', k.name].concat(pair, [r.bonus || 0, r.comment||'',C.year,K.firstSubmit(r)||'',r.approvedBy||'',r.approvedAt||''])); } }
           download('週報明細.csv', csv(rows), 'text/csv');
         } else {
           const rows = [['日期', '週次', '人員', '類別', '種類', '件數', '數值', '責任', '說明', '登錄者']];
@@ -3750,28 +4080,201 @@ window.KPI_CONFIG = {
           download('日常紀錄.csv', csv(rows), 'text/csv');
         }
       });
-      $('#backup', root).onclick = () => download(`內勤KPI備份_${K.TODAY}.json`, JSON.stringify(db(), null, 1), 'application/json');
-      if (ONLINE) return;
-      $('#restore', root).onchange = ev => {
-        const f = ev.target.files[0]; if (!f) return;
-        const rd = new FileReader();
-        rd.onload = () => {
-          try { const data = JSON.parse(rd.result); if (data.version !== 1 || !data.employees || !data.reports) throw new Error('格式不符');
-            if (!confirm('還原會覆蓋目前所有資料，確定嗎？')) return;
-            if (K.Store.replace(data)) { toast('已還原備份（附件檔案不含在備份內）'); render(); }
-            else toast('還原失敗：備份檔太大或瀏覽器儲存被封鎖，目前資料未變更', 'err');
-          } catch (e) { toast('無法還原：' + e.message); }
-        };
-        rd.readAsText(f);
-      };
-      $('#resetDemo', root).onclick = () => { if (confirm('會清除所有修改，回到個人化初始資料（七位人員與 KPI 設定，績效資料空白）。確定嗎？')) { K.Store.reset(); if (K.Store.lastError) toast('重設後無法寫入瀏覽器儲存，資料只在這個分頁有效', 'err'); else toast('已重設為個人化初始資料'); render(); } };
+      backupActions(root);
     }
   };
 
-  /* ---------- 啟動 ---------- */
+      const precise=n=>n==null?'—':n<100&&n>99.9?'<100%':pct(n,1);
+  const logKey=()=>['hdl-log',C.year,ui.session,ui.logFormEmp].join('/');
+  const latest=()=>months().at(-1);
+  const lateOrders=m=>(db().orders||[]).filter(o=>o.month===m).sort((a,b)=>b.amount-a.amount);
+  window.hdlActor=()=>ui.session;
+  window.hdlBusy=()=>!!(guard?.dirty()||$('#main [data-touched]')||$('#main input:focus,#main textarea:focus,#main select:focus'));
+  window.hdlRedraw=()=>{if(!ui.session)return;const y=scrollY,ds=[...document.querySelectorAll('#main details[open]')].map(x=>x.id).filter(Boolean);render();for(const id of ds){const el=document.getElementById(id);if(el)el.open=true}window.scrollTo(0,y)};
+  window.hdlRecover=patch=>{
+    const bar=$('#sync'); bar.classList.add('warnSync');
+    if(!$('#saveFailure')){
+     const b=document.createElement('div');b.id='saveFailure';b.className='alert bad';
+     b.innerHTML='變更尚未確認，畫面暫停編輯。<button class="btn sm ghost">另存未同步內容</button> <button class="btn sm">重整比對</button>';
+     $('#main').before(b);$('#main').inert=true;
+     b.firstElementChild.onclick=()=>download('未同步內容.json',JSON.stringify(patch),'application/json');
+     b.lastElementChild.onclick=()=>location.reload()
+    }
+  };
+  function attention(){
+    const m=latest(),s=ST().snaps?.[m],list=lateOrders(m),rt=Object.values(db().reports).filter(x=>x.status==='returned');
+    return `<section class="ops"><div><small>逾期未交訂單 · ${m||'未登錄'}</small>
+    <a href="#/stock" data-late><b>${s?money(s.overdueAmt):'—'}</b>　${s?.overdueCnt??'—'} 筆 ›</a>
+    <small>${s?'月報登錄 '+esc(s.at?.replace('T',' ')||'時間待確認'):'請由庫存管理登錄月報'}</small></div>
+    <div><small>優先追蹤 · 依金額排序</small>${list.filter(o=>o.status!=='已結案').slice(0,3).map(o=>`<a href="#/stock" data-order="${esc(o.id)}">${esc(o.customer)} · ${esc(K.emp(o.owner)?.name)}　${money(o.amount)} ›</a>`).join('')||'尚無未結案明細'}</div>
+    <div><small>目前待補 · 跨期</small><a href="#/approve"><b>${rt.length}</b> 份退回週報</a><small>${rt.slice(0,3).map(r=>esc(K.emp(r.empId)?.name)+' W'+r.week).join('、')||'沒有待補件'}</small></div></section>`
+  }
+  function quality(sums){
+   return `<details class="card" id="quality"><summary>缺失與客訴來源　即時缺失 ${sums.reduce((n,x)=>n+x.s.rawMiss,0)} 件，尚未配對 ${sums.reduce((n,x)=>n+x.s.rawMiss-x.s.miss,0)} 件</summary>
+   <p>涵蓋 ${sums.filter(x=>x.s.matched.length).length} 人、${sums.reduce((n,x)=>n+x.s.matched.length,0)} 人週。各職別分母不同，合併率只供觀察。重審中沿用上次核准內容。計算僅納入同人、同週、已送出且有處理量的紀錄。未配對的異常仍列在下方。</p>
+   ${sums.map(({e,s})=>`<details><summary>${esc(e.name)}　${esc(s.volLabel)} ${s.vol}　缺失 ${s.miss}　客訴 ${s.rawComplaint}　${pct(s.missRate,2)}</summary>
+   ${s.logs.filter(l=>K.CAT[l.cat]?.kind!=='處理紀錄').map(l=>`<p>${esc(l.date)} · ${esc(l.cat)} × ${l.qty} · ${esc(l.resp)} · ${esc(l.desc)}</p>`).join('')||'無異常'}</details>`).join('')}</details>`
+  }
+  function ordersPanel(mine,m=latest()){
+    const list=mine?db().orders.filter(o=>o.owner===ui.session&&o.status!=='已結案'):lateOrders(m);
+    const snap=ST().snaps?.[m],total=list.reduce((s,o)=>s+o.amount,0);
+    if(mine&&!list.length)return '';
+    return `<section class="card" id="orders"><h2>${mine?'我的訂單追蹤':'逾期訂單明細'}　${list.length} 筆</h2>
+    ${mine?'':`<p class="${total!==snap?.overdueAmt||list.length!==snap?.overdueCnt?'bad':''}">明細合計 ${money(total)}　${total!==snap?.overdueAmt||list.length!==snap?.overdueCnt?'與月報未對齊，請核實明細':'已與月報核對'} · 結案保留當月快照</p>
+    <details><summary>新增追蹤訂單</summary><form id="newOrder" class="form-grid">
+    <label>客戶<input name="customer" required></label><label>訂單號<input name="po" required></label><label>金額<input name="amount" type="number" min="1" required></label><label>原交期<input name="due" type="date" max="${K.TODAY}" required></label><label>承辦人<select name="owner">${owners()}</select></label><label>品項、數量及地點<input name="items" required></label><button class="btn">加入 ${esc(m||K.TODAY.slice(0,7))}</button></form></details>`}
+    ${list.map(o=>`<details class="ord" id="item-${esc(o.id)}"><summary>${esc(o.customer)}　${esc(o.po)}　${money(o.amount)}　${esc(K.emp(o.owner)?.name)} · ${esc(o.status)}　${o.status==='已結案'?'':'逾 '+Math.max(0,(Date.parse(K.TODAY)-Date.parse(o.due))/86400000)+' 天'} ${o.follow?' · 回報 '+esc(o.follow):''}</summary>
+    <p>交期 ${esc(o.due)} · ${esc(o.items)} · ${esc(o.updatedAt||'尚無回報')}</p>
+    <form class="form-grid" data-follow="${esc(o.id)}">
+    ${mine?'':`<label>指派<select name="owner">${owners(o.owner)}</select></label>`}
+    <label>回報日<input type="date" name="follow" required value="${esc(o.follow)}"></label>
+    <label>狀態<select name="status">${['待追蹤','已聯繫','待出貨','已結案'].map(s=>'<option '+(o.status===s?'selected':'')+'>'+s+'</option>').join('')}</select></label>
+    <label>處理進度<input name="note" required value="${esc(o.note)}"></label>
+    <button class="btn">儲存追蹤</button><button type="button" class="btn ghost" data-ship="${esc(o.id)}">帶入出貨申請</button></form></details>`).join('')}</section>`
+  }
+  function owners(id){return db().employees.filter(e=>e.active).map(e=>`<option value="${e.id}" ${id===e.id?'selected':''}>${esc(e.name)}</option>`).join('')}
+  function recheckPanel(){
+    const rs=Object.values(db().reports);
+    return `<details class="card"><summary>退回待補與核准紀錄 · 申請重審</summary>${rs.filter(r=>r.status==='returned').map(r=>`<p>${esc(K.emp(r.empId)?.name)} W${r.week} · 待補　${esc(r.comment)}</p>`).join('')}
+    <label>搜尋姓名或週次<input id="searchReview" placeholder="例如 Emily 或 W52"></label>
+    ${rs.filter(r=>r.status==='approved').sort((a,b)=>b.week-a.week).map(r=>`<p class="approval">${esc(K.emp(r.empId)?.name)} W${r.week} · ${esc(r.approvedBy||'既有示範')} ${esc(r.approvedAt||'')} ${r.history?.length?' · 已重審 '+r.history.length+' 次':''} 
+    ${r.empId===Policy.person(ui.session)?'本人迴避':`<button class="btn sm ghost" data-reopen="${K.rKey(r.empId,r.week)}">退回重審</button>`}</p>`).join('')}</details>`
+  }
+  function reopen(id){
+    const r=db().reports[id];if(!['admin','gm'].includes(ui.session)||r.empId===Policy.person(ui.session))return toast('請交由另一位主管退回','err');
+    const comment=prompt('原核准內容將存入歷程，員工需重新送件。請填更正原因')?.trim();if(!comment)return;
+    const {history,...old}=r;old.snapshotLogs=K.logStats(r.empId,[r.week]).list;r.history=[...(history||[]),structuredClone(old)];
+    Object.assign(r,{status:'returned',comment,returnedAt:K.nowStamp(),returnedBy:ui.session,bonus:0});delete r.approvedAt;delete r.approvedBy;
+    if(saveOk('已退回，請完成更正並重新送審'))render()
+  }
+  function enrich(root,v){
+    root.dataset.view=v;
+    root.oninput=e=>{if(e.target.matches('input,textarea,select')&&!e.target.matches('[data-pval],#wkSel,#revEmp,#dashDept,#stockMonth'))e.target.dataset.touched='1'};
+    const bind=(sel,fn)=>$$(sel,root).forEach(el=>el.addEventListener('click',()=>fn(el)));
+    bind('[data-thisweek]',()=>ui.weeklyWeek=K.CUR_WEEK);
+    bind('a[href="#/stock"]',el=>{ui.stockEdit=null;ui.stockMonth=latest();ui.focusOrder=el.dataset.order||'orders'});
+    bind('[data-reopen]',el=>reopen(el.dataset.reopen));
+    bind('[data-ship]',el=>{
+      const o=db().orders.find(x=>x.id===el.dataset.ship);
+      Object.assign(ui,{bpmNew:'ship',bpmOpen:null,bpmEdit:null,bpmTab:'new',bpmPrefill:{customer:o.customer,orderNo:o.po,items:o.items,amount:o.amount,shipType:'一般出貨'}});
+      location.hash='#/bpm'
+    });
+    for(const f of $$('form[data-follow],#newOrder',root))f.onsubmit=ev=>{
+      ev.preventDefault();const fields=Object.fromEntries(new FormData(f));
+      if(f.id==='newOrder'){
+        const month=ui.stockMonth||K.TODAY.slice(0,7);
+        if(!fields.customer.trim()||!fields.po.trim()||!fields.items.trim())return toast('客戶、訂單號及品項不可空白','err');
+        if(db().orders.some(o=>o.month===month&&o.po===fields.po&&o.customer===fields.customer))return toast('同月已有此訂單','err');
+        db().orders.push({...fields,amount:+fields.amount,month,status:'待追蹤',id:crypto.randomUUID(),follow:'',note:''})
+      }else Object.assign(db().orders.find(o=>o.id===f.dataset.follow),fields,{updatedAt:K.nowStamp()});
+      if(saveOk('追蹤已更新'))render()
+    };
+    if(v==='stock'&&ui.focusOrder){const target=document.getElementById('item-'+ui.focusOrder)||$('#orders');ui.focusOrder=null;if(target){target.open=true;requestAnimationFrame(()=>target.scrollIntoView())}}
+    if(v==='approve'&&$('#bonus')){
+      const id=$('[data-approve]').dataset.approve,r=db().reports[id],e=K.emp(r.empId);
+      if(r.history?.length){
+        const box=document.createElement('p');box.className='notice';$('#bonus').closest('label').before(box);
+        const preview=()=>{
+          const prior=K.periodSummary(e,[r.week]);
+          try{
+            db().reports[id]={...r,status:'approved',rules:K.ruleSnapshot(null,r.position.role),bonus:Number($('#bonus').value)};
+            const next=K.periodSummary(e,[r.week]);
+            box.textContent='重審試算 · 原核准 → 本次核准後　積分 '+prior.pts+' → '+next.pts+'　缺失 '+prior.rawMiss+' → '+next.rawMiss+' 件　達成率 '+precise(prior.comp)+' → '+precise(next.comp);
+          }finally{db().reports[id]=r}
+        };
+        $('#bonus').addEventListener('change',preview);preview()
+      }
+    }
+    if(v==='approve')$('#searchReview').oninput=ev=>$$('.approval').forEach(el=>el.hidden=!el.textContent.toLowerCase().includes(ev.target.value.toLowerCase().trim()));
+    if(v==='logs'&&!ui.logEditId&&$('#logForm')){
+      const f=$('#logForm'),key=logKey(),inputs=$$('input,select',f).filter(el=>el.id&&el.id!=='lEmp');
+      try{const saved=JSON.parse(sessionStorage.getItem(key));if(saved){for(const el of inputs)if(el.id in saved)el.value=saved[el.id];$('#logMsg').textContent='已還原本分頁草稿，請核對日期'}}catch{}
+      f.addEventListener('input',()=>{try{sessionStorage.setItem(key,JSON.stringify(Object.fromEntries(inputs.map(el=>[el.id,el.value]))))}catch{toast('無法保留草稿','err')}})
+    }
+    if(v==='bpm'&&ui.bpmNew==='ship'&&$('#bpmForm')){
+      const f=$('#bpmForm'),select=document.createElement('select');
+      select.innerHTML='<option value="">從追蹤訂單帶入，信用狀態請另核對</option>'+db().orders.filter(o=>o.status!=='已結案'&&(role()!=='user'||o.owner===ui.session)).map(o=>`<option value="${esc(o.id)}">${esc(o.customer)} · ${esc(o.po)}</option>`).join('');
+      f.prepend(select);select.onchange=()=>{const o=db().orders.find(x=>x.id===select.value);if(o)for(const [k,val] of Object.entries({customer:o.customer,orderNo:o.po,items:o.items,amount:o.amount,credit:''})){const el=$('[data-fk='+k+']');el.value=val;el.dispatchEvent(new Event('input',{bubbles:true}))}};
+      const update=()=>{for(const k of ['batch','qty','ordered'])$('[data-fk='+k+']').closest('label').hidden=$('[data-fk=shipType]').value!=='分批出貨'};if($('[data-fk=batch]').closest('label')){update();f.addEventListener('change',update)}
+    }
+    if(v==='review'){
+      const e=K.emp(ui.reviewEmp),s=K.periodSummary(e,pWeeks());
+      $('.sheet')?.insertAdjacentHTML('afterbegin',`<p class="notice">計分涵蓋 ${s.matched.length} 週 · 待配對缺失 ${s.rawMiss-s.miss} 件 · ${s.mixed?'期間跨職別，依有成績週數加權':'依核准時規則計分'} · <a href="#/logs">查看日常紀錄</a></p>`)
+    }
+    for(const table of $$('.table-wrap table',root)){
+      const head=[...table.querySelectorAll('thead tr:last-child th')].map(h=>h.innerText);
+      if(!head.length||table.querySelector('thead [rowspan]'))continue;
+      table.closest('.table-wrap').classList.add('stack');for(const tr of table.querySelectorAll('tbody tr'))[...tr.cells].forEach((td,i)=>td.dataset.label=head[i]||'操作')
+      if(['logs','dashboard','review','rules','people'].includes(v)&&head.length>5&&!table.closest('#impTrack,#issueList')){
+        for(const tr of table.querySelectorAll('tbody tr')){if(tr.cells.length<6)continue;
+         const b=document.createElement('button');b.type='button';b.className='peek';b.textContent='展開明細 ＋';tr.classList.add('folded');
+         b.onclick=e=>{e.stopPropagation();b.textContent=tr.classList.toggle('folded')?'展開明細 ＋':'收合明細 −'};
+         tr.cells[2].append(b)
+        }
+      }
+    }
+  }
+
+  function backupActions(root){
+    const references=d=>{
+      const ids=new Set();
+      function walk(o){if(!o||typeof o!=='object')return;if(typeof o.id==='string'&&o.id.startsWith('A')&&o.name&&o.size!=null)ids.add(o.id);Object.values(o).forEach(walk)}
+      walk(d.forms);return [...ids]
+    };
+    const hash=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),v=>v.toString(16).padStart(2,'0')).join('');
+    $('#backup').onclick=async ev=>{
+      const b=ev.target;b.disabled=true;
+      try{
+        if(!await K.Store.flush())throw Error('尚未同步');
+        const d=structuredClone(db()),files=[];
+        for(const id of references(d)){
+          const blob=await B.Files.get(id);if(!blob)throw Error('附件缺失 '+id);
+          const raw=new Uint8Array(await blob.arrayBuffer());let bin='';for(let i=0;i<raw.length;i+=8192)bin+=String.fromCharCode(...raw.subarray(i,i+8192));
+          files.push({id,bytes:btoa(bin),type:blob.type,sha:await hash(raw)})
+        }
+        download('豪得利-'+C.year+'-含附件.json',JSON.stringify({format:'HDL2',data:d,files}),'application/json');
+        toast('已備份 · '+files.length+' 個附件')
+      }catch(e){toast('備份中止 '+e.message,'err')}finally{b.disabled=false}
+    };
+    const archives=document.createElement('section');
+    archives.className='card';
+    archives.innerHTML='<h2>歷年週報查詢</h2><p>依 ISO 週年度查詢，歷史內容僅供檢視。每年第一週為包含 1 月 4 日的那一週。</p><label>年度 <input type="number" min="2000" id="pastYear" max="'+(C.year-1)+'" value="'+(C.year-1)+'"></label> <button class="btn ghost" id="pastCheck">查詢</button><div id="pastInfo" role="status"></div>';
+    root.append(archives);
+    $('#pastCheck').onclick=async()=>{
+      const year=+$('#pastYear').value,host=$('#pastInfo');host.textContent='查詢中…';
+      try{
+        if(!Number.isInteger(year)||year>=C.year||year<2000)throw Error('請指定過去年度');
+        const d=window.HDL_SERVER?(await (await K.Store.request('archive?year='+year)).json()).data:(await K.Store.history(year))?.data;
+        if(!d)throw Error('查無該年度資料');
+        const rows=Object.values(d.reports).sort((a,b)=>b.week-a.week);
+        host.innerHTML='<p>'+year+' 年 · '+rows.length+' 份週報，'+d.logs.length+' 筆日常紀錄</p><label>姓名或週次 <input id="archiveQuery" placeholder="例如 W52"></label><div style="max-height:400px;overflow:auto">'+rows.map(r=>'<details><summary>W'+r.week+' · '+esc(d.employees.find(e=>e.id===r.empId)?.name)+' · '+esc(r.position?.role)+' · '+esc(({approved:'已核准',returned:'退回',submitted:'待審',draft:'草稿'})[r.status])+'</summary><p>'+esc(r.notes?.done)+' · 核准人 '+esc(r.approvedBy||'未記錄')+' '+esc(r.approvedAt)+'</p>'+Object.entries(r.values||{}).map(([id,vals])=>'<p>'+esc(d.settings.kpis.find(k=>k.id===id)?.name||id)+'　'+Object.values(vals).map(esc).join(' / ')+'</p>').join('')+'</details>').join('')+'</div>';
+        $('#archiveQuery').oninput=e=>$$('details',host).forEach(x=>x.hidden=!x.querySelector('summary').textContent.toLowerCase().includes(e.target.value.trim().toLowerCase()));
+      }catch(e){host.textContent=e.message}
+    };
+    if(window.HDL_SERVER)return;
+    $('#resetDemo').onclick=()=>{if(confirm('僅重設本年示範資料？'))K.Store.reset()};
+    $('#restore').onchange=async ev=>{
+      try{
+        const pack=JSON.parse(await ev.target.files[0].text()),d=pack.data;
+        if(pack.format!=='HDL2'||d.year!==C.year||!Array.isArray(d.employees)||!d.reports||Policy.rules(d.settings))throw Error('格式、年度或規則不符');
+        const ready=[];
+        for(const id of references(d)){
+          const f=pack.files.find(x=>x.id===id);if(!f)throw Error('缺附件 '+id);
+          const raw=Uint8Array.from(atob(f.bytes),c=>c.charCodeAt(0));if(await hash(raw)!==f.sha)throw Error('檔案校驗失敗');
+          const existing=await B.Files.get(id);if(existing&&await hash(await existing.arrayBuffer())!==f.sha)throw Error('同編號附件不一致');
+          ready.push([id,new Blob([raw],{type:f.type})])
+        }
+        if(!confirm('將還原 '+d.forms.length+' 張表單與 '+ready.length+' 個附件，覆蓋本年示範資料。僅限可信的備份，確定？'))return;
+        for(const [id,blob] of ready)await B.Files.put(id,blob);
+        await K.Store.restore(d)
+      }catch(e){toast('還原中止 · '+e.message,'err')}
+    }
+  }
+
   $('#logout').onclick = async () => {
     if (!canLeave()) return;
-    if (ONLINE && K.Store.hasPending() && !(await K.Store.flush()) && !confirm('還有修改尚未上傳到雲端，登出後會遺失。確定登出嗎？')) return;
+    if(!await K.Store.flush())return toast('有未儲存的修改，請先保留輸入','err');
+    if(window.HDL_SERVER){await K.Store.post('logout',{});sessionStorage.clear();location.replace('/');return}
     guard = null;
     ui.session = null; saveSession(null);
     if (ONLINE) { ui.authMode = 'login'; ui.authNote = ''; K.Store.profile = null; await sb.auth.signOut(); K.Store.load(); }
@@ -3781,7 +4284,7 @@ window.KPI_CONFIG = {
   let lastHash = location.hash;
   window.addEventListener('hashchange', () => { if (render()) lastHash = location.hash; else safeReplaceState(null, '', lastHash || location.pathname); });
   window.addEventListener('beforeunload', ev => {
-    if ((guard && guard.dirty() && !guard.flush()) || (ONLINE && K.Store.hasPending())) { ev.preventDefault(); ev.returnValue = ''; }
+    if ((guard && guard.dirty() && !guard.flush()) || (K.Store.hasPending())) { ev.preventDefault(); ev.returnValue = ''; }
   });
   if (ONLINE) {
     // 先看網址是否帶著邀請信／重設密碼信的登入資訊（online.js 在建立連線前已記下種類）
