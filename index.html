@@ -5580,7 +5580,11 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
   const personName=id=>id==='gm'?'總經理':K.emp(Policy.person(id))?.name||id||'原紀錄';
   const taskStatus={open:'待回報',blocked:'需協助',review:'待驗收',closed:'已驗收',cancelled:'已取消'};
   const eventName={create:'交辦',progress:'更新進度',block:'請求協助',report:'送驗收',return:'主管回覆',close:'驗收結案',revise:'調整交辦',cancel:'取消'};
-  const taskLate=t=>Policy.unfinished(t)&&t.due<K.nowStamp();
+  // 截止時間約束承辦人的回報。送驗後，待處理人已改為主管，仍保留每一次的回報時效。
+  const taskLate=t=>Policy.unfinished(t)&&t.status!=='review'&&t.due<K.nowStamp();
+  const reportTime=e=>e?.op==='report'?(e.at.slice(0,16)<=e.due?'如期回報':'逾時回報'):'';
+  const numberLabel=x=>[x?.erpQuote&&'報價 '+x.erpQuote,x?.po&&'PO '+x.po].filter(Boolean).join(' · ');
+  const dealName=(x,c)=>[c.name,x.title,numberLabel(x)].filter(Boolean).join(' · ');
   const taskDate=d=>d.startsWith(K.TODAY)?'今天 '+d.slice(11):d.replace('T',' ');
   const compactDue=d=>d.startsWith(K.TODAY)?taskDate(d):d.slice(5).replace('T',' ').replace('-','/');
   const byUrgency=(a,b)=>Number(taskLate(b))-Number(taskLate(a))||Number(b.status==='blocked')-Number(a.status==='blocked')||a.due.localeCompare(b.due);
@@ -5589,7 +5593,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
   function taskSource(kind,ref){
    if(kind==='deal'){
     const x=db().deals.find(x=>x.id===ref),c=visibleClients().find(c=>c.id===x?.clientId);
-    if(x&&c)return {name:c.name+' · '+x.title,owner:c.owner,lead:x.nextAction,client:c.id,open:Policy.openDeal(x)||!!Policy.care(db(),x)}
+    if(x&&c)return {name:dealName(x,c),owner:c.owner,lead:x.nextAction,client:c.id,open:Policy.openDeal(x)||!!Policy.care(db(),x)}
    }
    if(kind==='order'){
     const o=db().orders.find(o=>o.id===ref&&(isLead()||o.owner===ui.session));
@@ -5601,8 +5605,8 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
    const e=t.history.at(-1),late=taskLate(t),source=taskSource(t.kind,t.ref);
    return `<button type="button" class="meetingRow taskBtn ${late?'dueRed':''}" data-open-task="${esc(t.id)}">
      <span class="lineLead"><b>${short&&isLead()?esc(personName(t.owner))+' · ':''}${esc(t.title)}</b>${!short?`<span>${esc(source.name)} · ${esc(personName(t.owner))} · ${esc(taskDate(t.due))}${late?' 到期未結':''}</span>`:''}
-     ${!short&&e.note?`<span>${esc(eventName[e.op])}　${esc(e.note)}</span>`:''}</span>
-     <span class="workState ${late||t.status==='blocked'?'red':t.status==='review'?'amber':''}">${short?esc(compactDue(t.due))+' · ':''}${late?'逾期 · ':''}<span class="keepWords">${taskStatus[t.status]} ›</span></span></button>`
+     ${!short&&e.note?`<span>${e.op==='report'?esc(taskDate(e.at)+' '+reportTime(e)):esc(eventName[e.op])}　${esc(e.note)}</span>`:''}</span>
+     <span class="workState ${late||t.status==='blocked'?'red':t.status==='review'?'amber':''}">${short?esc(e.op==='report'?reportTime(e):compactDue(t.due))+' · ':''}${late?'逾期 · ':''}<span class="keepWords">${taskStatus[t.status]} ›</span></span></button>`
   }
   function meetHome(){
    const active=myTasks().filter(Policy.unfinished),manager=isLead(),late=active.filter(taskLate).length;
@@ -5698,6 +5702,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
    const priority=tasks.filter(t=>Policy.unfinished(t)&&(t.due.slice(0,10)<=K.TODAY||t.status!=='open'||!isLead()));
    const cases=due.map(x=>{const c=byId.get(x.clientId);
     return `<div class="meetingRow" data-quote="${esc(x.erpQuote)}"><span class="lineLead"><b>${x.careFrom?'成交回訪 · ':''}${esc(c.name)} · ${esc(x.title)}</b>
+    ${numberLabel(x)?`<span>${esc(numberLabel(x))}</span>`:''}
     <span>${esc(personName(c.owner))} · ${money(x.amount)} · <strong class="${x.nextDate<K.TODAY?'hot':''}">${x.nextDate<K.TODAY?x.nextDate+' 逾期':'今天'}</strong></span>
     <span>${esc(x.nextAction)}</span></span><div class="mActions">${sourceAnchor('deal',x.id)}${decisionControl('deal',x.id)}</div></div>`
    }).join('');
@@ -5791,18 +5796,18 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
    const shipping=forms.filter(f=>f.type==='ship'&&f.status==='approved'&&f.closedAt?.startsWith(K.TODAY));
    const lines=(title,rows)=>`<div class="summaryGroup"><h3>${esc(title)}　${rows.length}</h3>${rows.length?`<ul>${rows.map(r=>'<li>'+esc(r)+'</li>').join('')}</ul>`:'<p>無</p>'}</div>`;
    const describe=x=>{const c=byId.get(x.clientId);return personName(c.owner)+' · '+c.name+' · '+x.title};
-   const schedule=x=>x.nextDate+(x.careFrom?' · 成交回訪':'')+' · '+describe(x)+'　'+x.nextAction;
+   const schedule=x=>x.nextDate+(x.careFrom?' · 成交回訪':'')+' · '+describe(x)+(numberLabel(x)?' · '+numberLabel(x):'')+'　'+x.nextAction;
    const ongoing=tasks.filter(Policy.unfinished);
    const logs=tasks.flatMap(t=>t.history.filter(e=>e.at.startsWith(K.TODAY)).map(e=>({t,e}))).sort((a,b)=>a.e.at.localeCompare(b.e.at));
    const orderLogs=db().orders.filter(o=>(isLead()||o.owner===ui.session)&&(!meetingState().owner||o.owner===meetingState().owner))
      .flatMap(o=>(o.history||[]).filter(e=>e.at?.startsWith(K.TODAY)).map(e=>e.at.slice(11)+' · '+personName(e.by)+' · '+o.po+' · '+e.status+'　'+e.note)).sort();
-   const decisions=logs.map(({t,e})=>e.at.slice(11)+' · '+personName(e.by)+' '+eventName[e.op]+' · '+t.title+'　'+taskSource(t.kind,t.ref).name+' · '+personName(e.owner)+' 於 '+e.due.replace('T',' ')+' 前'+(e.note?'　'+e.note:''));
+   const decisions=logs.map(({t,e})=>e.at.slice(11)+' · '+personName(e.by)+' '+eventName[e.op]+(reportTime(e)?'（'+reportTime(e)+'）':'')+' · '+t.title+'　'+taskSource(t.kind,t.ref).name+' · '+personName(e.owner)+' 於 '+e.due.replace('T',' ')+' 前'+(e.note?'　'+e.note:''));
    const events=contacts.map(a=>a.at.slice(11)+' · '+personName(a.by)+' · '+byId.get(a.clientId).name+' · '+(db().deals.find(x=>x.id===a.dealId)?.title||a.kind)+'　'+a.summary);
    return `<section class="mBox"><div class="minuteTools"><button class="btn" id="minuteDownload">下載會議紀錄</button><button class="btn ghost" id="minuteCopy">複製文字</button><button class="btn ghost" id="minutePrint">列印</button></div>
    ${canAssign()?minuteTools(model):''}
    <article id="handoff"><div class="meetingTitle"><h2>${esc(label)} · 會議與交接</h2><span>臺北時間 ${K.nowStamp().replace('T',' ')}</span></div>
    <p class="hintLine">聯絡 ${contacts.length} 次　成交 ${won.length} 件 · ${money(sumAmount(won))}　已完成出貨流程 ${shipping.length} 筆</p>
-   ${lines('交接中的決議',ongoing.map(t=>(taskLate(t)?'逾期 · ':'')+taskStatus[t.status]+' · '+personName(t.owner)+' · '+t.due.replace('T',' ')+' · '+t.title+'　'+taskSource(t.kind,t.ref).name+'　'+t.history.at(-1).note))}
+   ${lines('交接中的決議',ongoing.map(t=>(taskLate(t)?'逾期 · ':'')+taskStatus[t.status]+(t.status==='review'?' · '+reportTime(t.history.at(-1)):'')+' · '+personName(t.owner)+' · '+t.due.replace('T',' ')+' · '+t.title+'　'+taskSource(t.kind,t.ref).name+'　'+t.history.at(-1).note))}
    ${lines('今日決議與回報',decisions)}
    ${lines('今天仍到期或逾期的聯絡',due.map(schedule))}
    ${lines('明日聯絡 '+tomorrow,next.map(schedule))}
@@ -5849,7 +5854,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
    return `<div class="decisionLayout"><section class="mBox decision">
     <div class="meetingTitle"><b class="workState ${taskLate(t)?'red':''}">${taskLate(t)?'逾期 · ':''}${taskStatus[t.status]}</b><button type="button" class="btn ghost" data-meet-back>返回清單</button></div>
     <h2>${esc(t.title)}</h2><p>${esc(source.name)}</p>
-    <div class="hintLine">${esc(personName(t.owner))} · ${esc(taskDate(t.due))} 前</div>
+    <div class="hintLine">${esc(personName(t.owner))} · 回報期限 ${esc(taskDate(t.due))}${t.status==='review'?`<br><b>${esc(taskDate(t.history.at(-1).at))} ${reportTime(t.history.at(-1))} · 待主管驗收</b>`:''}</div>
     <div class="mActions">${sourceAnchor(t.kind,t.ref)}</div>
     ${t.history.at(-1).note?`<p class="lastReply"><b>${esc(personName(t.history.at(-1).by))} · ${eventName[t.history.at(-1).op]}</b><br>${esc(t.history.at(-1).note)}</p>`:''}
     ${open&&controls?`<div id="decisionEdit">
@@ -5862,7 +5867,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
        <div class="wide">${command('cancel','取消交辦')}</div></div></details>`:''}
     </div>`:open&&mine?'<p>已送主管驗收，請留意退補通知。</p>':''}
    </section><section class="mBox"><h2>決議歷程</h2>${[...t.history].reverse().map(e=>`<div class="decisionEvent">
-    <b>${esc(personName(e.by))} · ${esc(eventName[e.op])}</b><span>${esc(e.at.replace('T',' '))}${e.activity?' · 來自聯絡紀錄':''}</span>
+    <b>${esc(personName(e.by))} · ${esc(eventName[e.op])}${reportTime(e)?'（'+reportTime(e)+'）':''}</b><span>${esc(e.at.replace('T',' '))}${e.activity?' · 來自聯絡紀錄':''}</span>
     ${['create','revise'].includes(e.op)?`<span>${esc(personName(e.owner))} · ${esc(e.due.replace('T',' '))} 前</span>`:''}
     ${e.note?`<p>${esc(e.note)}</p>`:''}</div>`).join('')}</section></div>`
   }
@@ -5873,7 +5878,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
    const detail=t||s.create&&canAssign();
    const tabs=[['agenda','會議議程'],['track','決議追蹤'],['handoff','今日交接']];
    const rows=tasks.filter(t=>matchTask(t,s.filter));
-   const tracking=`<section class="mBox"><div class="meetingTitle"><h2>決議追蹤</h2><input type="search" id="taskSearch" aria-label="搜尋決議或歷程" placeholder="搜尋決議、案件或回覆" value="${esc(s.query)}"></div>
+   const tracking=`<section class="mBox"><div class="meetingTitle"><h2>決議追蹤</h2><input type="search" id="taskSearch" aria-label="搜尋決議、案件、報價、PO 或回覆" placeholder="決議、報價、PO 或回覆" value="${esc(s.query)}"></div>
      ${taskFilters(tasks,s)}
      ${rows.map(t=>`<div data-task-key="${esc(t.id)}">${taskLink(t)}</div>`).join('')}
      <p id="noMatch" class="emptyLine">沒有符合條件的決議</p></section>`;
