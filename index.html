@@ -3,7 +3,7 @@
 <head><meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KPI 管理系統｜豪得利科技</title>
+<title>CRM 與 KPI 管理系統｜豪得利科技</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23287A3B'/%3E%3Cpath d='M12 11h8v10h8V11h8v26h-8V27h-8v10h-8z' fill='%23fff'/%3E%3C/svg%3E">
 
 
@@ -621,7 +621,7 @@ a.mc:hover { background: #FAFDFB; }
 }
 
 #pageList{display:none}@media(max-width:760px){#pageList{display:block;position:absolute;right:12px;top:5px;max-width:47%;border-color:#bdd8c9;color:#134737;font-weight:600;padding:6px 10px;min-height:38px}.topbar .topbar-in{position:relative}.topbar .logo-slot{margin-right:auto}.ops a[data-order]{min-height:35px}.ops>div:last-child{gap:7px}#main .ord summary{font-size:15px;line-height:1.6}#nav a{min-height:44px}#main input,#main button,#main select{scroll-margin:146px 0 108px}}
-button.peek{display:none}@media(max-width:760px){button.peek{display:block}}[hidden]{display:none!important}
+button.peek{display:none}@media(max-width:960px){button.peek{display:block}}[hidden]{display:none!important}
 #sync{font-size:13px;padding:6px 16px;line-height:1.45;text-align:center;background:#e5f3ef;color:#155646;font-weight:700}
 #sync.warnSync,#saveFailure{background:#fff0df;color:#982c10}
 #saveFailure{position:sticky;top:0;z-index:80;padding:14px}
@@ -647,6 +647,8 @@ summary{cursor:pointer;font-weight:700;color:#225e50;padding:11px 0}details+deta
 .ops>div:nth-child(2){grid-column:1/-1}.ops>div:last-child{grid-column:1/-1;display:flex;align-items:center;gap:9px;padding-top:0}
 .ops a{font-size:13px}.ops b{font-size:19px}.ops small{font-size:12px}.ops>div+div{border:0}
 .todo{gap:7px!important}.todo .todo-item{padding:9px 12px;min-height:0}.todo .todo-item strong{font-size:20px}
+}
+@media(max-width:960px){
 .stack table,.stack tbody,.stack tr{width:100%!important;display:block!important;min-width:0!important}
 .stack thead{display:none}.stack tr{padding:10px 0!important;border-bottom:2px solid #d0ded9}
 .stack tr td{border:0!important;display:grid!important;grid-template-columns:minmax(66px,30%) minmax(0,1fr);gap:2px 8px;padding:4px 0!important;text-align:left!important;white-space:normal!important;overflow-wrap:anywhere;width:auto!important;min-width:0!important;line-height:1.6}
@@ -670,6 +672,127 @@ summary{cursor:pointer;font-weight:700;color:#225e50;padding:11px 0}details+deta
 #login .login-body{padding-block:26px}
 @media(max-width:760px){#login .login-hero{display:none}#login .login-body{padding:14px 12px}#login .login-card{padding:16px}#login .account-btn{padding:10px}}
 @media print{#sync,.quick{display:none}}
+
+.crmRail,.crmFlex,.crmProfile,.crmDealRow{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.crmRail{font-size:14px;color:#124738;background:#e7f2ed;border:1px solid #cadfd5;text-decoration:none;padding:12px 18px;border-radius:12px;margin-bottom:15px}.hot,.crmError{color:#b73520!important}
+.crmStats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0 0 18px}
+.crmStats button,.crmRow{font:inherit;text-align:left;color:#153b36;background:white;border-radius:12px;border:1px solid #d6e4de;cursor:pointer;padding:16px;overflow-wrap:anywhere}
+.crmStats button.sel,.crmStats button:hover,.crmRow:hover{border-color:#217552;background:#f0f9f2}
+.crmStats b{font-size:clamp(18px,1.6vw,24px);display:block;margin-top:5px;font-variant-numeric:tabular-nums}.crmStats span,.crmHint,.crmRow small,.timeline small,.crmProfile small,.crmDealRow small{display:block;font-size:14px;color:#46675d;line-height:1.7}
+.crmFlex input,.crmFlex select{max-width:100%;min-height:44px}.crmFlex input[type=search]{flex:1 1 260px;min-width:0}.crmHint{margin:14px 0}
+.crmRow{width:100%;display:grid;grid-template-columns:1.25fr 1fr 1.35fr 1.25fr 18px;align-items:center;gap:12px;margin:6px 0}.crmRow b{font-size:17px}
+.crmForm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:end}.crmForm label{display:grid;gap:7px;color:#245447;font-size:15px}.crmForm :is(input,textarea,select){width:100%;min-width:0;min-height:44px}
+.crmForm h2,.crmForm .actions,.crmForm p,.crmForm .wide{grid-column:1/-1}.crmForm p{color:#456258;font-size:14px;margin:0}.crmForm .actions{margin:0}.crmForm input:read-only{background:#edf2ed}
+.crmDealRow,.timeline{border-top:1px solid #d3e4de;margin-top:16px;padding:16px 0 4px;overflow-wrap:anywhere}.timeline p{white-space:pre-wrap}.crmProfile{overflow-wrap:anywhere}
+#main[data-view=crm] h1{overflow-wrap:anywhere}.crmProfile>div,.crmDealRow>div{min-width:0}.crmForm .btn{min-height:44px}
+@media(min-width:1100px){#nav a{font-size:14px;padding-inline:7px}}
+@media(max-width:900px){.crmForm{grid-template-columns:1fr 1fr}.crmStats{grid-template-columns:1fr 1fr 1fr;gap:7px}.crmRow{grid-template-columns:1fr 1fr}.crmRow>b:last-child{display:none}.crmStats button{padding:10px}.crmRail{gap:6px 12px}}
+@media(max-width:600px){.crmForm{grid-template-columns:1fr;gap:12px}.crmStats{grid-template-columns:1fr 1fr}.crmStats button:first-child{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between}.crmStats b{font-size:17px;margin:0}.crmRow{font-size:14px;padding:12px;gap:10px}.crmRow b{font-size:16px}.crmRow small{font-size:13px}.crmRail{font-size:13px;padding:10px}.crmFlex{gap:8px}.crmDealRow>*{width:100%}}
+
+/* 15 pt 在 CSS 標準解析度等於 20 px。包含欄位、提示、圖表和列印。 */
+@layer typography {
+html,html :is(*,input,select,textarea,button),
+html *::before,html *::after,html ::placeholder,html ::file-selector-button{
+ font-family:"Microsoft JhengHei","微軟正黑體",sans-serif!important;font-size:15pt!important;letter-spacing:normal!important
+}
+html :is(h1,.mc strong,.tile strong,.todo-item strong,.ops b,.crmStats b){font-size:clamp(16pt,2vw,22pt)!important;line-height:1.35}
+html :is(h2,.sec-title .zh,.sec-title h2,.account-btn b){font-size:17pt!important;line-height:1.45}
+html #heroQuote p{font-size:clamp(22pt,3vw,32pt)!important}
+}
+body{-webkit-text-size-adjust:100%;line-height:1.5;overflow-wrap:anywhere}
+#main :is(input,select,textarea,button){max-width:100%;min-width:0;line-height:1.4;height:auto}
+#main :is(input:not([type=checkbox],[type=radio]),select){min-height:46px}
+#main :is(input[type=search],input[type=tel],input[type=email]){border:1px solid #a3bab3;border-radius:8px;padding:9px}
+#main :is(.actions,.head-tools,.period,.card-head,.tabs,.form-row,.row-form){flex-wrap:wrap}
+#main :is(.actions,.tile,.mc,.card,.period,.seg,.form-grid,.form-grid label,.todo-item,.head-tools,.table-wrap,.tabs,.chart){min-width:0;max-width:100%}
+#main .btn{white-space:normal;min-height:46px}#main :is(.mc,.tile,.todo-item){height:auto}
+#main .tbl :is(td,th){line-height:1.5;padding:10px 7px}
+#main .tbl th{white-space:normal}#main .tbl input.narrow{min-width:90px}
+#main .tbl :is(td b,td.num){white-space:normal;overflow-wrap:normal}
+#main .chart text{font-weight:500}
+#main figure.chart{width:100%;max-width:100%;overflow:visible}
+#main figure.chart svg{overflow:visible;margin:10px 0}
+#main .crmStats b{font-variant-numeric:tabular-nums}
+#sync{line-height:1.45}#toast{max-width:calc(100vw - 28px);width:max-content;line-height:1.45}
+#login .login-body{max-width:1360px;grid-template-columns:minmax(0,1fr) minmax(0,550px)}
+#login .hero-points{grid-template-columns:1fr;gap:9px}#login .hero-points li{flex-direction:row;gap:14px;flex-wrap:wrap}
+#login .account-grid{gap:10px}#login .account-btn{min-width:0}
+@media(min-width:1101px){
+ .strip-in,.topbar-in,.foot-in,.main{max-width:1500px}.topbar-in{padding:10px 18px;gap:14px}
+ #app .logo-img{width:178px;height:auto}
+ #nav a{padding:10px 7px;line-height:1.55}
+ #nav a:not(.sys) svg{display:none}#nav .nav-sys svg{width:24px;height:24px}
+ #nav .count{line-height:1.4}
+ #main .card{padding:20px}
+}
+@media(min-width:861px) and (max-width:1690px){.quick{display:none}}
+@media(max-width:1240px){
+ #app #nav{display:none}#app #pageList{display:block;position:static;margin-left:auto;max-width:49%;min-width:0;min-height:46px;color:#164638;border-radius:8px;border:1px solid #acbfb5}
+ #app .topbar-in{flex-direction:row;align-items:center;justify-content:space-between;padding:6px 12px;gap:6px}
+ #app .topbar-in .brand{min-width:0;max-width:47%;margin:0}
+ #app .topbar-in .brand img{max-width:100%;height:auto}
+}
+@media(max-width:960px){
+ #login .login-body{display:block}#login .login-hero{display:none}
+ #main .form-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr))}
+ #quick a{white-space:normal;line-height:1.35;min-width:0;padding:9px 2px;gap:4px}
+ #quick{max-width:100vw}#main{padding-bottom:140px}
+ #main .tbl input.narrow{min-width:0}#main .stack .tbl td b{white-space:normal}
+ #main .seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+ #main .seg button{padding:8px 12px}
+}
+@media(max-width:760px){
+ #app .strip-user{justify-content:center;flex-wrap:wrap;gap:8px;min-width:0}
+ #app .strip-user :is(button,select){min-height:44px}#app .strip-user select{max-width:54vw}#app .strip-in{padding:5px 8px}
+ #app .role-tag{display:none}#app .strip-user #identitySwitch[style*="none"]~button{margin-left:auto}
+ #app .strip-user:has(#identitySwitch[style*="none"]) #userName{display:block}
+ #main .period{display:grid;grid-template-columns:1fr;width:100%}
+ #main .period select{width:100%}#main .ops>div{gap:7px;flex-wrap:wrap}
+ #main .ops>div:first-child{display:grid}#main .ops [data-order]{min-height:46px;border-bottom:1px solid #ffffff30;padding:8px 0;line-height:1.55}
+ #main .todo{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #main :is(.tile,.mc) :is(strong,b,span,em){white-space:normal;overflow-wrap:anywhere}
+ #main .crmStats{grid-template-columns:1fr}.crmStats button{display:flex;align-items:center;justify-content:space-between;gap:8px}
+ #main .crmRow{grid-template-columns:1fr 1fr}
+ #main .stack tr td{grid-template-columns:minmax(78px,33%) minmax(0,1fr);line-height:1.5!important}
+ #main .stack .num{overflow-wrap:anywhere}
+ #main .peek{width:100%;height:auto;padding:6px 0}
+ #main .head-tools{display:grid;grid-template-columns:1fr;width:100%}#main .head-tools select{width:100%}
+ #main input[type=date],#main input[type=month]{min-width:0;max-width:100%;width:100%}
+ #main .actions{gap:9px}#main .actions .btn{flex:auto}
+ #main .quick,#main .tabs{max-width:100%}
+ #main .card{padding:13px}#main .card :is(input,textarea,select){min-width:0;max-width:100%}
+ #app #toast,#toast{bottom:110px!important}
+ #login .account-grid .account-btn{padding:10px 8px}#login .account-grid{gap:8px}
+ #login .notice{padding:10px}
+}
+@media(max-width:370px){#quick a br{display:block}#quick a{padding-inline:0}#login .account-grid{grid-template-columns:1fr}}
+#main .live-total{flex-wrap:wrap;min-width:0}#main .live-total b{white-space:nowrap}
+#main .crmStats button.sel{background:#d8f2e4;border:2px solid #176944}
+#main .todo .is-zero{opacity:1;color:#496452}#main .todo .is-zero span{color:#496452}
+@media(max-width:960px){
+ #main .flow{flex-direction:column;overflow:visible}
+ #main .flow li{display:grid;grid-template-columns:42px 1fr;text-align:left;gap:2px;padding:8px 3px;min-width:0}
+ #main .flow li i{grid-column:1;grid-row:1 / span 3}
+ #main .flow li::before{left:18px;right:auto;top:-50%;bottom:50%;height:auto;width:3px}
+ #main .flow li :is(b,span,small){grid-column:2}
+ #main .live-total span:first-child{flex-basis:100%}
+ #main .tabs button{flex:1 1 133px!important;white-space:normal;overflow-wrap:normal}
+ #main .tabs button .count{display:inline-block}
+ #main .quick{max-width:100%}
+ #main [data-account] span{white-space:normal}
+}
+@media(max-width:760px){
+ #main .ops>div:first-child{display:flex}
+ #main .ops>div:last-child{display:grid;grid-template-columns:1fr 1fr}
+ #main .ops>div:last-child small:last-child{display:none}
+ #main .ops>div:first-child small:last-child{color:#c7e5db}
+ #main .ops a[data-order]{display:block}
+ #main .ops a[data-order]:nth-of-type(3){display:none}
+ #main .crmRail{display:grid;grid-template-columns:1fr 1fr}
+ #main .crmRail span:nth-of-type(n+3){grid-column:1/-1}
+ #main .crmRail b{grid-column:1/-1}
+ #app #identitySwitch{max-width:52vw}
+}
+@media print{#pageList{display:none!important}#main table{page-break-inside:auto}#main tr{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -749,7 +872,76 @@ function stock(m,s,now){
  if(!!s.overdueAmt!==!!s.overdueCnt)return '逾期筆數和金額須同時填列';
  return '';
 }
-const lists=['employees','logs','forms','logFixes','orders'],maps=['reports','track','evals','bpmDrafts'],singles=['stock','settings','ruleLog'];
+const phases=['接洽','需求確認','已報價','議價','已成交','未成交'];
+const openDeal=x=>phases.indexOf(x.phase)<4;
+const crmHeader=['ERP客戶編號','客戶名稱','統編','聯絡人','電話','Email','負責員編','信用額度','應收餘額','逾期應收','對帳日','資料來源'];
+const crmFields=['erp','name','tax','contact','phone','email','owner','limit','balance','overdue','asOf','source'];
+const creditFields=crmFields.slice(7);
+const moneyOk=n=>Number.isSafeInteger(n)&&n>=0;
+function ensureCRM(d,sample,today){
+ if(d.clients){d.activities||=[];d.deals||=[];return d}
+ d.clients=[];d.activities=[];d.deals=[];
+ if(!sample)return d;
+ const day=n=>new Date(Date.parse(today)+n*86400000).toISOString().slice(0,10);
+ const names=['東景','西海','南星','北林','新月','遠山'];
+ names.forEach((n,i)=>{
+  const id='demo-C'+i,owner=i%2?'E05':'E06';
+  d.clients.push({id,owner,name:n+'（示範）',erp:'DEMO-C0'+i,tax:'',contact:['林小姐','張先生','王先生'][i%3],phone:'',email:'',limit:600000,balance:100000+i*50000,overdue:i===1?12000:0,asOf:today,source:'模擬帳款',active:true});
+  d.deals.push({id:'demo-D'+i,clientId:id,title:['端子換型','線束增購','插座試樣'][i%3],phase:phases[[2,3,1,4,0,2][i]],amount:120000+45000*i,closeDate:day(i===3?0:8+i),nextDate:i===3?'':day(i-2),nextAction:i===3?'':'電話確認規格與交期',erpQuote:'QT-0'+i,po:i===3?'DEMO-WON-03':'',reason:'',items:'示範端子 × 1000',at:today+'T08:00'});
+ })
+ return d
+}
+function checkClient(v,old,d,actor,today){
+ const mgr=['gm','admin','data'].includes(actor);
+ if(!v||!v.name?.trim()||!v.contact?.trim()||!d.employees.some(e=>e.id===v.owner&&e.active&&(!e.end||e.end>=today)&&(!e.start||e.start<=today)))return '請填客戶、聯絡人及在職負責人';
+ if(!mgr&&(v.owner!==actor||old&&old.owner!==actor||v.active!==(old?.active??true)||creditFields.some(f=>v[f]!== (old?.[f]??''))||old&&['erp','tax','name'].some(f=>v[f]!==old[f])))return '客戶歸屬、名稱、編號及信用資料須由主管確認';
+ if(old&&old.name!==v.name&&d.forms.some(f=>f.type==='ship'&&norm(f.values.customer)===norm(old.name)))return '已有出貨紀錄，請保留原客戶名稱';
+ if(v.active===false&&d.deals.some(x=>x.clientId===v.id&&openDeal(x)))return '請先結束進行中的商機';
+ if(v.tax&&!/^\d{8}$/.test(v.tax)||v.email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email))return '統編須為八碼，Email 請填有效格式';
+ if(d.clients.some(c=>c.id!==v.id&&['name','tax','erp'].some(f=>norm(v[f])&&norm(v[f])===norm(c[f]))))return '客戶名稱、統編或 ERP 編號重複，請核對既有客戶';
+ if(creditFields.some(f=>v[f]!==''&&v[f]!=null)&&(![v.limit,v.balance,v.overdue].every(moneyOk)||v.overdue>v.balance||!date(v.asOf)||v.asOf>today||!v.source?.trim()))return '帳款需填額度、餘額、逾期金額、對帳日及來源。逾期不得高於餘額';
+ return ''
+}
+function checkSale(k,v,old,d,actor,today){
+ const mgr=['gm','admin','data'].includes(actor);
+ if(!v||!/^[-\w]{3,80}$/.test(v.id))return 'CRM 編號不符';
+ if(k==='clients')return checkClient(v,old,d,actor,today);
+ const client=d.clients.find(x=>x.id===v.clientId);
+ if(!client?.active||!mgr&&client.owner!==actor||old&&old.clientId!==v.clientId)return '客戶已停用或負責人不符';
+ if(k==='activities'){
+  if(old||v.by!==actor||!v.summary?.trim()||!['電話','拜訪','Email','LINE','會議','其他'].includes(v.kind)||v.dealId&&!d.deals.some(x=>x.id===v.dealId&&x.clientId===client.id))return '聯繫紀錄僅可新增，請核對方式與內容';
+  return ''
+ }
+ if(!v.title?.trim()||!phases.includes(v.phase)||!moneyOk(v.amount)||!date(v.closeDate))return '請核對商機名稱、階段、未稅金額及成交日期';
+ if(old&&!openDeal(old))return '已結案商機不可直接覆寫';
+ if(openDeal(v)&&(!date(v.nextDate)||!v.nextAction?.trim()))return '進行中商機須填下次聯絡日及下一步';
+ if(!openDeal(v)&&v.closeDate>today)return '結案日期不可晚於今天';
+ if(v.phase==='未成交'&&!v.reason?.trim())return '請填未成交原因';
+ if(v.phase==='已成交'&&(!norm(v.po)||!v.items?.trim()||v.amount<1))return '成交需填 PO、品項及正整數金額';
+ if(d.deals.some(x=>x.id!==v.id&&(norm(v.po)&&x.clientId===v.clientId&&norm(v.po)===norm(x.po)||norm(v.erpQuote)&&norm(v.erpQuote)===norm(x.erpQuote))))return '重複 PO 或 ERP 報價編號';
+ return ''
+}
+function creditOf(d,c,v,except){
+ if(!c?.asOf)return null;
+ const pending=d.forms.filter(f=>f.id!==except&&f.type==='ship'&&f.status==='running'&&norm(f.values.customer)===norm(c.name)).reduce((n,f)=>n+Number(f.values.amount||0),0);
+ return {pending,status:c.overdue>0?'有逾期帳款':c.balance+pending+Number(v.amount)>c.limit?'超過信用額度':'正常'}
+}
+function orderCheck(d,v,actor,except,strict,today){
+ const c=d.clients?.find(x=>norm(x.name)===norm(v.customer));
+ if(!c)return strict?'請先建立客戶主檔與成交商機':'';
+ if(!c.active||!['gm','admin','data',c.owner].includes(actor))return '請核對客戶狀態與負責人';
+ const deal=d.deals.find(x=>x.clientId===c.id&&norm(x.po)===norm(v.orderNo));
+ if(strict&&!deal||deal&&deal.phase!=='已成交')return '請先核對已成交商機與 PO';
+ if(deal){
+   const reserved=d.forms.filter(f=>f.type==='ship'&&f.id!==except&&['running','approved','returned'].includes(f.status)&&norm(f.values.customer)===norm(c.name)&&norm(f.values.orderNo)===norm(deal.po)).reduce((n,f)=>n+Number(f.values.amount||0),0);
+   if(v.shipType==='分批出貨'?reserved+Number(v.amount)>deal.amount:Number(v.amount)!==deal.amount)return '出貨金額與成交單不符，請核對批次與剩餘金額';
+ }
+ const risk=creditOf(d,c,v,except);
+ if(strict&&(!risk||c.asOf!==today))return '請由主管先更新今天的信用資料與來源';
+ if(risk&&risk.status!==v.credit)return '請核實信用狀況，依主檔應為「'+risk.status+'」';
+ return ''
+}
+const lists=['clients','deals','activities','employees','logs','forms','logFixes','orders'],maps=['reports','track','evals','bpmDrafts'],singles=['stock','settings','ruleLog'];
 function rows(d,k){return lists.includes(k)?Object.fromEntries((d[k]||[]).map(x=>[x.id,x])):maps.includes(k)?d[k]||{}:{one:d[k]}}
 function diff(a,b){
  const out=[];
@@ -767,7 +959,9 @@ function merge(d,patch,actor,K,B){
   const actual=rows(next,k)[id]??null;
   if(!eq(actual,old))fail('資料已由其他人更新，未覆蓋。請重新整理後比對');
   if(lists.includes(k)&&v&&v.id!==id)fail('編號不一致');
-  if(k==='logs'){
+  if(['clients','deals','activities'].includes(k)){
+   const problem=checkSale(k,v,old,next,actor,K.TODAY);if(problem)fail(problem);
+  }else if(k==='logs'){
    for(const x of [old,v].filter(Boolean)){
     if(!mgr&&x.empId!==actor)fail('限本人紀錄');
     const w=K.dateToWeek(x.date);
@@ -847,7 +1041,7 @@ function merge(d,patch,actor,K,B){
  }
  return next;
 }
-g.Policy={person,eq,diff,merge,rules,stock,checkForm,date};
+g.Policy={norm,ensureCRM,phases,openDeal,checkSale,crmFields,crmHeader,creditFields,creditOf,orderCheck,person,eq,diff,merge,rules,stock,checkForm,date};
 })(globalThis);
 </script>
 <script>
@@ -1804,6 +1998,12 @@ window.KPI_CONFIG = {
 
   // 啟動流程：把關卡展開，略過本人，停在第一個需要處理的人
   function start(f, at) {
+    if(f.type==='ship'){
+      const c=db().clients?.find(x=>Policy.norm(x.name)===Policy.norm(f.values.customer));
+      const sale=c&&db().deals.find(x=>x.clientId===c.id&&Policy.norm(x.po)===Policy.norm(f.values.orderNo));
+      if(c)f.evidence={customerId:c.id,erp:c.erp,quote:sale?.erpQuote||'',dealId:sale?.id||'',limit:c.limit,balance:c.balance,overdue:c.overdue,asOf:c.asOf,source:c.source};
+      else delete f.evidence
+    }
     f.steps = plan(f.type, f.values, f.applicant).map(s => ({ name: s.name, who: s.who, note: s.note, exec: s.exec, seal: s.seal, sealReturn: s.sealReturn, status: 'waiting', at: '', comment: '' }));
     f.status = 'running'; f.submittedAt = at; f.round = (f.round || 0) + 1;
     advance(f, at);
@@ -1866,6 +2066,10 @@ window.KPI_CONFIG = {
   // 驗證表單欄位
   function validate(type,v,applicant,except){
     const invalid=Policy.checkForm(type,v,applicant,db(),except);if(invalid)return invalid;
+    if(type==='ship'){
+      const why=Policy.orderCheck(db(),v,applicant,except,window.HDL_SERVER&&!(window.HDL_SEED||window.HDL_BOOT?.sample),K.TODAY);
+      if(why)return why
+    }
     const t = TPL[type], miss = [];
     const empty = x => x === '' || x == null || (Array.isArray(x) && !x.length);
     for (const fd of t.fields) if (fd.req && empty(v[fd.k])) miss.push(fd.label);
@@ -2062,8 +2266,8 @@ const init=S.load.bind(S);
 S.load=async()=>{
  if(!host)await openDb();
  const payload=host?window.HDL_BOOT:await transaction(K.C.year,current=>{
-   if(current)return current;
-   const d=init();d.formsVer=2;BPM.ensure();return {version:1,data:d}
+   if(current)return current.data.clients?current:{version:current.version+1,data:Policy.ensureCRM(current.data,true,K.TODAY)};
+   const d=init();d.formsVer=2;BPM.ensure();Policy.ensureCRM(d,true,K.TODAY);return {version:1,data:d}
  });
  version=payload.version;S.adopt(payload.data);
  base=copy(S.db);at=K.nowStamp().slice(11);status();return S.db;
@@ -2103,8 +2307,8 @@ S.save=(msg)=>{
 };
 S.rollback=()=>S.adopt(copy(base));S.hasPending=()=>!!inflight;S.flush=async()=>{await chain;return !fault};
 S.request=request;S.post=post;
-S.reset=async()=>{await transaction(K.C.year,now=>{if(now.version!==version)throw Error('資料已有變更，請重整');const d=init();d.formsVer=2;BPM.ensure();return {data:d,version:version+1}});updates?.postMessage(version+1);location.reload()};
-S.restore=async data=>{if(!await S.flush())throw Error('請先完成同步');if(host)throw Error('共用還原請使用管理工具');
+S.reset=async()=>{await transaction(K.C.year,now=>{if(now.version!==version)throw Error('資料已有變更，請重整');const d=init();d.formsVer=2;BPM.ensure();Policy.ensureCRM(d,true,K.TODAY);return {data:d,version:version+1}});updates?.postMessage(version+1);location.reload()};
+S.restore=async data=>{Policy.ensureCRM(data,false,K.TODAY);if(!await S.flush())throw Error('請先完成同步');if(host)throw Error('共用還原請使用管理工具');
  await transaction(K.C.year,now=>{if(now.version!==version)throw Error('有其他修改');return {version:version+1,data}});updates?.postMessage(version+1);location.reload()};
 S.refresh=async()=>{
  if(inflight||fault||!base||!window.hdlActor?.())return;
@@ -2198,11 +2402,12 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     gm: [['dashboard', '主管總覽'], ['review', '績效檢核表'], ['approve', '週報審核'], ['bpm', '簽核中心'], ['stock', '庫存管理'], ['logs', '日常紀錄／異常'], ['rules', 'KPI 規則'], ['people', '人員管理'], ['data', '資料中心']],
     user: [['home', '我的首頁'], ['weekly', '我的週報'], ['logs', '日常紀錄'], ['bpm', '簽核中心'], ['review', '我的績效'], ['rules', 'KPI 規則']]
   };
+  for(const pages of Object.values(NAV))pages.splice(1,0,['crm','客戶商機']);
   const QUICK = {
     admin: [['approve', '週報<br>審核'], ['bpm', '電子<br>簽核'], ['stock', '庫存<br>管理'], ['review', '績效<br>檢核']],
     gm: [['approve', '週報<br>審核'], ['bpm', '電子<br>簽核'], ['stock', '庫存<br>管理'], ['review', '績效<br>檢核']],
     data: [['stock', '庫存<br>管理'], ['bpm', '電子<br>簽核'], ['review', '績效<br>檢核'], ['data', '匯出<br>資料']],
-    user: [['logs', '記一筆'], ['weekly', '填週報'], ['bpm', '簽核']]
+    user: [['crm','客戶'],['logs', '記一筆'], ['weekly', '填週報'], ['bpm', '簽核']]
   };
 
   /* ---------- 官方 logo：依序嘗試官網圖檔 → assets/logo.png → 暫代圖示 ---------- */
@@ -2229,6 +2434,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
   if (ui.quoteIdx == null) ui.quoteIdx = dayIdx();
   const quote = (o = 0) => QUOTES[(ui.quoteIdx + o) % QUOTES.length] || { t: '', a: '' };
   const ICON = {
+    crm:'<path d="M3 21V6l10-3v18M13 9h8v12M1 21h22M7 9h2m-2 4h2m-2 4h2m8-4h1m-1 4h1"/>',
     dashboard: '<path d="M4 13h6V4H4zm10 7h6V4h-6zM4 20h6v-4H4z"/>',
     review: '<path d="M7 3h10l3 3v15H4V3h3m1 6h8M8 13h8M8 17h5"/>',
     approve: '<path d="M4 12l5 5L20 6"/>',
@@ -2295,7 +2501,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     const enter = acc => {
       guard = null;
       ui.session = acc; saveSession(acc);
-      ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
+      ui.crm=null;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
       Object.assign(ui, { bpmTab: 'todo', bpmOpen: null, bpmNew: null, bpmEdit: null, bpmPrefill: null });
       try { safeReplaceState(null, '', '#/' + NAV[role()][0][0]); } catch (e) { /* 預覽環境可能不允許改網址，仍直接顯示內頁 */ }
       render();
@@ -2391,7 +2597,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       const acc = prof.role === 'user' ? prof.app_id : prof.role;
       if (prof.app_id && !(K.emp(prof.app_id) && K.emp(prof.app_id).active)) return fail('人員主檔找不到這個帳號對應的人員，或已停用，請洽 Shih（管理者）');
       ui.session = acc; ui.authMode = 'login';
-      ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
+      ui.crm=null;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
       Object.assign(ui, { bpmTab: 'todo', bpmOpen: null, bpmNew: null, bpmEdit: null, bpmPrefill: null });
       lastLoad = Date.now();
       if (!/^#\/\w+$/.test(location.hash)) safeReplaceState(null, '', location.pathname + location.search + '#/' + NAV[role()][0][0]);
@@ -2435,13 +2641,13 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       const ownEmp = prof ? db().employees.filter(e => e.active && e.id === prof.app_id)
                           : db().employees.filter(e => e.active);
       switcher.innerHTML = (ownMgr.length ? '<optgroup label="管理身分">' + ownMgr.map(m => `<option value="${m[0]}">${esc(m[1])}</option>`).join('') + '</optgroup>' : '') +
-        (ownEmp.length ? '<optgroup label="員工身分（填週報）">' + ownEmp.map(e => `<option value="${e.id}">${esc(e.name)}（${esc(e.role)}）</option>`).join('') + '</optgroup>' : '');
+        (ownEmp.length ? '<optgroup label="員工身分（填週報）">' + ownEmp.map(e => `<option value="${e.id}">${esc(e.name)}（${esc(innerWidth<760&&e.role.startsWith('內勤業助')?'業助':e.role)}）</option>`).join('') + '</optgroup>' : '');
       switcher.style.display = (ownMgr.length + ownEmp.length) > 1 ? '' : 'none';
       switcher.value = ui.session;
       switcher.onchange = () => {
         if (!canLeave()) { switcher.value = ui.session; return; }
         guard = null; ui.session = switcher.value; saveSession(ui.session);
-        ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
+        ui.crm=null;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
         Object.assign(ui, { bpmTab: 'todo', bpmOpen: null, bpmNew: null, bpmEdit: null, bpmPrefill: null });
         safeReplaceState(null, '', '#/' + NAV[role()][0][0]);
         render();
@@ -2479,10 +2685,12 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     BPM.ensure();
     renderShell();
     const v = currentView();
-    const views = { stock: viewStock, bpm: viewBpm, home: viewHome, dashboard: viewDashboard, review: viewReview, approve: viewApprove, logs: viewLogs, rules: viewRules, people: viewPeople, data: viewData, weekly: viewWeekly };
+    const views = { crm:crmPage, stock: viewStock, bpm: viewBpm, home: viewHome, dashboard: viewDashboard, review: viewReview, approve: viewApprove, logs: viewLogs, rules: viewRules, people: viewPeople, data: viewData, weekly: viewWeekly };
     const main = $('#main');
     main.innerHTML = views[v]();
     enrich(main,v);
+    if(v==='crm')bindCRM(main);
+    if(v==='bpm'&&$('#bpmForm [data-fk=orderNo]'))creditHint(main);
     const mount = mounts[v];
     if (mount) mount(main);
     $$('[data-btodo],[data-bmine]', main).forEach(x => x.addEventListener('click', () => Object.assign(ui, { bpmTab: x.hasAttribute('data-bmine') ? 'mine' : 'todo', bpmOpen: null, bpmNew: null, bpmEdit: null })));
@@ -2528,7 +2736,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     if (all.length < 2) return '<p class="empty">資料不足，至少需要兩週的週報。</p>';
     const t = db().settings.thresholds;
     const lo = Math.min(70, Math.floor((Math.min(...all) - 5) / 10) * 10), hi = Math.max(110, Math.ceil((Math.max(...all) + 3) / 10) * 10);
-    const W = 640, H = 230, pl = 42, pr = 14, pt = 14, pb = 28;
+    const W = innerWidth<760?340:640, H = 300, pl = 74, pr = 34, pt = 26, pb = 42;
     const x = i => pl + i / Math.max(1, labels.length - 1) * (W - pl - pr);
     const y = v => pt + (hi - Math.max(lo, Math.min(hi, v))) / (hi - lo) * (H - pt - pb);
     const grid = []; for (let v = lo; v <= hi; v += 10) grid.push(`<line x1="${pl}" x2="${W - pr}" y1="${y(v)}" y2="${y(v)}" class="grid"/><text x="${pl - 6}" y="${y(v) + 4}" text-anchor="end">${v}%</text>`);
@@ -2626,7 +2834,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       ${(() => { const td = window.BPM.pendingFor(e.id), rt = db().forms.filter(f => f.applicant === e.id && f.status === 'returned');
         return (td.length ? `<a class="alert" href="#/bpm" data-btodo>有 <b>${td.length}</b> 張電子表單等你簽核（${td.map(f => window.BPM.TPL[f.type].name).join('、')}）→</a>` : '') +
           (rt.length ? `<a class="alert bad" href="#/bpm" data-bmine>你有 ${rt.length} 張申請被退回，請修改後重新送出 →</a>` : ''); })()}
-      ${ordersPanel(true)}${myImprovements(e)}`;
+      ${crmRail()}${ordersPanel(true)}${myImprovements(e)}`;
     if (!w) return head + '<section class="card"><p class="empty">還沒有送出的週報，送出第一份週報後這裡會出現圖表。</p></section>';
     const s = K.kpiSummary(e, [w]);
     const wp = K.weekPoints(e, w);
@@ -2764,7 +2972,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       <div><p class="eyebrow">主管總覽　｜　績效期間</p><h1>${pLabel()}</h1></div>
         ${periodPicker()}
       </header>
-      ${attention()}      <section class="todo" aria-label="待辦事項">${todo.map(t => `<a class="todo-item ${t.n ? (t.bad ? 'is-bad' : 'is-on') : 'is-zero'}" href="${t.href || '#'}" ${t.jump ? `data-jump="${t.jump}"` : ''} ${t.btodo ? 'data-btodo' : ''}><strong class="num">${t.n}</strong><b>${t.label}</b><span>${esc(t.sub)}</span></a>`).join('')}</section>
+      ${attention()}${crmRail()}      <section class="todo" aria-label="待辦事項">${todo.map(t => `<a class="todo-item ${t.n ? (t.bad ? 'is-bad' : 'is-on') : 'is-zero'}" href="${t.href || '#'}" ${t.jump ? `data-jump="${t.jump}"` : ''} ${t.btodo ? 'data-btodo' : ''}><strong class="num">${t.n}</strong><b>${t.label}</b><span>${esc(t.sub)}</span></a>`).join('')}</section>
       <div class="sec-row"><div class="sec-title"><span class="zh">營運追蹤</span></div><span class="muted small">績效依選期，簽核與改善為目前狀態，庫存依最新月報</span></div>
       <section class="mods">
         ${modPanel('review', '績效 KPI', '績效檢核表', [
@@ -2913,7 +3121,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     // 近 12 個月：庫存與呆滯料
     const last = ms.slice(-12), vals = last.map(x => stockCalc(x));
     const mx = Math.max(1, ...vals.map(v => v.total));
-    const W = 640, H = 220, pl = 46, pb = 28, bw = (W - pl - 10) / Math.max(1, last.length);
+    const W = innerWidth<760?340:640, H = 300, pl = 48, pb = 42, bw = (W - pl - 10) / Math.max(1, last.length);
     const bars = last.map((x, i) => { const v = vals[i], h1 = v.total / mx * (H - pb - 16), h2 = (v.s.dead || 0) / mx * (H - pb - 16), X = pl + i * bw + bw * .18;
       return `<rect x="${X.toFixed(1)}" y="${(H - pb - h1).toFixed(1)}" width="${(bw * .64).toFixed(1)}" height="${h1.toFixed(1)}" class="b-tot ${x === m ? 'on' : ''}"><title>${x} 總庫存 ${wan(v.total)}</title></rect>
         <rect x="${X.toFixed(1)}" y="${(H - pb - h2).toFixed(1)}" width="${(bw * .64).toFixed(1)}" height="${h2.toFixed(1)}" class="b-dead"><title>${x} 呆滯料 ${wan(v.s.dead)}</title></rect>
@@ -3009,7 +3217,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     const pts = [];
     for (let w = 1; w <= K.CUR_WEEK; w++) { const s = K.kpiSummary(e, [w]); if (s.comp != null) pts.push([w, s.comp]); }
     if (pts.length < 2) return '';
-    const W = 720, H = 200, padL = 44, padR = 16, padT = 14, padB = 28, lo = 60, hi = 105;
+    const W = innerWidth<760?340:720, H = 285, padL = 74, padR = 34, padT = 26, padB = 42, lo = 60, hi = 105;
     const x = w => padL + (w - 1) / Math.max(1, K.CUR_WEEK - 1) * (W - padL - padR);
     const y = v => padT + (hi - Math.max(lo, Math.min(hi, v))) / (hi - lo) * (H - padT - padB);
     const t = db().settings.thresholds;
@@ -3567,6 +3775,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
         ${mine && f.status === 'returned' ? `<div class="actions"><button type="button" class="btn" id="fEdit">修改後重新送出</button></div>` : ''}
         ${f.type === 'contract' && f.status === 'approved' && mine ? `<div class="actions"><span class="muted small">合約審閱已核准，簽署前需要用印：</span><button type="button" class="btn" id="toSeal">轉開用印申請單 →</button></div>` : ''}
       </section>
+      ${f.evidence?`<section class="card"><h2>送件時的信用與訂單資料</h2><p>ERP 客戶編號 ${esc(f.evidence.erp||'未填')}　報價單 ${esc(f.evidence.quote||'未填')}</p><p>${f.evidence.asOf?'額度 '+money(f.evidence.limit)+' · 應收 '+money(f.evidence.balance)+' · 逾期 '+money(f.evidence.overdue)+' · '+esc(f.evidence.asOf)+' · '+esc(f.evidence.source):'未核對信用資料'}</p></section>`:''}
       <section class="card"><div class="card-head"><h2>簽核歷程</h2></div>
         <ul class="tl">${f.log.slice().reverse().map(l => `<li><time class="num">${esc(l.at.replace('T', ' '))}</time><b>${l.by === 'system' ? '系統' : esc(B.who(l.by))}</b><span>${esc(l.act)}</span>${l.comment ? `<q>${esc(l.comment)}</q>` : ''}${l.files ? `<small class="muted">附件：${esc(l.files.join('、'))}</small>` : ''}</li>`).join('')}</ul>
       </section>`;
@@ -4054,7 +4263,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
         if(!e.active&&!e.end)e.end=K.TODAY;
         if(e.end&&e.start&&e.end<e.start)return toast('請核對考核期間','err');
       }
-      if(!updated.some(x=>x.active))return toast('至少保留一名在職人員','err');db().employees=updated;
+      if(!updated.some(x=>x.active))return toast('至少保留一名在職人員','err');if(db().clients.some(c=>c.active&&!updated.some(x=>x.active&&x.id===c.owner)))return toast('停用前請先移交客戶','err');db().employees=updated;
         if (saveOk('人員資料已儲存')) render();
       };
       if (ONLINE && role() === 'gm') loadAccounts(root);
@@ -4148,8 +4357,28 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     if(saveOk('已退回，請完成更正並重新送審'))render()
   }
   function enrich(root,v){
+    root.labelObservers?.forEach(o=>o.disconnect());root.labelObservers=[];
+    for(const svg of $$('svg[viewBox]',root)){
+      const texts=$$('text',svg);if(!texts.length)continue;
+      const adjustLabels=()=>{
+        const scale=svg.getScreenCTM()?.a;if(!scale||scale<0.1)return;
+        const box=svg.viewBox.baseVal,used=[];
+        for(const t of texts){
+          t.removeAttribute('transform');t.style.visibility='';
+          const x=+t.getAttribute('x'),y=+t.getAttribute('y'),s=20.1/(scale*parseFloat(getComputedStyle(t).fontSize));
+          const b=t.getBBox(),w=b.width*s,h=b.height*s;
+          const left=x+(b.x-x)*s,top=y+(b.y-y)*s;
+          const l=Math.max(1,Math.min(left,box.width-w-1)),u=Math.max(1,Math.min(top,box.height-h-1));
+          if(used.some(z=>l<z.r+5&&l+w>z.l-5&&u<z.b+3&&u+h>z.t-3)){t.style.visibility='hidden';continue}
+          used.push({l,r:l+w,t:u,b:u+h});
+          t.setAttribute('transform','translate('+(x+l-left)+' '+(y+u-top)+') scale('+s+') translate('+(-x)+' '+(-y)+')')
+        }
+      };
+      adjustLabels();
+      const obs=new ResizeObserver(adjustLabels);obs.observe(svg);(root.labelObservers||=[]).push(obs)
+    }
     root.dataset.view=v;
-    root.oninput=e=>{if(e.target.matches('input,textarea,select')&&!e.target.matches('[data-pval],#wkSel,#revEmp,#dashDept,#stockMonth'))e.target.dataset.touched='1'};
+    root.oninput=e=>{if(e.target.matches('input,textarea,select')&&!e.target.matches('[data-pval],#wkSel,#revEmp,#dashDept,#stockMonth,#crmQuery,#crmOwner'))e.target.dataset.touched='1'};
     const bind=(sel,fn)=>$$(sel,root).forEach(el=>el.addEventListener('click',()=>fn(el)));
     bind('[data-thisweek]',()=>ui.weeklyWeek=K.CUR_WEEK);
     bind('a[href="#/stock"]',el=>{ui.stockEdit=null;ui.stockMonth=latest();ui.focusOrder=el.dataset.order||'orders'});
@@ -4270,6 +4499,230 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       }catch(e){toast('還原中止 · '+e.message,'err')}
     }
   }
+
+  const crmState=()=>ui.crm||=( {query:'',focus:'all',owner:'',client:'',edit:'',deal:'',form:false} );
+  const isLead=()=>role()!=='user';
+  const visibleClients=()=>db().clients.filter(c=>isLead()||c.owner===ui.session);
+  const sumAmount=arr=>arr.reduce((n,x)=>n+x.amount,0);
+  function crmData(all=false){
+   const s=crmState(),clients=visibleClients().filter(c=>all||!s.owner||c.owner===s.owner);
+   const byId=new Map(clients.map(c=>[c.id,c]));
+   const deals=db().deals.filter(x=>byId.has(x.clientId));
+   const open=deals.filter(Policy.openDeal).sort((a,b)=>a.nextDate.localeCompare(b.nextDate)||b.amount-a.amount);
+   const late=open.filter(x=>x.nextDate<K.TODAY),today=open.filter(x=>x.nextDate===K.TODAY);
+   const won=deals.filter(x=>x.phase==='已成交'&&x.closeDate.slice(0,7)===K.TODAY.slice(0,7));
+   return {clients,byId,deals,open,late,today,won}
+  }
+  function crmRail(){
+    const {open,late,today,won}=crmData(true);
+    return `<a class="crmRail" href="#/crm"><b>客戶商機</b><span class="${late.length?'hot':''}">逾期 ${late.length} 件</span><span>今天聯絡 ${today.length} 件</span><span>洽談中 ${money(sumAmount(open))}</span><span>本月成交 ${money(sumAmount(won))} ›</span></a>`
+  }
+  const crmSelect=(key,label,opts,val)=>`<label>${label}<select name="${key}">${opts.map(o=>`<option ${val===o?'selected':''}>${esc(o)}</option>`).join('')}</select></label>`;
+  function crmInput(k,label,val='',type='text',required=false,extra=''){
+    return `<label>${label}${required?' *':''}<input name="${k}" type="${type}" value="${esc(val)}" ${type==='number'?'min="0" step="1"':''} ${required?'required':''} maxlength="200" ${extra}></label>`
+  }
+  function crmCard(c){
+    const active=c.active??true;
+    return `<form id="crmClient" class="card crmForm"><h2>${c.id?'編輯客戶':'新增客戶'}</h2>
+      ${Policy.crmFields.map((k,i)=>{
+       if(k==='owner')return isLead()?`<label>負責業務<select name="owner">${owners(c.owner)}</select></label>`:'';
+       if(i>=7&&!isLead())return '';
+       return crmInput(k,Policy.crmHeader[i],c[k],i===5?'email':i===4?'tel':i===10?'date':i>=7&&i<=9?'number':'text',[1,3].includes(i),i===10?'max="'+K.TODAY+'"':c.id&&!isLead()&&i<3?'readonly':'');
+      }).join('')}
+      ${isLead()?crmSelect('active','客戶狀態',['啟用','停用'],active?'啟用':'停用'):''}
+      <p>金額單位為新台幣元。${isLead()?'帳款可整組留空。正式工作區出貨前須核對當日餘額、逾期、額度及來源。':'信用資料由主管核對。'}</p>
+      ${crmActions('儲存客戶')}</form>`
+  }
+  function crmActions(label){return `<div class="actions"><span class="crmError" role="alert"></span><button type="button" class="btn ghost" data-cancel>取消</button><button class="btn" type="submit">${label}</button></div>`}
+  function dealCard(x,c){
+   return `<form id="crmDeal" class="card crmForm"><h2>${x.id?'更新商機':'新增商機'} · ${esc(c.name)}</h2>
+   ${crmInput('title','商機名稱',x.title,'text',true)}
+   ${crmSelect('phase','階段',Policy.phases,x.phase)}
+   ${crmInput('amount','未稅金額（元）',x.amount,'number',true)}
+   ${crmInput('closeDate','預計或實際成交日',x.closeDate,'date',true)}
+   ${crmInput('erpQuote','ERP 報價編號',x.erpQuote)}
+   ${crmInput('po','客戶 PO',x.po)}
+   ${crmInput('items','品項、數量及地點',x.items)}
+   ${crmInput('nextDate','下次跟進日',x.nextDate||K.TODAY,'date')}
+   ${crmInput('nextAction','下一步',x.nextAction)}
+   ${crmInput('reason','未成交原因',x.reason)}
+   <p>洽談中請排定下一步。成交須有 PO、金額和品項，未成交請填原因。結案後保留原紀錄。</p>
+   ${crmActions('儲存商機')}</form>`
+  }
+  function crmHistory(c,items){
+   const logs=db().activities.filter(a=>a.clientId===c.id).reverse().sort((a,b)=>b.at.localeCompare(a.at));
+   return `<section class="card"><h2>聯絡紀錄 · ${logs.length}</h2>${c.active?`<form class="crmForm" id="crmContact">
+    ${crmSelect('kind','聯絡方式',['電話','拜訪','Email','LINE','會議','其他'])}
+    <label>關聯商機<select name="dealId"><option value="">一般聯繫</option>${items.filter(Policy.openDeal).map(x=>`<option value="${esc(x.id)}">${esc(x.title)}</option>`).join('')}</select></label>
+    <label class="wide">聯絡結果 *<textarea required name="summary" rows="2" maxlength="1500" placeholder="客戶回覆、報價或待確認事項"></textarea></label>
+    ${crmInput('nextDate','下次聯絡日','','date') }${crmInput('nextAction','下一步')}
+    <div class="actions"><span class="crmError" role="alert"></span><button type="submit" class="btn">記錄聯絡</button></div></form>`:''}
+    ${logs.map(a=>`<article class="timeline"><b>${esc(a.kind)} · ${esc(items.find(x=>x.id===a.dealId)?.title||'一般聯繫')}</b><small>${esc(a.at.replace('T',' '))} · ${esc(K.emp(a.by)?.name||a.by)}</small><p>${esc(a.summary)}</p>${a.nextAction?`<span>下次 ${esc(a.nextDate)} · ${esc(a.nextAction)}</span>`:''}</article>`).join('')}</section>`
+  }
+  function crmPage(){
+   const s=crmState(),{clients,byId,deals,open,late,today,won}=crmData();
+   const c=byId.get(s.client),items=c?deals.filter(x=>x.clientId===c.id):[];
+   const top=`<div class="page-head"><div><p class="eyebrow">CRM　／　${isLead()?'團隊':'我的客戶'}</p><h1>${c?esc(c.name):'客戶與商機'}</h1></div>
+   ${c||s.form?'<button class="btn ghost" data-back>回客戶列表</button>':'<button class="btn" id="addClient">＋ 新增客戶</button>'}</div>`;
+   if(s.form==='client')return top+crmCard(c||{});
+   if(c&&s.form==='deal')return top+dealCard(items.find(x=>x.id===s.deal)||{},c);
+   if(c){
+    const related=db().forms.filter(f=>f.type==='ship'&&Policy.norm(f.values.customer)===Policy.norm(c.name)&&(isLead()||f.applicant===ui.session||f.steps.some(x=>x.who===ui.session)));
+    return top+`<section class="card crmProfile"><div><h2>${esc(c.contact)}　${c.phone?`<a href="tel:${esc(c.phone.replace(/[^+0-9]/g,''))}">${esc(c.phone)}</a>`:''}</h2>
+    <p>${esc(c.email)} · 負責人 ${esc(K.emp(c.owner)?.name)}　${esc(c.erp||'未建 ERP 編號')}　${esc(c.tax)}</p>
+    <button class="btn ghost sm" data-edit-client>編輯客戶</button></div>
+    <div><b>信用額度與帳款</b>${c.asOf?`<p>額度 ${money(c.limit)} · 應收 ${money(c.balance)} · <strong class="${c.overdue?'hot':''}">逾期 ${money(c.overdue)}</strong></p><small>${esc(c.source)}　對帳日 ${esc(c.asOf)} ${c.asOf!==K.TODAY?' · 需更新':''}</small>`:'<p>尚未核對，請由主管補齊資料</p>'}</div></section>
+    <div class="card"><div class="crmFlex"><h2>商機 · ${items.length}</h2>${c.active?'<button id="addDeal" class="btn">＋ 新增商機</button>':''}</div>
+    ${items.map(x=>`<article class="crmDealRow"><div><b>${esc(x.title)}　${esc(x.phase)}</b><p>${money(x.amount)} · ${esc(x.closeDate)}　${esc(x.erpQuote)}　${esc(x.po)}</p><small>${esc(x.items)}</small></div>
+     ${Policy.openDeal(x)?`<div><b class="${x.nextDate<K.TODAY?'hot':''}">${esc(x.nextDate)}　${esc(x.nextAction)}</b></div><button class="btn ghost" data-deal="${esc(x.id)}">更新商機</button>`:x.phase==='已成交'?`<button class="btn ghost" data-crmship="${esc(x.id)}">帶入出貨申請</button>`:`<p>${esc(x.reason)}</p>`}</article>`).join('')||'<p class="empty">還沒有商機</p>'}</div>
+    ${crmHistory(c,items)}
+    <section class="card"><h2>出貨申請 · ${related.length}</h2>${related.map(f=>`<button class="crmRow" data-crmopen="${esc(f.id)}"><b>${esc(f.no)} · ${esc(f.values.orderNo)}</b><span>${money(f.values.amount)}</span><span>${esc(({approved:'完成',running:'簽核中',returned:'退回',withdrawn:'撤回'})[f.status])} ›</span></button>`).join('')}</section>`
+   }
+   const choices=[['all','全部客戶',clients.length+' 家'],['late','跟進逾期',late.length+' 件'],['today','今日跟進',today.length+' 件'],['open','洽談金額',money(sumAmount(open))],['won','本月成交',money(sumAmount(won))]];
+   const pool=({late,today,open,won})[s.focus];
+   const rows=pool?pool.map(x=>[byId.get(x.clientId),x]):clients.map(c=>[c,open.find(x=>x.clientId===c.id)]);
+   const q=Policy.norm(s.query);
+   return top+`<div class="crmStats">${choices.map(([k,n,num])=>`<button data-filter="${k}" class="${k===s.focus?'sel':''}"><span>${n}</span><b class="${k==='late'&&late.length?'hot':''}">${num}</b></button>`).join('')}</div>
+   <section class="card"><div class="crmFlex">
+    <input id="crmQuery" type="search" aria-label="搜尋客戶或商機" placeholder="搜尋客戶、電話、ERP 或 PO" value="${esc(s.query)}">
+    ${isLead()?`<select id="crmOwner" aria-label="負責人"><option value="">全部負責人</option>${owners(s.owner)}</select>`:''}
+    <button class="btn ghost" id="crmClear">清除篩選</button></div>
+    <p class="crmHint">金額為未稅新台幣。本月成交依實際成交日統計，尚未扣除退貨。點選客戶可記錄聯繫或新增商機。</p>
+    <div id="crmRows">${rows.map(([c,x])=>{
+      const terms=[c.name,c.erp,c.phone,c.email,c.tax,c.contact,K.emp(c.owner)?.name,...deals.filter(z=>z.clientId===c.id).flatMap(z=>[z.title,z.po,z.erpQuote])].join('|');
+      return `<button class="crmRow" data-client="${esc(c.id)}" data-terms="${esc(Policy.norm(terms))}" ${Policy.norm(terms).includes(q)?'':'hidden'}>
+      <span><b>${esc(c.name)}${c.active?'':' · 停用'}</b><small>${esc(c.contact)}　${esc(c.erp)}　${esc(c.phone)}</small></span>
+      <span>${esc(K.emp(c.owner)?.name)}<small>${c.overdue?'逾期應收 '+money(c.overdue):c.asOf?'對帳 '+esc(c.asOf):'信用待核對'}</small></span>
+      <span>${x?esc(x.title)+' · '+esc(x.phase):'尚無進行中商機'}<small>${x?money(x.amount):''}</small></span>
+      <span class="${x?.nextDate&&x.nextDate<K.TODAY?'hot':''}">${x?esc(x.nextDate||x.closeDate):''}<small>${esc(x?.nextAction||x?.po||'')}</small></span><b>›</b></button>`
+    }).join('')}</div><p id="crmNone" class="empty" hidden>這個範圍沒有符合的資料</p></section>
+    ${isLead()?`<details class="card"><summary>ERP 客戶匯入與匯出</summary><p>UTF-8 CSV，每批最多 500 筆。只新增，不覆蓋原資料。請以文字保留統編及電話開頭的 0。</p>
+    <div class="crmFlex"><button class="btn ghost" id="crmTemplate">下載範本</button><button class="btn ghost" id="crmOut">匯出客戶</button><button class="btn ghost" id="dealOut">匯出商機</button>
+    <input type="file" id="crmFile" accept=".csv"></div><p id="crmCheck" role="status"></p><button class="btn" id="crmImport" hidden>確認新增</button></details>`:''}`
+  }
+  function parseClients(text){
+   const rows=[];let quoted=false,row=[],cell='';
+   const end=()=>{row.push(cell.trim());if(row.some(Boolean))rows.push(row);row=[];cell=''};
+   for(let i=0;i<text.length;i++){
+     const ch=text[i];
+     if(ch==='"'){
+       if(quoted&&text[i+1]==='"'){cell+='"';i++}else quoted=!quoted;
+     }else if(!quoted&&ch===','){row.push(cell.trim());cell=''}
+     else if(!quoted&&ch==='\n')end();
+     else if(ch!=='\r')cell+=ch
+   }
+   if(quoted)throw Error('CSV 引號未閉合');end();
+   if(!Policy.eq(rows.shift(),Policy.crmHeader))throw Error('欄位不符，請使用範本及 UTF-8 編碼');
+   if(!rows.length||rows.length>500)throw Error('請提供 1 至 500 筆資料');
+   const d={...db(),clients:[...db().clients]};
+   return rows.map((a,i)=>{
+    if(a.length!==Policy.crmFields.length)throw Error('第 '+(i+2)+' 列欄數不符');
+    const c={id:crypto.randomUUID(),active:true};
+    Policy.crmFields.forEach((k,j)=>{c[k]=j>=7&&j<=9&&a[j]!==''?Number(a[j]):a[j]});
+    const msg=Policy.checkSale('clients',c,null,d,ui.session,K.TODAY);
+    if(msg)throw Error('第 '+(i+2)+' 列 · '+msg);d.clients.push(c);return c
+   })
+  }
+  function bindCRM(root){
+    const s=crmState(),c=visibleClients().find(v=>v.id===s.client);
+    let dirty=false;
+    guard={dirty:()=>dirty,flush:()=>false,msg:'尚未儲存客戶或商機資料，確定放棄這次修改？'};
+    const change=o=>{if(!canLeave())return;dirty=false;Object.assign(s,o);render()};
+    const on=(selector,fn)=>$$(selector,root).forEach(b=>b.onclick=()=>fn(b));
+    const save=async(msg,o)=>{
+     const ok=saveOk(msg);if(!ok)return;
+     root.inert=true;
+     if(await K.Store.flush()){dirty=false;root.inert=false;change(o)}
+    };
+    on('#addClient',()=>change({client:'',form:'client'}));
+    on('[data-edit-client]',()=>change({form:'client'}));
+    on('[data-back]',()=>change({client:'',form:false,deal:''}));
+    on('[data-cancel]',()=>change({form:false,deal:''}));
+    on('#addDeal',()=>change({form:'deal',deal:''}));
+    on('[data-deal]',b=>change({form:'deal',deal:b.dataset.deal}));
+    on('[data-client]',b=>change({client:b.dataset.client}));
+    on('[data-filter]',b=>change({focus:b.dataset.filter}));
+    on('#crmClear',()=>change({focus:'all',query:'',owner:''}));
+    on('[data-crmship]',b=>{
+      const x=db().deals.find(x=>x.id===b.dataset.crmship);
+      const v={customer:c.name,orderNo:x.po,shipType:'一般出貨',items:x.items,amount:x.amount};
+      v.credit=Policy.creditOf(db(),c,v)?.status||'';
+      Object.assign(ui,{bpmNew:'ship',bpmOpen:null,bpmEdit:null,bpmTab:'new',bpmPrefill:v});
+      location.hash='#/bpm'
+    });
+    on('[data-crmopen]',b=>{Object.assign(ui,{bpmNew:null,bpmEdit:null,bpmTab:'mine',bpmOpen:b.dataset.crmopen});location.hash='#/bpm'});
+    if($('#crmOwner'))$('#crmOwner').onchange=e=>change({owner:e.target.value});
+    if($('#crmQuery')){
+     const filter=()=>{
+       s.query=$('#crmQuery').value;
+       $$('[data-terms]').forEach(b=>b.hidden=!b.dataset.terms.includes(Policy.norm(s.query)));
+       $('#crmNone').hidden=!!$('[data-terms]:not([hidden])')
+     };$('#crmQuery').oninput=filter;filter()
+    }
+    for(const f of $$('form.crmForm',root)){
+     f.oninput=()=>dirty=true;
+     f.onsubmit=async ev=>{
+      ev.preventDefault();
+      let err=$('.crmError',f);err.textContent='';
+      const fail=m=>{err.textContent=m;toast(m,'err')};
+      const fields=Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,v.trim()]));
+      const id=crypto.randomUUID(),at=K.nowStamp(),d=db(),actor=ui.session;
+      let table,v,old,update;
+      if(f.id==='crmClient'){
+        table='clients';old=c;v={id,owner:actor,...c,...fields,active:fields.active!=='停用'};
+        for(const k of Policy.creditFields)if(v[k]==null)v[k]='';
+        for(const k of ['limit','balance','overdue'])if(v[k]!=='')v[k]=Number(v[k]);
+      }else if(f.id==='crmDeal'){
+        table='deals';old=d.deals.find(x=>x.id===s.deal);
+        v={id,clientId:c.id,...old,...fields,amount:Number(fields.amount),at};
+        if(!Policy.openDeal(v)){v.nextDate='';v.nextAction=''}
+      }else{
+        table='activities';v={id,clientId:c.id,...fields,at,by:actor};
+        if(fields.dealId){
+          const prev=d.deals.find(x=>x.id===fields.dealId);
+          update={...prev,at,nextDate:v.nextDate,nextAction:v.nextAction};
+          const why=Policy.checkSale('deals',update,prev,d,actor,K.TODAY);
+          if(why)return fail(why)
+        }else if(v.nextDate||v.nextAction)return fail('排定下一步前，請先選擇要跟進的商機')
+      }
+      const msg=Policy.checkSale(table,v,old,d,actor,K.TODAY);if(msg)return fail(msg);
+      if(old)Object.assign(old,v);else d[table].push(v);
+      if(update)Object.assign(d.deals.find(x=>x.id===update.id),update);
+      await save('已儲存'+(table==='clients'?'客戶':table==='deals'?'商機':'聯絡紀錄'),{client:table==='clients'?v.id:s.client,form:false,owner:'',deal:''})
+     }
+    }
+    if($('#crmFile')){
+      on('#crmTemplate',()=>download('客戶匯入範本.csv',csv([Policy.crmHeader]),'text/csv'));
+      on('#crmOut',()=>download('客戶主檔.csv',csv([Policy.crmHeader,...visibleClients().map(c=>Policy.crmFields.map(k=>c[k]))]),'text/csv'));
+      on('#dealOut',()=>download('商機.csv',csv([['商機ID','ERP客戶編號','客戶','負責人','報價單號','PO','商機','未稅金額','階段','成交日','跟進日','下一步','品項','未成交原因'],...db().deals.map(x=>{const c=db().clients.find(c=>c.id===x.clientId);return [x.id,c.erp,c.name,c.owner,x.erpQuote,x.po,x.title,x.amount,x.phase,x.closeDate,x.nextDate,x.nextAction,x.items,x.reason]})]),'text/csv'));
+      let pending=[];
+      $('#crmFile').onchange=async e=>{
+        const file=e.target.files[0];$('#crmImport').hidden=true;pending=[];
+        if(!file)return;
+        try{
+         if(file.size>2000000)throw Error('範本檔案超過 2 MB');
+         const content=await file.text();if(e.target.files[0]!==file)return;
+         pending=parseClients(content);
+         $('#crmCheck').textContent='檢查通過，可新增 '+pending.length+' 家 · '+pending.slice(0,4).map(c=>c.name).join('、');
+         $('#crmImport').hidden=false
+        }catch(e){$('#crmCheck').textContent=e.message}
+      };
+      on('#crmImport',async()=>{if(!pending.length||!confirm('將新增 '+pending.length+' 家客戶，確認匯入？'))return;
+       db().clients.push(...pending);pending=[];await save('匯入完成',{query:'',owner:'',focus:'all'})})
+    }
+  }
+  function creditHint(root){
+    const f=$('#bpmForm',root),notice=document.createElement('p');
+    const field=k=>$('[data-fk='+k+']',f);
+    notice.className='notice';field('credit').closest('label').after(notice);
+    const check=()=>{
+      const c=visibleClients().find(c=>Policy.norm(c.name)===Policy.norm(field('customer').value));
+      const info=Policy.creditOf(db(),c,{amount:field('amount').value},ui.bpmEdit);
+      notice.textContent=info?'主檔建議「'+info.status+'」 · '+c.source+'（'+c.asOf+'） · 額度 '+money(c.limit)+' · 應收 '+money(c.balance)+' · 簽核中 '+money(info.pending)+' · 逾期 '+money(c.overdue):'未核對信用資料。請向主管確認，正式工作區須先建檔及完成當日對帳。';
+    };
+    f.addEventListener('input',check);check()
+  }
+
 
   $('#logout').onclick = async () => {
     if (!canLeave()) return;
