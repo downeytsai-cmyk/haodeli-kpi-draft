@@ -935,6 +935,215 @@ html body,html #app,html #login{background:#f1f6f4;color:var(--ink)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.dayGrid,.crmRail,.salesDay,#sync{display:none!important}}
 
+
+/* 會議、交接與現場輸入。字型由 typography 層統一為微軟正黑體 15pt 以上。 */
+@layer typography{
+ html #app .agendaSummary b{font-size:19pt!important}
+ html #app .meetingTitle h2,html #app .decision h2{font-size:19pt!important}
+}
+.meetingPulse{background:#fff2d2;color:#79400a;font-weight:700;line-height:1.45;border:1px solid #f4d18e;border-radius:12px;padding:9px 15px;display:block;cursor:pointer;overflow-wrap:anywhere;width:100%;text-align:left;margin-bottom:14px}
+.meetingPulse:hover{border-color:#a36818;background:#ffeec2}
+#app[data-locked]{display:none!important}
+#renewCover{position:fixed;inset:0;background:#edf5f1;z-index:100001;display:grid;place-items:center;padding:18px;overflow:auto}
+#renewForm{background:white;border:1px solid var(--line);padding:26px;border-radius:18px;width:min(100%,460px);box-shadow:0 10px 32px #133a3310}
+#renewForm input,#renewForm .btn{display:block;margin-top:10px;width:100%;padding:10px;border-radius:9px}
+#renewForm input{border:1px solid #79968c}
+#renewForm [role=alert],.errorMsg{color:var(--bad);font-weight:700}
+.errorMsg:empty{display:none}
+#main [hidden]{display:none!important}
+#main .crmRail a,.meetingStrip a,.meetingRow,.dayIcon,.agendaSummary a{text-decoration:none;color:inherit}
+#main .crmRail a,.meetingStrip a{border-radius:9px;padding:6px 4px}
+#main .crmRail a:hover,.meetingStrip a:hover,.meetingRow:hover{background:#eff8f4;color:#125443}
+#main .hot,#main a.hot{color:#ae3128;font-weight:700}
+#main .crmRail{flex-wrap:wrap;padding:8px 16px}
+#main .crmDealRow.isPicked{box-shadow:inset 4px 0 #118366;background:#f2fbf7;padding-left:14px;border-radius:8px}
+#main .crmDealRow .mActions{align-self:center}
+#main .crmDealRow button{white-space:normal}
+#main .followTools{background:#edf7f2;border-radius:12px;padding:12px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#main .followTools label,#main .reportPick{display:flex;flex-direction:row;gap:10px;align-items:center;line-height:1.6}
+#main .reportPick{padding:14px;background:#fff6dc;border-radius:12px}
+#main .reportPick input[type=checkbox]{width:23px;height:23px;min-width:23px;accent-color:var(--green)}
+#main .followNext{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#def3ea;border-radius:14px;padding:14px 16px;margin-bottom:14px;flex-wrap:wrap}
+#main :is(#crmContact,#item-case,#orderAgenda,.ord,.decisionEvent,.taskBtn,#bpmForm){scroll-margin-block:154px 104px}
+#main .ord summary{cursor:pointer}
+#main .ord [data-follow]{margin-top:16px}
+#main .ord .decisionEvent{padding:10px}
+#main .ord .decisionEvent p{margin:0}
+#main #bfQuery{width:min(100%,300px)}
+#app .meetingStrip,.mBox,.weekReturns{background:#fff;border-radius:16px;margin-bottom:16px;border:1px solid var(--line);min-width:0;overflow-wrap:anywhere}
+#app .meetingStrip{padding:5px 17px 6px}
+#app .meetingStrip:has(.taskBtn){border-left:5px solid #dba343}
+#main .meetingStrip .taskBtn{padding:9px 4px;border-top:1px solid var(--line);border-radius:0}
+#main .meetingStrip .taskBtn:first-of-type{margin-bottom:0}
+#main .weekReturns{background:#fff6e5;padding:0 14px;border-color:#eed2a1;color:#823e08}
+.meetTop,.meetTop a,.meetSignals,.mActions,.minuteTools,.meetingTitle,.meetingTabs,.chipLine{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.meetTop,.meetingTitle{justify-content:space-between;gap:8px}
+.meetTop a{min-height:44px}
+.meetSignals{gap:8px 18px}
+.meetTop a[data-meet-home]{color:#145f50}
+.dayIcon{display:grid;align-items:center}.dayIcon svg{width:26px;height:26px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.mActions,.mActions>*{min-width:0;max-width:100%}
+.mActions select{width:auto}
+#meetingBoard .meetingTabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:5px;gap:5px;margin-bottom:16px;background:#e2ece7;border-radius:14px;max-width:700px}
+#main :is(.meetingTabs,.chipLine) button{border-radius:10px;border:1px solid transparent;cursor:pointer;min-height:46px;background:transparent;font-weight:700;color:#3e6258;padding:7px 9px}
+#main .chipLine button{border-color:#c5dcd1}
+#main .meetingTabs button[aria-pressed=true]{background:white;color:#114f40;border-color:#c5dbd3;box-shadow:0 1px 4px #1e564615}
+#main .chipLine button[aria-pressed=true]{background:#165e50;color:white;border-color:#165e50}
+#main :is(.meetingTabs,.chipLine) button:hover{border-color:#397567}
+#main .agendaSummary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:linear-gradient(120deg,#133f3a,#176352);color:#fff;border-radius:15px;margin:0 0 17px;padding:11px 0}
+.agendaSummary>*{display:flex;align-items:center;gap:14px;justify-content:center;line-height:1.55;padding:6px;flex-wrap:wrap}
+#main .agendaSummary .attention{color:#ffdf95}
+#main .agendaSummary a:hover{background:#ffffff14}
+.agendaSummary>*+*{border-left:1px solid #ffffff34}
+.agendaGrid,.decisionLayout{display:grid;grid-template-columns:1fr 1fr;gap:16px;min-width:0;align-items:start}
+.agendaGrid>*,.decisionLayout>*{min-width:0}
+#main .mBox{padding:20px;box-shadow:0 4px 18px #18403604}
+#main .mBox .workTitle{margin:0 0 6px}
+.mBox .workTitle>b{background:#eaf5ef;color:#114f42;border-radius:8px;min-width:38px;text-align:center;padding:4px 9px}
+.mBox :is(h2,h3){margin:0;color:#123e35}
+#main .meetingRow{background:none;border:0;display:flex;justify-content:space-between;text-align:left;gap:12px;align-items:center;min-width:0;width:100%;color:inherit;padding:15px 2px;line-height:1.5;border-radius:0;font-weight:400;overflow-wrap:anywhere}
+#main :is(button,a).meetingRow{cursor:pointer}
+#main :is(button,a).meetingRow:hover{background:#f2faf5;border-radius:7px}
+.meetingRow+.meetingRow,.mBox [data-task-key]+[data-task-key],.mBox .workTitle+.meetingRow{border-top:1px solid #d8e8e1!important}
+.lineLead,.decisionEvent{display:grid;gap:5px;min-width:0}
+.lineLead>span,.decisionEvent span,.decisionEvent p{color:#48675f}
+#main .meetingRow .mActions{justify-content:flex-end;flex:0 0 auto;max-width:47%}
+#main .meetingRow .mActions .btn{padding:8px 11px;min-height:46px}
+#main .meetingRow .mActions .assign{color:#075747;background:#e7f6ee}
+#main :is(.meetingRow,.decision) .workState{background:#e2f4ea;color:#0e5f49;line-height:1.4;font-weight:700;padding:6px 10px;border-radius:9px;white-space:normal;flex:0 0 auto}
+#main :is(.meetingRow,.decision) .workState.red{background:#ffebe7;color:#a12b24}
+#main :is(.meetingRow,.decision) .workState.amber{background:#fff0cf;color:#824809}
+.emptyLine{color:#55736a;padding:14px 0;margin:0}
+.chipLine{margin:16px 0 8px}
+#taskSearch{max-width:min(390px,100%)!important}
+#main :is(.decision h2,.meetingTitle,.decision .mActions,.minuteTools){margin:0 0 15px}
+#main .decision .meetingTitle h2{margin:0}
+#main .hintLine,.lastReply{background:#eef7f3;border-radius:11px;padding:12px 14px;color:#204e43;line-height:1.55;margin:10px 0 16px}
+#main .lastReply{background:#fff7e3;color:#744017}
+#main .decisionGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
+#main .decision label{display:grid;gap:6px;color:#254941;font-weight:700;min-width:0}
+#main :is(.decisionGrid,.crmForm) .wide{grid-column:1/-1}
+#main .decision :is(input,textarea,select){width:100%;box-sizing:border-box;background:white;min-height:48px;font-weight:400;line-height:1.55;min-width:0}
+#main .decision textarea{resize:vertical}
+.decision .errorMsg{margin:8px 0 12px}
+#main #decisionEdit .mActions{margin-top:14px}
+#adjustTask{border-top:1px solid var(--line);padding-top:12px}
+#adjustTask summary{cursor:pointer;padding:8px 0;color:#40655a}
+#main [data-command=cancel]{color:var(--bad)}
+#main .decisionEvent{padding:14px 0;border-top:1px solid #dcebe5}
+.decisionEvent p{margin:2px 0;white-space:pre-wrap}
+#main .decisionEvent:first-of-type{border-top:0}
+.summaryGroup{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);line-height:1.65}
+.summaryGroup :is(p,ul){margin:6px 0}
+.summaryGroup ul{padding-left:24px}
+.summaryGroup li{margin:7px 0}
+#main #handoff{overflow-wrap:anywhere}
+.minuteBox{background:#f3f8f6;border-radius:12px;padding:5px 14px;border:1px solid var(--line);margin-bottom:12px}
+#main :is(.minuteBox,.archiveEntry) summary{font-weight:700;cursor:pointer;padding:9px 0;color:#16594c;line-height:1.45}
+#main .archiveEntry{background:white;padding:8px 12px;margin:8px 0;border-radius:9px}
+#main .minuteBox .mActions{margin:10px 0}
+#main .minuteBox :is(label,textarea){display:block;max-width:100%}
+#main .minuteBox textarea{width:100%;resize:vertical}
+.agendaTools{display:flex;gap:10px;flex-wrap:wrap;padding:7px 0 12px;align-items:center}
+#main .agendaTools input{flex:1 1 190px}
+#main .agendaTools select{width:auto;flex:1 1 145px}
+#main .agendaMore{width:100%;margin-top:12px}
+#main #orderAgenda,#main #caseAgenda{scroll-margin-top:100px}
+#main .agendaSummary a{min-height:48px;border-radius:6px}
+#main .agendaSummary a:focus-visible{outline:3px solid #ffca78}
+#main .meetingRow.taskBtn>span:first-child{max-width:100%}
+#main .agendaTools+.meetingRow{border-top:1px solid var(--line)}
+@media(max-width:760px){
+ #main .personal .btn-row a[href="#/weekly"]{text-align:center;justify-content:center}
+ #main .personal>div:first-child{justify-content:space-between}
+ #main .personal>div:first-child span:first-child{flex-basis:auto}
+ #main .personal>div:first-child span:last-child{margin:0}
+ #main .personal .btn-row{margin-top:0}
+ #main .personal{gap:8px}
+ #main .meetingStrip .meetTop a[data-meet-home]{justify-content:flex-start}
+ #main .workTitle{gap:5px}
+ #main .workTitle h2{line-height:1.4}
+}
+.minuteOriginal{white-space:pre-wrap;line-height:1.6}
+#saveFailure{max-width:min(95vw,980px);margin:15px auto;display:flex;gap:10px;flex-wrap:wrap;scroll-margin:120px}
+#main .workState{overflow-wrap:anywhere}
+#main .keepWords{white-space:nowrap}
+#main .meetingRow.taskBtn .workState{max-width:100%}
+#main .workTitle{flex-wrap:wrap}
+#main .workTitle a{min-height:44px;display:inline-flex;align-items:center}
+#main .meetingStrip:has(.workState.red){border-left-color:#c74939}
+#main .mActions a,#main .mActions button{white-space:normal}
+#main .meetingStrip .meetSignals:empty{display:none}
+@media(max-width:760px){
+ #main .weekReturns .meetingRow{display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px;padding:10px 0}
+ #main .meetingStrip .meetTop a{min-height:44px}
+ #main .meetingStrip .meetTop .meetSignals{gap:4px 15px;justify-content:flex-start}
+ #main .meetingStrip .meetTop a[data-handoff]:only-child{display:inline-flex}
+ #main .personal {padding:12px 15px}
+ #main .personal .btn-row{gap:8px}
+ #main .personal .btn-row a[href="#/logs"]{display:none}
+ #main .personal .btn-row a[href="#/weekly"]{width:100%;margin:0}
+ #main .personal>div:first-child{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px}
+ #main .personal>div:first-child span:first-child{flex-basis:100%}
+ #main .personal>div:first-child span:last-child{overflow-wrap:normal}
+ #main .personal>div:first-child b{white-space:normal}
+ #main .mBox .taskBtn .workState{max-width:100%}
+ #main .meetingStrip .taskBtn{gap:5px}
+ #main .workTitle a{white-space:normal}
+ #main .meetingTabs button{line-break:strict;word-break:keep-all}
+ #main .meetingStrip a{line-height:1.45}
+ #main .crmRail a{display:flex;align-items:center;min-height:44px}
+ @layer typography{html #app #main .personal b{font-size:17pt!important}}
+}
+#main .form-grid .reportPick{display:flex;align-items:center;flex-direction:row}
+@media print{#main .minuteBox{display:none!important}}
+#main :is(.meetingRow,.meetingTabs button,.chipLine button,.mActions button,.crmRail a,.meetingStrip a):focus-visible{outline:3px solid #00765b;outline-offset:2px}
+@media(min-width:1241px) and (max-width:1350px){
+ #app #nav a{padding:9px 4px}
+ #app .logo-img{width:148px}
+ #app .topbar-in{padding:9px 12px;gap:8px}
+}
+@media(max-width:1120px){
+ .agendaGrid,.decisionLayout{grid-template-columns:minmax(0,1fr);gap:0}
+}
+@media(max-width:780px){
+ #main .agendaSummary{grid-template-columns:1fr 1fr;padding:6px}
+ .agendaSummary>*{gap:6px}
+ .agendaSummary>*:nth-child(3){border:0}
+ #main .meetingRow{align-items:flex-start;flex-direction:column;gap:9px;padding:13px 0}
+ #main .meetingRow .mActions{max-width:100%;justify-content:flex-start}
+ #main .meetingRow .workState{max-width:100%}
+ #app .meetingStrip{padding:5px 12px 7px;margin-bottom:12px}
+ #main .meetTop,#main .meetSignals{gap:3px 9px}
+ #main .meetingStrip a{padding:4px 0}
+ #main .meetTop a[data-meet-home]{gap:7px}
+ #main .mBox{padding:15px}
+ #main :is(.meetingTabs,.chipLine) button{padding:7px 4px}
+ #main .meetingTabs{gap:3px}
+ #main .meetingTitle>*{max-width:100%}
+ #main .decisionGrid{gap:12px;grid-template-columns:minmax(0,1fr)}
+ #main .mActions{gap:8px}
+ #main .mActions .btn{white-space:normal;min-height:46px}
+ #main .crmRail a:first-child,#main .crmRail a:nth-child(n+4){grid-column:1/-1}
+ #main .crmRail{gap:4px 8px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ #main .crmRail a{padding:4px 0}
+ #main .followNext{align-items:flex-start}
+ #main #meetOwner{max-width:100%;flex:1 1 150px}
+ #main #meetingBoard .page-head .mActions{width:100%}
+ #main #meetingBoard .page-head #meetNew{padding-inline:10px}
+}
+@media(max-width:430px){
+ #main #meetingBoard .meetingTabs{padding:3px}
+ #main .meetingStrip .meetSignals:has(a:only-child){display:none}
+ #main .meetingRow .mActions .btn{padding-inline:9px}
+ #main .chipLine{gap:8px}
+}
+@media print{
+ #app:has(#handoff) :is(.strip,.topbar,.quick,.foot,footer,#quick,#meetingBoard .page-head,.meetingTabs,.minuteTools,#sync){display:none!important}
+ #app:has(#handoff) :is(#main,.mBox){padding:0;margin:0;box-shadow:none;border:0;overflow:visible}
+ #app:has(#handoff) :is(.mBox,#meetingBoard,#handoff,.summaryGroup){break-inside:auto!important}
+ #app #handoff li{break-inside:avoid}#app #handoff h3{break-after:avoid}
+}
 </style>
 </head>
 <body>
@@ -1021,6 +1230,7 @@ const crmFields=['erp','name','tax','contact','phone','email','owner','limit','b
 const creditFields=crmFields.slice(7);
 const moneyOk=n=>Number.isSafeInteger(n)&&n>=0;
 function ensureCRM(d,sample,today){
+ d.commitments||=[];d.minutes||=[];
  if(d.clients){d.activities||=[];d.deals||=[];return d}
  d.clients=[];d.activities=[];d.deals=[];
  if(!sample)return d;
@@ -1030,19 +1240,39 @@ function ensureCRM(d,sample,today){
   const id='demo-C'+i,owner=i%2?'E05':'E06';
   d.clients.push({id,owner,name:n+'（示範）',erp:'DEMO-C0'+i,tax:'',contact:['林小姐','張先生','王先生'][i%3],phone:'',email:'',limit:600000,balance:100000+i*50000,overdue:i===1?12000:0,asOf:today,source:'模擬帳款',active:true});
   d.deals.push({id:'demo-D'+i,clientId:id,title:['端子換型','線束增購','插座試樣'][i%3],phase:phases[[2,3,1,4,0,2][i]],amount:120000+45000*i,closeDate:day(i===3?0:8+i),nextDate:i===3?'':day(i-2),nextAction:i===3?'':'電話確認規格與交期',erpQuote:'QT-0'+i,po:i===3?'DEMO-WON-03':'',reason:'',items:'示範端子 × 1000',at:today+'T08:00'});
- })
+ });
+ if(!d.commitments.length&&['E05','E06'].every(id=>inOffice(d.employees.find(e=>e.id===id),day(-1)))){
+  const from=day(-1)+'T15:00',until=today+'T11:30';
+  for(const [id,ref,title,owner,op,note] of [
+   ['demo-brief-1','demo-D5','向工廠確認試樣寄出日期','E05'],
+   ['demo-brief-2','demo-D0','確認新規格交期','E06','block','待工廠排程，請協助調度產線'],
+   ['demo-brief-3','','回報客戶備料進度','E05','report','已備妥，下午由業務確認車趟']
+  ]){
+   let t=nextTask(null,{op:'create',kind:ref?'deal':'other',id,owner,title,ref,due:until},'gm',d,from);
+   if(op)t=nextTask(t,{op,note},owner,d,day(-1)+'T16:30');
+   d.commitments.push(t)
+  }
+ }
  return d
 }
 function checkClient(v,old,d,actor,today){
  const mgr=['gm','admin','data'].includes(actor);
  if(!v||!v.name?.trim()||!v.contact?.trim()||!d.employees.some(e=>e.id===v.owner&&e.active&&(!e.end||e.end>=today)&&(!e.start||e.start<=today)))return '請填客戶、聯絡人及在職負責人';
  if(!mgr&&(v.owner!==actor||old&&old.owner!==actor||v.active!==(old?.active??true)||creditFields.some(f=>v[f]!== (old?.[f]??''))||old&&['erp','tax','name'].some(f=>v[f]!==old[f])))return '客戶歸屬、名稱、編號及信用資料須由主管確認';
+ if(old&&(old.owner!==v.owner||!v.active)&&(d.commitments||[]).some(t=>t.kind==='deal'&&unfinished(t)&&d.deals.some(x=>x.id===t.ref&&x.clientId===v.id)))return '請在會議管理先驗收或取消該客戶的未結交辦，再移交或停用';
  if(old&&old.name!==v.name&&d.forms.some(f=>f.type==='ship'&&norm(f.values.customer)===norm(old.name)))return '已有出貨紀錄，請保留原客戶名稱';
- if(v.active===false&&d.deals.some(x=>x.clientId===v.id&&openDeal(x)))return '請先結束進行中的商機';
+ if(v.active===false&&d.deals.some(x=>x.clientId===v.id&&(openDeal(x)||care(d,x))))return '請先結束進行中的商機或完成回訪';
  if(v.tax&&!/^\d{8}$/.test(v.tax)||v.email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email))return '統編須為八碼，Email 請填有效格式';
  if(d.clients.some(c=>c.id!==v.id&&['name','tax','erp'].some(f=>norm(v[f])&&norm(v[f])===norm(c[f]))))return '客戶名稱、統編或 ERP 編號重複，請核對既有客戶';
  if(creditFields.some(f=>v[f]!==''&&v[f]!=null)&&(![v.limit,v.balance,v.overdue].every(moneyOk)||v.overdue>v.balance||!date(v.asOf)||v.asOf>today||!v.source?.trim()))return '帳款需填額度、餘額、逾期金額、對帳日及來源。逾期不得高於餘額';
  return ''
+}
+// 成交鎖住 PO 與金額，後續回訪只追加聯絡紀錄。
+function care(d,x){
+ if(x?.phase!=='已成交'||!x.care)return null;
+ const last=d.activities.findLast(a=>a.dealId===x.id&&a.careFrom);
+ const row=last||x.care;
+ return row.nextDate?{...x,nextDate:row.nextDate,nextAction:row.nextAction,careFrom:last?.id||x.id}:null
 }
 function checkSale(k,v,old,d,actor,today){
  const mgr=['gm','admin','data'].includes(actor);
@@ -1051,10 +1281,16 @@ function checkSale(k,v,old,d,actor,today){
  const client=d.clients.find(x=>x.id===v.clientId);
  if(!client?.active||!mgr&&client.owner!==actor||old&&old.clientId!==v.clientId)return '客戶已停用或負責人不符';
  if(k==='activities'){
+  const deal=d.deals.find(x=>x.id===v.dealId),follow=care(d,deal);
+  if(deal&&!openDeal(deal)){
+   if(!follow||v.careFrom!==follow.careFrom) return '成交後的聯絡安排已更新，請查看目前進度';
+   if(v.nextDate||v.nextAction){if(!date(v.nextDate)||v.nextDate<today||!v.nextAction?.trim())return '請指定有效回訪日期與下一步'}
+  }else if(v.careFrom)return '請確認關聯案件';
   if(old||v.by!==actor||!v.summary?.trim()||!['電話','拜訪','Email','LINE','會議','其他'].includes(v.kind)||v.dealId&&!d.deals.some(x=>x.id===v.dealId&&x.clientId===client.id))return '聯繫紀錄僅可新增，請核對方式與內容';
   return ''
  }
  if(!v.title?.trim()||!phases.includes(v.phase)||!moneyOk(v.amount)||!date(v.closeDate))return '請核對商機名稱、階段、未稅金額及成交日期';
+ if(v.care&&(v.phase!=='已成交'||!date(v.care.nextDate)||v.care.nextDate<today||!v.care.nextAction?.trim()))return '成交後的回訪須填今天或之後的日期和下一步';
  if(old&&!openDeal(old))return '已結案商機不可直接覆寫';
  if(openDeal(v)&&(!date(v.nextDate)||!v.nextAction?.trim()))return '進行中商機須填下次聯絡日及下一步';
  if(!openDeal(v)&&v.closeDate>today)return '結案日期不可晚於今天';
@@ -1083,7 +1319,72 @@ function orderCheck(d,v,actor,except,strict,today){
  if(risk&&risk.status!==v.credit)return '請核實信用狀況，依主檔應為「'+risk.status+'」';
  return ''
 }
-const lists=['clients','deals','activities','employees','logs','forms','logFixes','orders'],maps=['reports','track','evals','bpmDrafts'],singles=['stock','settings','ruleLog'];
+
+// 決議只能追加一筆事件。以既有紀錄重建整列後比對，不接受自行改寫的歷程。
+const inOffice=(e,day)=>!!(e?.active&&(!e.start||e.start<=day)&&(!e.end||e.end>=day));
+const unfinished=t=>!['closed','cancelled'].includes(t.status);
+function linkOwner(d,t){
+ if(t.kind==='deal'){
+  const deal=d.deals.find(x=>x.id===t.ref);
+  return deal&&d.clients.find(c=>c.id===deal.clientId&&c.active)?.owner
+ }
+ if(t.kind==='order')return d.orders.find(x=>x.id===t.ref)?.owner;
+ return t.kind==='other'&&!t.ref?t.owner:null
+}
+function nextTask(old,input,actor,d,at){
+ const manager=['gm','admin'].includes(actor),me=person(actor),mine=old&&old.owner===me;
+ const op=input.op,note=(input.note||'').trim(),owner=input.owner||old?.owner,due=input.due||old?.due;
+ const id=old?.id||input.id,kind=old?.kind||input.kind,ref=old?.ref??input.ref,title=(old?.title||input.title||'').trim();
+ const day=at.slice(0,10),active=inOffice(d.employees.find(e=>e.id===owner),day);
+ if(!/^[-\w]{3,80}$/.test(id)||!['deal','order','other'].includes(kind)||typeof ref!=='string'||!title||title.length>200||note.length>1500)fail('請填寫決議與預期結果，最多 200 字。說明限 1500 字');
+ if(!old&&op!=='create'||old&&(op==='create'||!unfinished(old)))fail('決議狀態已改變，請查看最新紀錄');
+ if(!['create','close'].includes(op)&&!note)fail('請補上進度、結果或調整原因');
+ if(['create','revise'].includes(op)){
+  if(!manager)fail('只有主管可以交辦或改期');
+  if(!active||linkOwner(d,{kind,ref,owner})!==owner)fail('請指定在職人員，關聯案件限原負責人');
+  if(!date(due?.slice(0,10))||!/^\d{4}-\d\d-\d\dT([01]\d|2[0-3]):[0-5]\d$/.test(due)||due<=at)fail('期限須晚於現在，請核對日期與時間');
+  if(old&&old.owner===owner&&old.due===due)fail('請調整期限或負責人');
+  if(old?.status==='review')fail('請先驗收或退回補充');
+  if((d.commitments||[]).some(t=>t.id!==id&&unfinished(t)&&t.owner===owner&&t.ref===ref&&t.kind===kind&&norm(t.title)===norm(title)))fail('已有相同的未結決議，請更新原項目');
+ }else if(due!==old.due||owner!==old.owner)fail('負責人或期限異動須由主管另行調整');
+ let status;
+ if(['create','revise'].includes(op))status='open';
+ else if(['report','block','progress'].includes(op)){
+  if(!mine||!active||old.status==='review')fail('只有原負責人可回報未送驗收的決議');
+  status=op==='report'?'review':op==='block'?'blocked':old.status
+ }else if(op==='return'||op==='close'||op==='cancel'){
+  if(!manager||mine&&op==='close')fail('請交由其他主管驗收');
+  if(op==='close'&&old.status!=='review')fail('收到結果後才可驗收');
+  if(op==='return'&&!['review','blocked','open'].includes(old.status))fail('目前無法回覆');
+  status=op==='close'?'closed':op==='cancel'?'cancelled':'open'
+ }else fail('不支援的操作');
+ const event={op,at,by:actor,owner,due,note};
+ if(input.orderReceipt){
+  const o=d.orders.find(x=>x.id===ref);
+  if(op!=='report'||kind!=='order'||o?.status!=='待驗收'||o.note!==note||o.history?.length!==input.orderReceipt||o.history.at(-1)?.by!==actor)fail('請核對訂單的最新回報');
+  event.orderReceipt=input.orderReceipt
+ }
+ if(input.activity){
+  const a=d.activities.find(x=>x.id===input.activity);
+  if(op!=='report'||kind!=='deal'||!a||a.dealId!==ref||a.by!==actor||a.summary!==note||a.at.slice(0,10)!==day)fail('聯絡紀錄與決議不符');
+  event.activity=a.id
+ }
+ return {id,kind,ref,title,owner,due,status,history:[...(old?.history||[]),event]}
+}
+function nextOrder(old,fields,actor,stamp){
+ const manager=['gm','admin','data'].includes(actor),owner=fields.owner||old.owner;
+ const status=fields.status,note=fields.note.trim(),follow=fields.follow||'';
+ if(!manager&&(old.owner!==actor||owner!==actor||old.status==='已結案')||status==='已結案'&&!['gm','admin'].includes(actor))fail('承辦人可回報進度，結案須由主管確認');
+ if(!['待追蹤','已聯繫','待出貨','待驗收','已結案'].includes(status)||!note||note.length>1500)fail('請填寫本次進度或結案依據');
+ if(!['已結案','待驗收'].includes(status)&&(!date(follow)||follow<stamp.slice(0,10)))fail('請填今天或以後的下次回報日');
+ const history=[...(old.history||[])];
+ if(!history.length&&old.note)history.push({at:old.updatedAt||'',by:'',owner:old.owner,status:old.status,note:old.note,follow:old.follow||''});
+ const change={owner,status,follow:['已結案','待驗收'].includes(status)?'':follow,note};
+ history.push({at:stamp,by:actor,...change});
+ return {...old,...change,updatedAt:stamp,history}
+}
+
+const lists=['clients','deals','activities','employees','logs','forms','logFixes','orders','commitments','minutes'],maps=['reports','track','evals','bpmDrafts'],singles=['stock','settings','ruleLog'];
 function rows(d,k){return lists.includes(k)?Object.fromEntries((d[k]||[]).map(x=>[x.id,x])):maps.includes(k)?d[k]||{}:{one:d[k]}}
 function diff(a,b){
  const out=[];
@@ -1101,7 +1402,15 @@ function merge(d,patch,actor,K,B){
   const actual=rows(next,k)[id]??null;
   if(!eq(actual,old))fail('資料已由其他人更新，未覆蓋。請重新整理後比對');
   if(lists.includes(k)&&v&&v.id!==id)fail('編號不一致');
-  if(['clients','deals','activities'].includes(k)){
+  if(k==='minutes'){
+   if(!boss||old||!v||v.by!==actor||!/^[-\w]{3,80}$/.test(id)||patch.length!==1)fail('限主管新增紀錄，已存紀錄不可覆寫');
+   if(!['晨會','進度會議','日終交接'].includes(v.kind)||!Number.isSafeInteger(v.version)||v.version<1||typeof v.notes!=='string'||v.notes.length>1500||typeof v.text!=='string'||!v.text.trim()||v.text.length>250000||v.scope&&!next.employees.some(e=>e.id===v.scope))fail('請核對會議範圍及內容，資料過多時可按負責人分開留存');
+   if(!Array.isArray(v.tasks)||v.tasks.some(key=>!next.commitments?.some(t=>t.id===key&&(!v.scope||v.scope===t.owner))))fail('請重整決議清單');
+   if(next.minutes?.some(m=>m.at===v.at&&m.scope===v.scope&&m.kind===v.kind&&m.text===v.text&&m.notes===v.notes))fail('相同會議紀錄已留存')
+  }else if(k==='commitments'){
+   const event=v?.history?.at(-1);
+   if(!event||!Array.isArray(v.history)||v.history.length!==(old?.history?.length||0)+1||!eq(v,nextTask(old,{...event,id,kind:v.kind,ref:v.ref,title:v.title},actor,next,event.at)))fail('決議或歷程異動不符');
+  }else if(['clients','deals','activities'].includes(k)){
    const problem=checkSale(k,v,old,next,actor,K.TODAY);if(problem)fail(problem);
   }else if(k==='logs'){
    for(const x of [old,v].filter(Boolean)){
@@ -1175,15 +1484,22 @@ function merge(d,patch,actor,K,B){
   else if(k==='orders'){
     if(!v||!v.po.trim()||!v.customer.trim()||!v.items.trim()||!Number.isSafeInteger(v.amount)||v.amount<1||!date(v.due)||v.due>K.TODAY||v.follow&&!date(v.follow)||!d.employees.some(e=>e.id===v.owner))fail('訂單或承辦人資料不符');
     if(!old&&next.orders.some(o=>o.month===v.month&&norm(o.customer)===norm(v.customer)&&norm(o.po)===norm(v.po)))fail('同月已有此訂單');
-    if(!mgr&&(!old||old.owner!==actor||!v||Object.keys({...old,...v}).some(f=>!['status','note','follow','updatedAt'].includes(f)&&!eq(old[f],v[f]))))fail('限承辦人回報');
+    if(!old&&(!mgr||v.status!=='待追蹤'||v.history||v.note||v.follow))fail('請以待追蹤狀態新增訂單');
+    if(old&&!eq(v,nextOrder(old,v,actor,v.updatedAt)))fail('請保留原訂單與回報歷程');
   }else if(!boss)fail('權限不足');
   if(lists.includes(k)){const a=next[k]||=[],i=a.findIndex(x=>x.id===id);if(i>=0)v?a.splice(i,1,v):a.splice(i,1);else if(v)k==='forms'?a.unshift(v):a.push(v);next[k]=a}
   else if(maps.includes(k)){next[k]||={};if(v===null)delete next[k][id];else next[k][id]=v}
   else next[k]=v;
  }
+ if(patch.some(([k])=>['clients','deals','orders','employees','commitments'].includes(k))){
+  for(const t of (next.commitments||[]).filter(unfinished)){
+   if(linkOwner(next,t)!==t.owner)fail('請先處理該案未結會議決議，再移轉負責人');
+   if(patch.some(([k,id])=>k==='employees'&&id===t.owner)&&!inOffice(next.employees.find(e=>e.id===t.owner),K.TODAY))fail('請先移交未結決議，再停用人員')
+  }
+ }
  return next;
 }
-g.Policy={norm,ensureCRM,phases,openDeal,checkSale,crmFields,crmHeader,creditFields,creditOf,orderCheck,person,eq,diff,merge,rules,stock,checkForm,date};
+g.Policy={norm,care,inOffice,unfinished,nextOrder,nextTask,linkOwner,ensureCRM,phases,openDeal,checkSale,crmFields,crmHeader,creditFields,creditOf,orderCheck,person,eq,diff,merge,rules,stock,checkForm,date};
 })(globalThis);
 </script>
 <script>
@@ -2375,7 +2691,7 @@ window.KPI_CONFIG = {
 const K=Core,S=K.Store,host=!!window.HDL_SERVER,key='hdl-v2-'+K.C.year,copy=x=>JSON.parse(JSON.stringify(x));
 let base,version=0,inflight=0,chain=Promise.resolve(),fault='',at='',external=false,lastRead=Date.now();
 const say=(msg,bad=false)=>{let el=document.getElementById('sync');if(!el)return;el.textContent=msg;el.classList.toggle('warnSync',bad)};
-const status=()=>say((host?(HDL_BOOT.sample?'多人試用 · 示範資料':'共用資料'):'示範限定 · 本機')+' ｜ '+(fault|| (inflight?'儲存中…':external?'有更新，請先完成輸入再重整': '已確認 '+at)),!!fault||external);
+const status=()=>say((host?(HDL_BOOT.sample?'多人試用 · 示範資料':'共用資料'):'示範限定 · 本機')+' ｜ '+(fault|| (inflight?'儲存中…':external?'有新進度，儲存或離開輸入欄後更新': '已確認 '+at)),!!fault||external);
 let local;
 function openDb(){
  return new Promise((ok,no)=>{
@@ -2407,17 +2723,60 @@ S.history=year=>transaction(year);
 const init=S.load.bind(S);
 S.load=async()=>{
  if(!host)await openDb();
+ const previous=host?null:(await transaction(K.C.year-1))?.data;
  const payload=host?window.HDL_BOOT:await transaction(K.C.year,current=>{
-   if(current)return current.data.clients?current:{version:current.version+1,data:Policy.ensureCRM(current.data,true,K.TODAY)};
-   const d=init();d.formsVer=2;BPM.ensure();Policy.ensureCRM(d,true,K.TODAY);return {version:1,data:d}
+   if(current)return current.data.clients&&current.data.commitments&&current.data.minutes?current:{version:current.version+1,data:Policy.ensureCRM(current.data,true,K.TODAY)};
+   const d=init();d.formsVer=2;BPM.ensure();
+   if(previous?.clients){
+    for(const key of ['employees','clients','deals','activities','settings','forms','orders','stock','ruleLog'])if(previous[key])d[key]=previous[key];
+    Object.assign(d,{commitments:previous.commitments||[],minutes:previous.minutes||[],logs:[],reports:{},evals:{},logFixes:[],track:Object.fromEntries(Object.entries(previous.track||{}).filter(([id])=>id.startsWith('F|')))})
+   }
+   Policy.ensureCRM(d,true,K.TODAY);return {version:1,data:d}
  });
  version=payload.version;S.adopt(payload.data);
  base=copy(S.db);at=K.nowStamp().slice(11);status();return S.db;
 };
 function error(e){fault=e.message||'儲存失敗';status();window.hdlNotice?.(fault+'。請保留輸入並重新整理比對。','err')}
-async function request(path,options={}){
+// 保留原分頁未送出的表單。僅當伺服器明確回覆 401 時允許原帳號重新驗證。
+let renewing=null,authEpoch=0;
+function renew(){
+ if(renewing)return renewing;
+ const user=HDL_BOOT.profile.role,previous=document.activeElement;
+ document.querySelectorAll('dialog[open]').forEach(d=>{d.querySelector('form')?.reset();d.close()});
+ const app=document.getElementById('app');app.inert=true;app.setAttribute('data-locked','');
+ const cover=document.createElement('div');cover.id='renewCover';
+ cover.innerHTML=`<form id="renewForm" role="dialog" aria-modal="true" aria-labelledby="renewTitle">
+ <h2 id="renewTitle">工作區已鎖定</h2><p>請用原帳號 <b></b> 重新登入。這個分頁保留了尚未送出的內容。</p>
+ <label>密碼<input id="renewPassword" type="password" autocomplete="current-password" required></label>
+ <p role="alert"></p><button class="btn" type="submit">登入並繼續</button>
+ <button type="button" class="btn ghost">離開此工作區</button></form>`;
+ cover.querySelector('b').textContent=user;document.body.append(cover);
+ const form=cover.firstElementChild,input=form.querySelector('input'),btn=form.querySelector('button'),msg=form.querySelector('[role=alert]');
+ input.focus();
+ form.querySelector('button[type=button]').onclick=()=>{if(confirm('離開將捨棄這個分頁尚未送出的內容，確定離開？'))location.replace('/')};
+ renewing=new Promise(done=>{
+  form.onsubmit=async e=>{
+   e.preventDefault();if(btn.disabled)return;btn.disabled=true;msg.textContent='';
+   try{
+    const r=await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({login:user,password:input.value,resume:true})});
+    if(!r.ok){msg.textContent=r.status===409?'請確認原帳號仍可登入，並先登出其他帳號。':r.status===429?'嘗試次數過多，請稍後登入。':'密碼不符，請重試。';return}
+    cover.remove();app.removeAttribute('data-locked');app.inert=false;authEpoch++;renewing=null;
+    previous?.focus?.({preventScroll:true});lastRead=0;done();
+   }catch{msg.textContent='無法連線，請保留此分頁並確認本機服務。'}
+   finally{btn.disabled=false;input.value='';if(cover.isConnected)input.focus()}
+  }
+ });
+ return renewing
+}
+async function request(path,options={},retry=true){
+ if(renewing)await renewing;
+ const epoch=authEpoch;
  const r=await fetch('/api/'+path,{cache:'no-store',...options,headers:{...options.headers,'X-HDL-Login':HDL_BOOT.profile.role}});
- if(r.status===401){location.reload();throw Error('請重新登入')}
+ if(r.status===401&&retry&&path!=='logout'){
+  if(epoch===authEpoch)await renew();
+  if(path==='write'&&K.taipei().slice(0,10)!==K.TODAY)throw Error('日期已變更，請另存內容後重新核對');
+  return request(path,{...options,signal:options.signal?AbortSignal.timeout(4000):undefined},false)
+ }
  if(!r.ok)throw Error((await r.text()).slice(0,180)||'未完成儲存');
  return r
 }
@@ -2444,19 +2803,39 @@ S.save=(msg)=>{
    version=resp.version;at=K.nowStamp().slice(11);
    if(resp.refresh)external=true;
    if(msg)window.hdlNotice(msg);
- }).catch(e=>{base=before;error(e);window.hdlRecover?.(patch)}).finally(()=>{inflight--;status()});
+ }).catch(e=>{base=before;error(e);window.hdlRecover?.(patch,e)}).finally(()=>{inflight--;status()});
  return true;
 };
 S.rollback=()=>S.adopt(copy(base));S.hasPending=()=>!!inflight;S.flush=async()=>{await chain;return !fault};
 S.request=request;S.post=post;
+S.minuteVersion=()=>version;
+// 定稿採讀取時的版本，不先修改畫面資料，伺服器若已前進就要求重看。
+S.archiveMinute=async draft=>{
+ if(!await S.flush()||external||inflight||draft.version!==version||K.TODAY!==K.taipei().slice(0,10))throw Error('存檔前有新進度，請更新後確認');
+ const actor=window.hdlActor(),patch=[['minutes',draft.id,null,draft]];
+ const result=host?await post('write',{actor,patch,year:K.C.year}):await transaction(K.C.year,now=>{
+  if(now.version!==draft.version)throw Error('存檔前有新進度，請更新後確認');
+  return {data:Policy.merge(now.data,patch,actor,K,BPM),version:now.version+1}
+ });
+ updates?.postMessage(result.version);
+ external=true;
+};
+S.reviewLatest=async()=>{
+ await chain;
+ if(!fault||inflight||K.taipei().slice(0,10)!==K.TODAY)throw Error('請先另存未同步內容，再重新整理');
+ const fresh=host?await (await request('state?since=-1')).json():await transaction(K.C.year);
+ if(!fresh?.data||fresh.data.year!==K.C.year)throw Error('沒有當年資料，請另存後重新整理');
+ S.adopt(fresh.data);base=copy(S.db);version=fresh.version;
+ fault='';external=false;lastRead=Date.now();at=K.nowStamp().slice(11);status()
+};
 S.reset=async()=>{await transaction(K.C.year,now=>{if(now.version!==version)throw Error('資料已有變更，請重整');const d=init();d.formsVer=2;BPM.ensure();Policy.ensureCRM(d,true,K.TODAY);return {data:d,version:version+1}});updates?.postMessage(version+1);location.reload()};
 S.restore=async data=>{Policy.ensureCRM(data,false,K.TODAY);if(!await S.flush())throw Error('請先完成同步');if(host)throw Error('共用還原請使用管理工具');
  await transaction(K.C.year,now=>{if(now.version!==version)throw Error('有其他修改');return {version:version+1,data}});updates?.postMessage(version+1);location.reload()};
 S.refresh=async()=>{
- if(inflight||fault||!base||!window.hdlActor?.())return;
+ if(renewing||inflight||fault||!base||!window.hdlActor?.())return;
  try{
   let next;
-  if(host){const r=await request('state?since='+(external?-1:version),{signal:AbortSignal.timeout(4000)});if(r.status!==204)next=await r.json()}
+  if(host){const r=await request('state?year='+K.C.year+'&since='+(external?-1:version),{signal:AbortSignal.timeout(4000)});if(r.status!==204)next=await r.json()}
   else next=await transaction(K.C.year);
   if(inflight||fault)return;lastRead=Date.now();
   if(next&&(next.version>version||external)){
@@ -2469,6 +2848,7 @@ S.refresh=async()=>{
 };
 let stamp=K.nowStamp();
 setInterval(()=>{
+ if(renewing)return;
  const n=K.nowStamp();
  if(n.slice(0,10)!==K.TODAY){if(!inflight&&!window.hdlBusy?.())location.reload();else say('已跨日，請保留輸入並重新整理',true);return}
  if(n!==stamp&&!window.hdlBusy?.()){stamp=n;window.hdlRedraw?.()}
@@ -2544,7 +2924,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     gm: [['dashboard', '主管總覽'], ['review', '績效檢核表'], ['approve', '週報審核'], ['bpm', '簽核中心'], ['stock', '庫存管理'], ['logs', '日常紀錄／異常'], ['rules', 'KPI 規則'], ['people', '人員管理'], ['data', '資料中心']],
     user: [['home', '我的首頁'], ['weekly', '我的週報'], ['logs', '日常紀錄'], ['bpm', '簽核中心'], ['review', '我的績效'], ['rules', 'KPI 規則']]
   };
-  for(const pages of Object.values(NAV))pages.splice(1,0,['crm','客戶商機']);
+  for(const pages of Object.values(NAV))pages.splice(1,0,['meeting','會議管理'],['crm','客戶商機']);
   const QUICK = {
     admin: [['approve', '週報<br>審核'], ['bpm', '電子<br>簽核'], ['stock', '庫存<br>管理'], ['review', '績效<br>檢核']],
     gm: [['approve', '週報<br>審核'], ['bpm', '電子<br>簽核'], ['stock', '庫存<br>管理'], ['review', '績效<br>檢核']],
@@ -2576,6 +2956,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
   if (ui.quoteIdx == null) ui.quoteIdx = dayIdx();
   const quote = (o = 0) => QUOTES[(ui.quoteIdx + o) % QUOTES.length] || { t: '', a: '' };
   const ICON = {
+    meeting:'<path d="M4 5h16v16H4zM8 3v4m8-4v4M4 10h16M8 15l3 3 5-5"/>',
     crm:'<path d="M3 21V6l10-3v18M13 9h8v12M1 21h22M7 9h2m-2 4h2m-2 4h2m8-4h1m-1 4h1"/>',
     dashboard: '<path d="M4 13h6V4H4zm10 7h6V4h-6zM4 20h6v-4H4z"/>',
     review: '<path d="M7 3h10l3 3v15H4V3h3m1 6h8M8 13h8M8 17h5"/>',
@@ -2653,7 +3034,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     const enter = acc => {
       guard = null;
       ui.session = acc; saveSession(acc);
-      ui.crm=null;ui.backToClient=false;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
+      ui.meeting=null;ui.crm=null;ui.backToClient=false;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
       Object.assign(ui, { bpmTab: 'todo', bpmOpen: null, bpmNew: null, bpmEdit: null, bpmPrefill: null });
       try { safeReplaceState(null, '', '#/' + NAV[role()][0][0]); } catch (e) { /* 預覽環境可能不允許改網址，仍直接顯示內頁 */ }
       render();
@@ -2750,7 +3131,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       const acc = prof.role === 'user' ? prof.app_id : prof.role;
       if (prof.app_id && !(K.emp(prof.app_id) && K.emp(prof.app_id).active)) return fail('人員主檔找不到這個帳號對應的人員，或已停用，請洽 Shih（管理者）');
       ui.session = acc; ui.authMode = 'login';
-      ui.crm=null;ui.backToClient=false;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
+      ui.meeting=null;ui.crm=null;ui.backToClient=false;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
       Object.assign(ui, { bpmTab: 'todo', bpmOpen: null, bpmNew: null, bpmEdit: null, bpmPrefill: null });
       lastLoad = Date.now();
       if (!/^#\/\w+$/.test(location.hash)) safeReplaceState(null, '', location.pathname + location.search + '#/' + NAV[role()][0][0]);
@@ -2800,7 +3181,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       switcher.onchange = () => {
         if (!canLeave()) { switcher.value = ui.session; return; }
         guard = null; ui.session = switcher.value; saveSession(ui.session);
-        ui.crm=null;ui.backToClient=false;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
+        ui.meeting=null;ui.crm=null;ui.backToClient=false;ui.approveOpen=null;ui.reviewEmp = null; ui.weeklyWeek = K.CUR_WEEK; ui.logEmp = 'all'; ui.homeWeek = null;
         Object.assign(ui, { bpmTab: 'todo', bpmOpen: null, bpmNew: null, bpmEdit: null, bpmPrefill: null });
         safeReplaceState(null, '', '#/' + NAV[role()][0][0]);
         render();
@@ -2828,7 +3209,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
   }
   const clock = () => K.nowStamp().slice(11);
   function render() {
-    if (!canLeave()) return false;
+    if ($('#saveFailure') || !canLeave()) return false;
     guard = null;
     if (!ui.session) {
       clearInterval(quoteTimer);
@@ -2839,7 +3220,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     BPM.ensure();
     renderShell();
     const v = currentView();
-    const views = { crm:crmPage, stock: viewStock, bpm: viewBpm, home: viewHome, dashboard: viewDashboard, review: viewReview, approve: viewApprove, logs: viewLogs, rules: viewRules, people: viewPeople, data: viewData, weekly: viewWeekly };
+    const views = { meeting:meetingBoard,crm:crmPage, stock: viewStock, bpm: viewBpm, home: viewHome, dashboard: viewDashboard, review: viewReview, approve: viewApprove, logs: viewLogs, rules: viewRules, people: viewPeople, data: viewData, weekly: viewWeekly };
     const main = $('#main');
     main.innerHTML = views[v]();
     enrich(main,v);bindDay(main,v);
@@ -2847,7 +3228,8 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     if(v==='bpm'&&$('#bpmForm [data-fk=orderNo]'))creditHint(main);
     const mount = mounts[v];
     if (mount) mount(main);
-    $$('[data-btodo],[data-bmine]', main).forEach(x => x.addEventListener('click', () => Object.assign(ui, { bpmTab: x.hasAttribute('data-bmine') ? 'mine' : 'todo', bpmOpen: null, bpmNew: null, bpmEdit: null })));
+    bindMeeting(main,v);
+    $$('[data-btodo],[data-bmine]', main).forEach(x => x.addEventListener('click', () => Object.assign(ui, { bpmTab: x.hasAttribute('data-bmine')?'mine':'todo', bpmOpen:x.dataset.bmine||null, bpmNew:null,bpmEdit:null,bpmPrefill:null,backToClient:false })));
     bindPeriod(main);
     $$('[data-jump]', main).forEach(b => b.onclick = ev => { ev.preventDefault(); const t = document.getElementById(b.dataset.jump); if(t?.tagName==='DETAILS')t.open=true;if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     window.scrollTo(0, 0);
@@ -2981,15 +3363,15 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       <header class="page-head">
         <h1>${greet}，${esc(e.name)}</h1><span class="muted">本週缺失 ${ls.miss} 件　客訴 ${ls.complaint} 件</span>
       </header>
+      ${meetHome()}${weekReturns(e)}
+      ${(() => { const td = window.BPM.pendingFor(e.id), rt = db().forms.filter(f => f.applicant === e.id && f.status === 'returned');
+        return (td.length ? `<a class="alert" href="#/bpm" data-btodo>有 <b>${td.length}</b> 張電子表單等你簽核（${td.map(f => window.BPM.TPL[f.type].name).join('、')}）→</a>` : '') +
+          rt.map(f=>`<a class="alert bad" href="#/bpm" data-bmine="${esc(f.id)}"><b>退回 · ${esc(B.TPL[f.type].name)} ${esc(f.no)}</b>　${esc(f.log.at(-1)?.comment||'請補充資料')}　查看與修改 ›</a>`).join(''); })()} 
       <section class="status-bar personal">
        <div><span>${K.weekLabel(K.CUR_WEEK)}　週報</span><b>${!K.firstSubmit(cur)&&K.passed(K.CUR_WEEK)?'已逾期，請立即補交':cur?STATUS[cur.status]:'尚未填寫'}</b><span>週五 ${K.deadline(K.CUR_WEEK).slice(5,10).replace('-','/')} 18:00 截止</span></div>
        <div class="btn-row"><a class="btn" href="#/logs">＋ 記一筆</a><a class="btn ghost" href="#/weekly" data-thisweek>${K.counted(cur)?'查看週報':cur?'繼續填寫':'填寫週報'} ›</a></div>
       </section>
-      ${salesDay(e)}
-      ${(() => { const td = window.BPM.pendingFor(e.id), rt = db().forms.filter(f => f.applicant === e.id && f.status === 'returned');
-        return (td.length ? `<a class="alert" href="#/bpm" data-btodo>有 <b>${td.length}</b> 張電子表單等你簽核（${td.map(f => window.BPM.TPL[f.type].name).join('、')}）→</a>` : '') +
-          (rt.length ? `<a class="alert bad" href="#/bpm" data-bmine>你有 ${rt.length} 張申請被退回，請修改後重新送出 →</a>` : ''); })()}
-      ${crmRail()}${ordersPanel(true)}${myImprovements(e)}`;
+      ${salesDay(e)}${crmRail()}${ordersPanel(true)}${myImprovements(e)}`;
     if (!w) return head + '<section class="card"><p class="empty">還沒有送出的週報，送出第一份週報後這裡會出現圖表。</p></section>';
     const s = K.kpiSummary(e, [w]);
     const wp = K.weekPoints(e, w);
@@ -3127,7 +3509,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       <div class="dayHead"><h1>主管總覽</h1><span>${K.TODAY.replaceAll("-", "/")}　週${"日一二三四五六"[new Date(K.TODAY).getUTCDay()]}</span></div>
         ${periodPicker()}
       </header>
-      ${teamToday(todo)}${crmRail()}
+      ${meetHome()}${teamToday(todo)}${crmRail()}
       <div class="sec-row"><div class="sec-title"><span class="zh">營運追蹤</span></div><span class="muted">${pLabel()} 績效 · 簽核與改善依目前狀態</span></div>
       <section class="mods">
         ${modPanel('review', '績效 KPI', '績效檢核表', [
@@ -3785,7 +4167,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       </section>
       <section class="card">
       <div class="card-head"><h2>備份與復原</h2><p>包含本年度表單及附件，缺檔將中止。請妥善保管備份。${window.HDL_SERVER?'共用服務還原需由本機管理員離線執行。':'舊示範資料保留在原儲存區。'}</p></div>
-      <div class="btn-row"><button id="backup" class="btn">下載年度備份（含附件）</button>
+      <div class="btn-row"><button id="backup" class="btn">${role()==='data'?'匯出工作資料（不含主管定稿）':'下載年度備份（含附件）'}</button>${role()==='data'?'<p>完整還原檔含會議定稿，請由主管下載。</p>':''}
       ${window.HDL_SERVER?'':`<label class="btn ghost">還原備份<input id="restore" type="file" accept=".json" hidden></label><button class="btn ghost" id="resetDemo">重設本年示範資料</button>`}
         </div>
       </section>`;
@@ -3886,7 +4268,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     for (const fd of t.fields) if (v[fd.k] == null) v[fd.k] = fd.type === 'date' && fd.req ? K.TODAY : fd.type === 'week' ? Math.max(1, K.CUR_WEEK - 1) : '';
     return `
       <section class="card bpm-editor" style="--c:${t.color}">
-        <div class="card-head row"><div><h2>${editing ? '修改後重新送出：' : ''}${esc(t.name)}</h2><p>${esc(t.desc)}${editing ? `・單號 ${editing.no}` : ''}</p></div>
+        <div class="card-head row"><div><h2>${editing ? '修改並重送 · ' : ''}${esc(t.name)}</h2><p>${editing?esc(editing.no):esc(t.desc)}</p></div>
           <button type="button" class="btn ghost sm" id="bpmCancel">${editing ? '取消' : '← 換一種表單'}</button></div>
         ${dr ? `<div class="alert">已還原 ${esc(dr.at.replace('T', ' '))} 未送出的內容${fileFields(t).length ? '（附件需要重新選擇）' : ''}。<button type="button" class="inline-link" id="bpmDraftClear">清除，重新填寫</button></div>` : ''}
         ${editing ? `<div class="alert bad">退回原因：${esc((editing.log.filter(l => l.act.startsWith('退回')).pop() || {}).comment || '')}</div>` : ''}
@@ -3917,6 +4299,10 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       <section class="card bpm-detail" style="--c:${t.color}">
         <div class="card-head row"><div><p class="eyebrow">${f.no}</p><h2>${esc(t.name)}・${esc(B.who(f.applicant))}</h2><p>${esc(B.summary(f))}</p></div>
           <div class="btn-row"><span class="badge ${BPM_BADGE[f.status]}">${B.STATUS[f.status]}</span><button type="button" class="btn ghost sm" id="bpmBack">← 返回清單</button></div></div>
+        ${f.status==='returned'?`<div class="alert bad returnReason"><b>退回原因</b>　${esc(f.log.at(-1)?.comment||'請確認簽核歷程')}</div>`:''}
+        ${mine && f.status === 'returned' ? `<div class="actions"><button type="button" class="btn" id="fEdit">修改後重新送出</button></div>` : ''}
+        ${f.status==='running'?`<p class="hintLine">目前由 ${esc(B.who(f.steps[f.cur].who))} 處理 · ${esc(f.steps[f.cur].name)}${f.type==='ship'&&f.steps[f.cur].exec?'，尚未完成出貨':''}</p>`:''}
+        ${!myTurn&&B.pendingFor(ui.session).length?`<div class="mActions"><button class="btn ghost" data-fopen="${esc(B.pendingFor(ui.session)[0].id)}">下一張待處理 · ${esc(B.pendingFor(ui.session)[0].no)} ›</button></div>`:''}
         ${flowHtml(f)}
         ${improve}${sealInfo}
         <dl class="fdl">${t.fields.filter(fd => fd.type !== 'file').map(fd => `<div class="${fd.type === 'textarea' ? 'wide' : ''}"><dt>${esc(fd.label)}</dt><dd>${esc(fieldText(fd, f.values))}</dd></div>`).join('')}</dl>
@@ -3927,7 +4313,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
             <label class="upl-inline">${s.exec ? '執行紀錄附件（選填，例如用印後掃描檔、下單單據、匯款單）' : '簽核附件（選填）'}<input type="file" multiple id="signFiles"></label>
             <div class="actions"><button type="button" class="btn ghost danger-t" id="signBack">退回</button><button type="button" class="btn" id="signOk">${s.exec ? '完成' : '核准'}</button></div></div>`; })() : ''}
         ${mine && f.status === 'running' ? `<div class="actions"><button type="button" class="btn ghost" id="fWithdraw">撤回申請</button></div>` : ''}
-        ${mine && f.status === 'returned' ? `<div class="actions"><button type="button" class="btn" id="fEdit">修改後重新送出</button></div>` : ''}
+
         ${f.type === 'contract' && f.status === 'approved' && mine ? `<div class="actions"><span class="muted small">合約審閱已核准，簽署前需要用印：</span><button type="button" class="btn" id="toSeal">轉開用印申請單 →</button></div>` : ''}
       </section>
       ${f.evidence?`<section class="card"><h2>送件時的信用與訂單資料</h2><p>ERP 客戶編號 ${esc(f.evidence.erp||'未填')}　報價單 ${esc(f.evidence.quote||'未填')}</p><p>${f.evidence.asOf?'額度 '+money(f.evidence.limit)+' · 應收 '+money(f.evidence.balance)+' · 逾期 '+money(f.evidence.overdue)+' · '+esc(f.evidence.asOf)+' · '+esc(f.evidence.source):'未核對信用資料'}</p></section>`:''}
@@ -3968,15 +4354,15 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       const F = ui.bpmFilter;
       const catOk = f => !F.cat || F.cat === 'all' || (B.TPL[f.type] || {}).cat === F.cat;
       const list = forms.filter(f => catOk(f) && (F.type === 'all' || f.type === F.type) && (F.status === 'all' || f.status === F.status || (F.status === 'overdue' && B.overdue(f))));
-      body = `<section class="card"><div class="card-head row"><h2>全部表單（${list.length}）</h2>
+      body = `<section class="card"><div class="card-head row"><h2 id="bfCount">全部表單（${list.length}）</h2>
         <div class="head-tools"><select id="bfCat" aria-label="分類"><option value="all">全部分類</option>${(C.bpmCats || []).map(c => `<option ${F.cat === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select><select id="bfType" aria-label="表單種類"><option value="all">全部種類</option>${Object.values(B.TPL).map(t => `<option value="${t.id}" ${F.type === t.id ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}</select>
         <select id="bfStatus" aria-label="狀態">${[['all', '全部狀態'], ['running', '簽核中'], ['overdue', '逾時未簽'], ['approved', '已核准結案'], ['returned', '已退回'], ['withdrawn', '已撤回']].map(o => `<option value="${o[0]}" ${F.status === o[0] ? 'selected' : ''}>${o[1]}</option>`).join('')}</select>
-        <button type="button" class="btn ghost sm" id="bfExport">匯出 CSV</button></div></div>
-        ${bpmList(list)}</section>`;
+        <input type="search" id="bfQuery" aria-label="搜尋單號、PO、申請人或摘要" placeholder="單號、PO、申請人或摘要" value="${esc(F.query||'')}"><button type="button" class="btn ghost sm" id="bfExport">匯出篩選結果</button></div></div>
+        <div id="bfResults">${bpmList(list)}</div><p id="bfNone" class="empty" hidden>沒有符合條件的表單</p></section>`;
     }
     return `
       <header class="page-head"><div class="sec-title"><span class="zh">簽核中心</span><span class="en">BPM・E-FORM</span></div></header>
-      <section class="tiles">
+      <section class="tiles" ${open||ui.bpmEdit||ui.bpmNew?'hidden':''}>
         <div class="tile ${todo.length ? 'big' : ''}"><span>待我簽核</span><strong>${todo.length}</strong><em>${todo.filter(B.overdue).length ? `<b class="bad">${todo.filter(B.overdue).length} 件逾時</b>` : '沒有逾時'}</em></div>
         <div class="tile"><span>我的簽核中申請</span><strong>${mine.filter(f => f.status === 'running').length}</strong><em>被退回 ${mine.filter(f => f.status === 'returned').length} 件</em></div>
         ${canAll ? `<div class="tile"><span>全公司簽核中</span><strong>${runAll.length}</strong><em>逾時 ${runAll.filter(B.overdue).length} 件</em></div>` : ''}
@@ -4132,9 +4518,28 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       const fc = $('#bfCat', root); if (fc) fc.onchange = () => { ui.bpmFilter.cat = fc.value; ui.bpmFilter.type = 'all'; render(); };
       if (fs) fs.onchange = () => { ui.bpmFilter.status = fs.value; render(); };
       const ex = $('#bfExport', root);
+      const query=$('#bfQuery',root);
+      const visibleForms=()=>$$('#bfResults tbody tr:not([hidden]) [data-fopen]',root).map(b=>formById(b.dataset.fopen)).filter(Boolean);
+      if(query){
+       const rows=$$('#bfResults tbody tr',root);
+       const filter=()=>{
+        ui.bpmFilter.query=query.value;
+        const q=Policy.norm(query.value);
+        let matches=0;
+        for(const row of rows){
+         const f=formById($('[data-fopen]',row).dataset.fopen);
+         row.hidden=!Policy.norm([f.no,B.TPL[f.type].name,B.who(f.applicant),B.summary(f),f.values.orderNo,f.values.customer].join('|')).includes(q);
+         if(!row.hidden)matches++
+        }
+        $('#bfNone').hidden=!!matches||!rows.length;
+        $('#bfCount').textContent='符合條件的表單（'+matches+'）';
+        ex.disabled=!matches;ex.textContent='匯出 '+matches+' 筆 CSV'
+       };
+       query.oninput=filter;filter()
+      }
       if (ex) ex.onclick = () => {
         const rows = [['單號', '表單', '申請人', '申請時間', '摘要', '狀態', '目前關卡', '停留天數', '結案時間', '簽核紀錄']];
-        for (const x of db().forms) rows.push([x.no, B.TPL[x.type].name, B.who(x.applicant), x.createdAt.replace('T', ' '), B.summary(x), B.STATUS[x.status], curStepText(x), x.status === 'running' ? B.waitDays(x) : '', (x.closedAt || '').replace('T', ' '),
+        for (const x of visibleForms()) rows.push([x.no, B.TPL[x.type].name, B.who(x.applicant), x.createdAt.replace('T', ' '), B.summary(x), B.STATUS[x.status], curStepText(x), x.status === 'running' ? B.waitDays(x) : '', (x.closedAt || '').replace('T', ' '),
           x.log.map(l => `${l.at.replace('T', ' ')} ${l.by === 'system' ? '系統' : B.who(l.by)} ${l.act}${l.comment ? '：' + l.comment : ''}`).join(' / ')]);
         download(`電子簽核表單_${K.TODAY}.csv`, csv(rows), 'text/csv');
       };
@@ -4145,7 +4550,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       bindImprove(root);
     },
     dashboard(root) {
-      $$('.mc[href="#/bpm"]', root).forEach((a, i) => a.addEventListener('click', () => { const cat = ['出貨', '採購', '請假', '雜項簽呈'][i]; Object.assign(ui, { bpmTab: ['admin', 'data', 'gm'].includes(role()) ? 'all' : 'new', bpmOpen: null, bpmNew: null, bpmEdit: null }); ui.bpmFilter = Object.assign({}, ui.bpmFilter, { type: 'all', status: 'running', cat }); }));
+      $$('.mc[href="#/bpm"]', root).forEach((a, i) => a.addEventListener('click', () => { const cat = ['出貨', '採購', '請假', '雜項簽呈'][i]; Object.assign(ui, { bpmTab: ['admin', 'data', 'gm'].includes(role()) ? 'all' : 'new', bpmOpen: null, bpmNew: null, bpmEdit: null }); ui.bpmFilter = Object.assign({}, ui.bpmFilter, { type: 'all', status: 'running', query:'', cat }); }));
       const dd = $('#dashDept', root); if (dd) dd.onchange = () => { ui.dashDept = dd.value; render(); };
       const ds = $('#dashSort', root); if (ds) ds.onchange = () => { ui.dashSort = ds.value; render(); };
       const imf = $('#impFilter', root); if (imf) imf.onchange = () => { ui.impFilter = imf.value; render(); document.getElementById('impTrack').scrollIntoView(); };
@@ -4453,17 +4858,78 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
   const latest=()=>months().at(-1);
   const lateOrders=m=>(db().orders||[]).filter(o=>o.month===m).sort((a,b)=>b.amount-a.amount);
   window.hdlActor=()=>ui.session;
-  window.hdlBusy=()=>!!(guard?.dirty()||$('#main [data-touched]')||$('#main input:focus,#main textarea:focus,#main select:focus'));
-  window.hdlRedraw=()=>{if(!ui.session)return;const y=scrollY,ds=[...document.querySelectorAll('#main details[open]')].map(x=>x.id).filter(Boolean);render();for(const id of ds){const el=document.getElementById(id);if(el)el.open=true}window.scrollTo(0,y)};
-  window.hdlRecover=patch=>{
-    const bar=$('#sync'); bar.classList.add('warnSync');
-    if(!$('#saveFailure')){
-     const b=document.createElement('div');b.id='saveFailure';b.className='alert bad';
-     b.innerHTML='變更尚未確認，畫面暫停編輯。<button class="btn sm ghost">另存未同步內容</button> <button class="btn sm">重整比對</button>';
-     $('#main').before(b);$('#main').inert=true;
-     b.firstElementChild.onclick=()=>download('未同步內容.json',JSON.stringify(patch),'application/json');
-     b.lastElementChild.onclick=()=>location.reload()
+  const liveFilter='#crmQuery,#taskSearch,#bfQuery,#orderAgendaFind,#caseAgendaFind';
+  let composing=false;
+  document.addEventListener('compositionstart',()=>composing=true);
+  document.addEventListener('compositionend',()=>composing=false);
+  window.hdlBusy=()=>!!(composing||guard?.dirty()||$('#main [data-touched]')||$('#main input:focus,#main textarea:focus,#main select:focus')&&!document.activeElement.matches(liveFilter));
+  window.hdlRedraw=()=>{
+   if(!ui.session)return;
+   const y=scrollY,ds=[...document.querySelectorAll('#main details[open]')].map(x=>x.id).filter(Boolean);
+   const prev=document.activeElement,active=prev?.matches(liveFilter)?[prev.id,prev.selectionStart,prev.selectionEnd]:null;
+   if(!render())return;
+   for(const id of ds){const el=document.getElementById(id);if(el)el.open=true}
+   if(active){const el=document.getElementById(active[0]);el?.focus({preventScroll:true});el?.setSelectionRange(active[1],active[2])}
+   window.scrollTo(0,y)
+  };
+  // 版本衝突時只復原這個分頁的輸入。改派、結案、驗收勾選與權限一律再核對。
+  function conflictDraft(patch){
+   const value=el=>el?.value||'';
+   const task=$('#taskNote'),contact=$('#crmContact');
+   const row=patch.find(([k])=>k==='orders'),order=row&&$$('[data-follow]').find(f=>f.dataset.follow===row[1]);
+   if(task&&currentView()==='meeting')return {kind:'task',id:meetingState().selected,note:value(task)};
+   if(contact&&patch.some(([k])=>k==='activities')){
+    return {kind:'contact',id:crmState().client,values:Object.fromEntries(new FormData(contact))}
+   }
+   if(order)return {kind:'order',id:row[1],note:value($('[name=note]',order))};
+   return null
+  }
+  function conflictRestore(draft){
+   const main=$('#main');
+   const fill=(el,val)=>{if(el&&val!=null){el.value=val;el.dispatchEvent(new Event('input',{bubbles:true}))}};
+   let target;
+   if(draft.kind==='task'&&draft.id===meetingState().selected&&myTasks().some(t=>t.id===draft.id&&Policy.unfinished(t))){
+    target=$('#taskNote');fill(target,draft.note)
+   }
+   if(draft.kind==='order'){
+    const f=$$('form[data-follow]',main).find(x=>x.dataset.follow===draft.id);
+    if(f){f.closest('details').open=true;target=$('[name=note]',f);fill(target,draft.note)}
+   }
+   if(draft.kind==='contact'&&crmState().client===draft.id&&visibleClients().some(c=>c.id===draft.id)){
+    const f=$('#crmContact'),v=draft.values,deal=f?.elements.namedItem('dealId');
+    if(f&&[...deal.options].some(o=>o.value===v.dealId)){
+     deal.value=v.dealId;deal.dispatchEvent(new Event('change',{bubbles:true}));
+     for(const k of ['kind','summary','nextDate','nextAction'])fill(f.elements.namedItem(k),v[k]);
+     target=f.elements.namedItem('summary')
     }
+   }
+   const note=document.createElement('p');note.className='alert bad';note.setAttribute('role','status');
+   note.textContent=target?'其他人剛更新這筆資料。已保留本次輸入，請核對最新進度，再選擇要送出的操作。':'案件或權限已有變化，未送出原修改。請確認最新狀態。';
+   if(target)target.closest('label').before(note);else main.prepend(note);
+   note.scrollIntoView({block:'center'})
+  }
+  window.hdlRecover=(patch,error)=>{
+    const bar=$('#sync');bar.classList.add('warnSync');
+    if($('#saveFailure'))return;
+    const b=document.createElement('div');b.id='saveFailure';b.className='alert bad';b.setAttribute('role','alert');
+    b.innerHTML='變更尚未確認，畫面暫停編輯。<button class="btn sm ghost">另存未同步內容</button> <button class="btn sm">重整比對</button>';
+    $('#main').before(b);$('#main').inert=true;
+    b.firstElementChild.onclick=()=>download('未同步內容.json',JSON.stringify(patch),'application/json');
+    b.lastElementChild.onclick=()=>location.reload();
+    const draft=error?.message?.includes('資料已由其他人更新')&&conflictDraft(patch);
+    if(draft){
+     b.firstChild.nodeValue='這筆資料剛被其他人更新，本次修改未寫入。';
+     const check=document.createElement('button');check.id='keepDraft';check.className='btn';check.textContent='保留輸入並查看新進度';
+     b.firstElementChild.before(check);
+     check.onclick=async()=>{
+      check.disabled=true;
+      try{
+       await K.Store.reviewLatest();
+       guard=null;b.remove();$('#main').inert=false;render();conflictRestore(draft)
+      }catch(e){check.disabled=false;toast(e.message,'err')}
+     }
+    }
+    b.scrollIntoView({block:'center'})
   };
   function quality(sums){
    return `<details class="card" id="quality"><summary>缺失與客訴來源　即時缺失 ${sums.reduce((n,x)=>n+x.s.rawMiss,0)} 件，尚未配對 ${sums.reduce((n,x)=>n+x.s.rawMiss-x.s.miss,0)} 件</summary>
@@ -4471,24 +4937,38 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
    ${sums.map(({e,s})=>`<details><summary>${esc(e.name)}　${esc(s.volLabel)} ${s.vol}　缺失 ${s.miss}　客訴 ${s.rawComplaint}　${pct(s.missRate,2)}</summary>
    ${s.logs.filter(l=>K.CAT[l.cat]?.kind!=='處理紀錄').map(l=>`<p>${esc(l.date)} · ${esc(l.cat)} × ${l.qty} · ${esc(l.resp)} · ${esc(l.desc)}</p>`).join('')||'無異常'}</details>`).join('')}</details>`
   }
+  function orderTools(o,mine){
+   const prior=db().forms.find(f=>f.type==='ship'&&f.status!=='withdrawn'&&Policy.norm(f.values.customer)===Policy.norm(o.customer)&&Policy.norm(f.values.orderNo)===Policy.norm(o.po)&&(isLead()||f.applicant===ui.session||f.steps.some(x=>x.who===ui.session)));
+   const c=visibleClients().find(c=>Policy.norm(c.name)===Policy.norm(o.customer));
+   const deal=c&&db().deals.find(x=>x.clientId===c.id&&Policy.norm(x.po)===Policy.norm(o.po)&&x.phase==='已成交');
+   const ready=!window.HDL_SERVER||HDL_BOOT.sample||deal&&c.asOf===K.TODAY;
+   const task=mine&&myTasks().find(t=>t.kind==='order'&&t.ref===o.id&&['open','blocked'].includes(t.status));
+   const box=`<div class="mActions">${decisionControl('order',o.id)}
+    ${prior?`<a class="btn ghost" href="#/bpm" data-meet-form="${esc(prior.id)}">查看原出貨單 ›</a>`:ready?`<button type="button" class="btn ghost" data-ship="${esc(o.id)}">帶入出貨申請</button>`:`<a class="btn ghost" href="#/crm" data-lookup-order="${esc(c?.id||'')}" data-order-term="${esc(o.customer)}">${deal?'待更新信用資料':'核對客戶與成交 PO'} ›</a>`}</div>`;
+   const history=o.history||[];
+   return `<p>原交期 ${esc(o.due)} · ${esc(o.items)} · ${esc(o.updatedAt?.replace('T',' ')||'尚無回報')}</p>
+    ${o.note?`<p class="hintLine">最近進度　${esc(o.note)}</p>`:''}
+    ${history.length?`<details id="orderHistory-${esc(o.id)}"><summary>歷次追蹤 · ${history.length} 筆</summary>${[...history].reverse().map(e=>`<div class="decisionEvent"><b>${esc(personName(e.by))} · ${esc(e.at?.replace('T',' ')||'原紀錄')} · ${esc(e.status)}</b><span>承辦 ${esc(personName(e.owner))} ${e.follow?' · 回報日 '+esc(e.follow):''}</span><p>${esc(e.note)}</p></div>`).join('')}</details>`:''}
+    ${o.status==='已結案'?'':`<form class="form-grid" data-follow="${esc(o.id)}">
+     ${mine?'':`<label>承辦人<select name="owner">${owners(o.owner)}</select></label>`}
+     <label>下次回報日<input type="date" min="${K.TODAY}" name="follow" required value="${o.follow&&o.follow>=K.TODAY?esc(o.follow):''}"></label>
+     <label>進度<select name="status">${['待追蹤','已聯繫','待出貨','待驗收',...(canAssign()?['已結案']:[])].map(s=>'<option '+(o.status===s?'selected':'')+'>'+s+'</option>').join('')}</select></label>
+     <label>本次說明<input name="note" required maxlength="1500" placeholder="進度、下一步或結案依據"></label>
+     ${task?`<label class="reportPick" hidden><input type="checkbox" data-report-order="${esc(task.id)}">同時送交辦驗收 · ${esc(task.title)}</label>`:''}
+     <button class="btn" type="submit">儲存追蹤</button></form>${box}`}`
+  }
   function ordersPanel(mine,m=latest()){
-    const list=mine?db().orders.filter(o=>o.owner===ui.session&&o.status!=='已結案'):lateOrders(m);
+    const list=mine?activeOrders().filter(o=>o.owner===ui.session):lateOrders(m);
     const snap=ST().snaps?.[m],total=list.reduce((s,o)=>s+o.amount,0);
     if(mine&&!list.length)return '';
     return `<section class="card" id="orders"><h2>${mine?'我的訂單追蹤':'逾期訂單明細'}　${list.length} 筆</h2>
     ${mine?'':`<p class="${total!==snap?.overdueAmt||list.length!==snap?.overdueCnt?'bad':''}">明細合計 ${money(total)}　${total!==snap?.overdueAmt||list.length!==snap?.overdueCnt?'與月報未對齊，請核實明細':'已與月報核對'} · 結案保留當月快照</p>
     <details><summary>新增追蹤訂單</summary><form id="newOrder" class="form-grid">
-    <label>客戶<input name="customer" required></label><label>訂單號<input name="po" required></label><label>金額<input name="amount" type="number" min="1" required></label><label>原交期<input name="due" type="date" max="${K.TODAY}" required></label><label>承辦人<select name="owner">${owners()}</select></label><label>品項、數量及地點<input name="items" required></label><button class="btn">加入 ${esc(m||K.TODAY.slice(0,7))}</button></form></details>`}
+    <label>客戶<input name="customer" required></label><label>訂單號<input name="po" required></label><label>金額<input name="amount" type="number" min="1" required></label><label>原交期<input name="due" type="date" max="${K.TODAY}" required></label><label>承辦人<select name="owner" required><option value="">選擇負責人</option>${owners()}</select></label><label>品項、數量及地點<input name="items" required></label><button class="btn">加入 ${esc(m||K.TODAY.slice(0,7))}</button></form></details>`}
     ${list.map(o=>`<details class="ord" id="item-${esc(o.id)}"><summary>${esc(o.customer)}　${esc(o.po)}　${money(o.amount)}　${esc(K.emp(o.owner)?.name)} · ${esc(o.status)}　${o.status==='已結案'?'':'逾 '+Math.max(0,(Date.parse(K.TODAY)-Date.parse(o.due))/86400000)+' 天'} ${o.follow?' · 回報 '+esc(o.follow):''}</summary>
-    <p>交期 ${esc(o.due)} · ${esc(o.items)} · ${esc(o.updatedAt||'尚無回報')}</p>
-    <form class="form-grid" data-follow="${esc(o.id)}">
-    ${mine?'':`<label>指派<select name="owner">${owners(o.owner)}</select></label>`}
-    <label>回報日<input type="date" name="follow" required value="${esc(o.follow)}"></label>
-    <label>狀態<select name="status">${['待追蹤','已聯繫','待出貨','已結案'].map(s=>'<option '+(o.status===s?'selected':'')+'>'+s+'</option>').join('')}</select></label>
-    <label>處理進度<input name="note" required value="${esc(o.note)}"></label>
-    <button class="btn">儲存追蹤</button><button type="button" class="btn ghost" data-ship="${esc(o.id)}">帶入出貨申請</button></form></details>`).join('')}</section>`
+    ${orderTools(o,mine)}</details>`).join('')}</section>`
   }
-  function owners(id){return db().employees.filter(e=>e.active).map(e=>`<option value="${e.id}" ${id===e.id?'selected':''}>${esc(e.name)}</option>`).join('')}
+  function owners(id){return db().employees.filter(e=>Policy.inOffice(e,K.TODAY)).map(e=>`<option value="${e.id}" ${id===e.id?'selected':''}>${esc(e.name)}</option>`).join('')}
   function recheckPanel(){
     const rs=Object.values(db().reports);
     return `<details class="card"><summary>退回待補與核准紀錄 · 申請重審</summary>${rs.filter(r=>r.status==='returned').map(r=>`<p>${esc(K.emp(r.empId)?.name)} W${r.week} · 待補　${esc(r.comment)}</p>`).join('')}
@@ -4525,25 +5005,61 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       const obs=new ResizeObserver(adjustLabels);obs.observe(svg);(root.labelObservers||=[]).push(obs)
     }
     root.dataset.view=v;
-    root.oninput=e=>{if(e.target.matches('input,textarea,select')&&!e.target.matches('[data-pval],#wkSel,#revEmp,#dashDept,#stockMonth,#crmQuery,#crmOwner'))e.target.dataset.touched='1'};
+    root.oninput=e=>{if(e.target.matches('input,textarea,select')&&!e.target.matches('[data-pval],#wkSel,#revEmp,#dashDept,#stockMonth,#crmQuery,#crmOwner,#bfQuery,#meetOwner,#taskSearch,#minuteDay,#orderAgendaFind,#caseAgendaFind,#orderRange,#bfStatus,#bfType,#bfCat,#searchReview'))e.target.dataset.touched='1'};
     const bind=(sel,fn)=>$$(sel,root).forEach(el=>el.addEventListener('click',()=>fn(el)));
     bind('[data-thisweek]',()=>ui.weeklyWeek=K.CUR_WEEK);
     bind('a[href="#/stock"]',el=>{ui.stockEdit=null;ui.stockMonth=latest();ui.focusOrder=el.dataset.order||'orders'});
     bind('[data-reopen]',el=>reopen(el.dataset.reopen));
+    bind('[data-lookup-order]',el=>{ui.crm=null;Object.assign(crmState(),{client:el.dataset.lookupOrder,query:el.dataset.orderTerm})});
+    const followForms=$$('form[data-follow],#newOrder',root);
+    for(const f of followForms){
+      const undo=document.createElement('button');undo.type='button';undo.className='btn ghost';undo.textContent='取消修改';
+      undo.onclick=()=>{f.reset();$$('[data-touched]',f).forEach(x=>delete x.dataset.touched);$('[name=status]',f)?.onchange?.()};
+      f.append(undo)
+    }
+    if(followForms.length&&!guard)guard={dirty:()=>followForms.some(f=>!!$('[data-touched]',f)),flush:()=>false,msg:'訂單進度尚未儲存，確定捨棄？'};
+    for(const form of followForms.filter(f=>f.dataset.follow)){
+     const status=$('[name=status]',form),date=$('[name=follow]',form);
+     status.onchange=()=>{const optional=['已結案','待驗收'].includes(status.value);date.required=!optional;date.closest('label').hidden=optional;
+       const report=$('[data-report-order]',form);if(report){report.closest('label').hidden=status.value!=='待驗收';if(status.value!=='待驗收')report.checked=false}
+     };
+     status.onchange()
+    }
     bind('[data-ship]',el=>{
       const o=db().orders.find(x=>x.id===el.dataset.ship);
-      Object.assign(ui,{bpmNew:'ship',bpmOpen:null,bpmEdit:null,bpmTab:'new',bpmPrefill:{customer:o.customer,orderNo:o.po,items:o.items,amount:o.amount,shipType:'一般出貨'}});
+      const c=visibleClients().find(c=>Policy.norm(c.name)===Policy.norm(o.customer));
+      Object.assign(ui,{bpmNew:'ship',bpmOpen:null,bpmEdit:null,bpmTab:'new',bpmPrefill:{customer:o.customer,orderNo:o.po,items:o.items,amount:o.amount,shipType:'一般出貨',credit:c?.asOf===K.TODAY&&db().deals.some(x=>x.clientId===c.id&&x.phase==='已成交'&&Policy.norm(x.po)===Policy.norm(o.po))?Policy.creditOf(db(),c,o)?.status||'':''}});
       location.hash='#/bpm'
     });
-    for(const f of $$('form[data-follow],#newOrder',root))f.onsubmit=ev=>{
-      ev.preventDefault();const fields=Object.fromEntries(new FormData(f));
+    for(const f of followForms)f.onsubmit=async ev=>{
+      ev.preventDefault();if(f.inert)return;
+      if(followForms.some(x=>x!==f&&$('[data-touched]',x)))return toast('另一張訂單也在編輯，請先取消其中一筆的修改。','err');
+      const fields=Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,v.trim()]));
       if(f.id==='newOrder'){
         const month=ui.stockMonth||K.TODAY.slice(0,7);
         if(!fields.customer.trim()||!fields.po.trim()||!fields.items.trim())return toast('客戶、訂單號及品項不可空白','err');
         if(db().orders.some(o=>o.month===month&&o.po===fields.po&&o.customer===fields.customer))return toast('同月已有此訂單','err');
         db().orders.push({...fields,amount:+fields.amount,month,status:'待追蹤',id:crypto.randomUUID(),follow:'',note:''})
-      }else Object.assign(db().orders.find(o=>o.id===f.dataset.follow),fields,{updatedAt:K.nowStamp()});
-      if(saveOk('追蹤已更新'))render()
+      }else {
+        const o=db().orders.find(x=>x.id===f.dataset.follow);
+        if(fields.owner&&fields.owner!==o.owner&&myTasks().some(t=>Policy.unfinished(t)&&t.kind==='order'&&t.ref===o.id))return toast('請先處理此訂單的未結交辦','err');
+        if(fields.status==='已結案'&&!confirm('確認 '+o.po+' 已完成並結案？月報快照仍會保留。'))return;
+        try{
+         const at=K.nowStamp(),row=Policy.nextOrder(o,fields,ui.session,at),paired=$('[data-report-order]:checked',f);
+         if(paired&&row.status==='待驗收'){
+          const record=myTasks().find(t=>t.id===paired.dataset.reportOrder&&t.ref===o.id);
+          if(!record)throw Error('交辦狀態已改變，請核對最新決議');
+          const updated=Policy.nextTask(record,{op:'report',note:row.note,orderReceipt:row.history.length},ui.session,{...db(),orders:db().orders.map(z=>z.id===row.id?row:z)},at);
+          Object.assign(record,updated)
+         }
+         Object.assign(o,row)
+        }catch(e){return toast(e.message,'err')}
+      }
+      f.inert=true;
+      if(saveOk('追蹤已更新')&&await K.Store.flush()){
+       guard=null;const item=f.dataset.follow;render();
+       if(item){const row=document.getElementById('item-'+item);if(row){row.open=true;row.scrollIntoView({block:'center'})}}
+      }else f.inert=false
     };
     if(v==='stock'&&ui.focusOrder){const target=document.getElementById('item-'+ui.focusOrder)||$('#orders');ui.focusOrder=null;if(target){target.open=true;requestAnimationFrame(()=>target.scrollIntoView())}}
     if(v==='approve'&&$('#bonus')){
@@ -4603,13 +5119,14 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       try{
         if(!await K.Store.flush())throw Error('尚未同步');
         const d=structuredClone(db()),files=[];
+        const partial=role()==='data';if(partial)delete d.minutes;
         for(const id of references(d)){
           const blob=await B.Files.get(id);if(!blob)throw Error('附件缺失 '+id);
           const raw=new Uint8Array(await blob.arrayBuffer());let bin='';for(let i=0;i<raw.length;i+=8192)bin+=String.fromCharCode(...raw.subarray(i,i+8192));
           files.push({id,bytes:btoa(bin),type:blob.type,sha:await hash(raw)})
         }
-        download('豪得利-'+C.year+'-含附件.json',JSON.stringify({format:'HDL2',data:d,files}),'application/json');
-        toast('已備份 · '+files.length+' 個附件')
+        download('豪得利-'+C.year+(partial?'-工作資料':'-含附件')+'.json',JSON.stringify({format:partial?'HDL2-PARTIAL':'HDL2',data:d,files}),'application/json');
+        toast((partial?'已匯出工作資料 · ':'已備份 · ')+files.length+' 個附件')
       }catch(e){toast('備份中止 '+e.message,'err')}finally{b.disabled=false}
     };
     const archives=document.createElement('section');
@@ -4656,13 +5173,15 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
    const byId=new Map(clients.map(c=>[c.id,c]));
    const deals=db().deals.filter(x=>byId.has(x.clientId));
    const open=deals.filter(Policy.openDeal).sort((a,b)=>a.nextDate.localeCompare(b.nextDate)||b.amount-a.amount);
-   const late=open.filter(x=>x.nextDate<K.TODAY),today=open.filter(x=>x.nextDate===K.TODAY);
+   const care=deals.map(x=>Policy.care(db(),x)).filter(Boolean);
+   const planned=[...open,...care].sort((a,b)=>a.nextDate.localeCompare(b.nextDate)||b.amount-a.amount);
+   const late=planned.filter(x=>x.nextDate<K.TODAY),today=planned.filter(x=>x.nextDate===K.TODAY);
    const won=deals.filter(x=>x.phase==='已成交'&&x.closeDate.slice(0,7)===K.TODAY.slice(0,7));
-   return {clients,byId,deals,open,late,today,won}
+   return {clients,byId,deals,open,late,today,won,care,planned}
   }
   function crmRail(){
     const {open,late,today,won}=crmData(true);
-    return `<a class="crmRail" href="#/crm"><b>客戶商機</b><span class="${late.length?'hot':''}">逾期 ${late.length} 件</span><span>今天聯絡 ${today.length} 件</span><span>洽談中 ${money(sumAmount(open))}</span><span>本月成交 ${money(sumAmount(won))} ›</span></a>`
+    return `<nav class="crmRail" aria-label="客戶與商機明細"><a href="#/crm" data-crmlink="all"><b>客戶商機</b></a><a href="#/crm" data-crmlink="late" class="${late.length?'hot':''}">逾期 ${late.length} 件</a><a href="#/crm" data-crmlink="today">今天聯絡 ${today.length} 件</a><a href="#/crm" data-crmlink="open">洽談中 ${money(sumAmount(open))}</a><a href="#/crm" data-crmlink="won">本月成交 ${money(sumAmount(won))} ›</a></nav>`
   }
   const crmSelect=(key,label,opts,val)=>`<label>${label}<select name="${key}">${opts.map(o=>`<option ${val===o?'selected':''}>${esc(o)}</option>`).join('')}</select></label>`;
   function crmInput(k,label,val='',type='text',required=false,extra=''){
@@ -4690,6 +5209,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
    ${crmInput('erpQuote','ERP 報價編號',x.erpQuote)}
    ${crmInput('po','客戶 PO',x.po)}
    ${crmInput('items','品項、數量及地點',x.items)}
+   <label class="reportPick wide" id="carryChoice" hidden><input type="checkbox" id="carryFollow" ${x.nextAction&&x.nextDate>=K.TODAY?'checked':''}>成交後繼續提醒我回訪</label>
    ${crmInput('nextDate','下次跟進日',x.nextDate||K.TODAY,'date')}
    ${crmInput('nextAction','下一步',x.nextAction)}
    ${crmInput('reason','未成交原因',x.reason)}
@@ -4700,49 +5220,84 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
    const logs=db().activities.filter(a=>a.clientId===c.id).reverse().sort((a,b)=>b.at.localeCompare(a.at));
    return `<section class="card"><h2>聯絡紀錄 · ${logs.length}</h2>${c.active?`<form class="crmForm" id="crmContact">
     ${crmSelect('kind','聯絡方式',['電話','拜訪','Email','LINE','會議','其他'])}
-    <label>關聯商機（安排跟進時選擇）<select name="dealId"><option value="">一般聯繫，僅記錄本次</option>${items.filter(Policy.openDeal).map(x=>`<option value="${esc(x.id)}">${esc(x.title)}</option>`).join('')}</select></label>
+    <label>關聯商機（安排跟進時選擇）<select name="dealId"><option value="">一般聯繫，僅記錄本次</option>${items.filter(x=>Policy.openDeal(x)||Policy.care(db(),x)).map(x=>`<option value="${esc(x.id)}">${x.phase==='已成交'?'成交回訪 · ':''}${esc(x.title)}</option>`).join('')}</select></label>
+    <label id="finishCareBox" class="reportPick wide" hidden><input type="checkbox" id="finishCare">本次回訪已完成，無需再提醒</label>
     <label class="wide">聯絡結果 *<textarea required name="summary" rows="2" maxlength="1500" placeholder="客戶回覆、報價或待確認事項"></textarea></label>
     ${crmInput('nextDate','下次聯絡日','','date') }${crmInput('nextAction','下一步')}
     <div class="actions"><span class="crmError" role="alert"></span><button type="submit" class="btn">記錄聯絡</button></div></form>`:''}
     ${logs.map(a=>`<article class="timeline"><b>${esc(a.kind)} · ${esc(items.find(x=>x.id===a.dealId)?.title||'一般聯繫')}</b><small>${esc(a.at.replace('T',' '))} · ${esc(K.emp(a.by)?.name||a.by)}</small><p>${esc(a.summary)}</p>${a.nextAction?`<span>下次 ${esc(a.nextDate)} · ${esc(a.nextAction)}</span>`:''}</article>`).join('')}</section>`
   }
+  function shipmentOption(c,x,related){
+   const forms=related.filter(f=>Policy.norm(f.values.orderNo)===Policy.norm(x.po)&&f.status!=='withdrawn');
+   const f=forms.find(f=>f.status==='returned')||forms.find(f=>f.status==='running')||forms[0];
+   const left=x.amount-forms.reduce((sum,f)=>sum+Number(f.values.amount),0);
+   const qtyLeft=f&&Number(f.values.ordered)-forms.reduce((sum,f)=>sum+Number(f.values.qty),0);
+   const partial=f&&forms.every(f=>f.values.shipType==='分批出貨')&&left>0&&qtyLeft>0;
+   const label=f?({approved:'倉庫已執行',running:'簽核中',returned:'退回待補'})[f.status]:'';
+   const strict=window.HDL_SERVER&&!HDL_BOOT.sample;
+   return `<div class="mActions">
+    ${x.careFrom?`<button type="button" class="btn ghost" data-link-care="${esc(x.id)}">成交回訪 · ${esc(x.nextDate)} ${esc(x.nextAction)} ›</button>`:''}
+    ${f?`<button type="button" class="btn ghost" data-crmopen="${esc(f.id)}">${label} · 查原單</button>`:''}
+    ${!f||partial?strict&&c.asOf!==K.TODAY?`<span class="hot">今日信用資料待主管確認</span>`:`<button type="button" class="btn ghost" data-crmship="${esc(x.id)}" ${partial?'data-remaining="'+left+'" data-quantity="'+qtyLeft+'" data-total="'+Number(f.values.ordered)+'"':''}>${partial?'分批續開 · 剩 '+qtyLeft+' 件':'帶入出貨申請'}</button>`:''}
+    </div>`
+  }
+  function contactSuccess(s,c){
+   if(!s.contacted||s.contacted.client!==c.id)return '';
+   const {byId,planned:open}=crmData(),prior=s.contacted.deal;
+   const next=open.find(x=>x.id!==prior&&x.nextDate<=K.TODAY);
+   return `<div class="followNext" role="status"><b>已記錄聯絡${s.contacted.date?' · 下次 '+esc(s.contacted.date):''}${s.contacted.task?' · 已送驗收':''}</b>
+    ${next?`<button type="button" class="btn" data-next-contact="${esc(next.id)}">下一筆 · ${esc(byId.get(next.clientId).name)} · ${esc(next.title)} ›</button>`:'<span>目前沒有其他到期的商機</span>'}</div>`
+  }
+  function customerRows(data,s){
+   const {clients,byId,deals,open,late,today,won}=data;
+   const due=late.concat(today),pool=({late,today,open,won,due})[s.focus],q=Policy.norm(s.query);
+   const groups=new Map(),front=new Map();
+   for(const x of deals){if(!groups.has(x.clientId))groups.set(x.clientId,[]);groups.get(x.clientId).push(x)}
+   for(const x of open)if(!front.has(x.clientId))front.set(x.clientId,x);
+   const customerText=c=>Policy.norm([c.name,c.erp,c.phone,c.email,c.tax,c.contact,K.emp(c.owner)?.name].join('|'));
+   const dealText=x=>Policy.norm([x.title,x.po,x.erpQuote].join('|'));
+   const rows=[];
+   if(pool){
+    for(const x of pool){const c=byId.get(x.clientId);if(!q||customerText(c).includes(q)||dealText(x).includes(q))rows.push([c,x,true])}
+   }else for(const c of clients){
+    if(!q||customerText(c).includes(q))rows.push([c,front.get(c.id),false]);
+    else for(const x of groups.get(c.id)||[])if(dealText(x).includes(q))rows.push([c,x,true])
+   }
+   return rows.map(([c,x,specific])=>`<button class="crmRow" data-client="${esc(c.id)}" data-picked="${specific?esc(x.id):''}">
+     <span><b>${esc(c.name)}${c.active?'':' · 停用'}</b><small>${esc(c.contact)}　${esc(c.erp)}　${esc(c.phone)}</small></span>
+     <span>${esc(K.emp(c.owner)?.name)}<small>${c.overdue?'逾期應收 '+money(c.overdue):c.asOf?'對帳 '+esc(c.asOf):'信用待核對'}</small></span>
+     <span>${x?(x.careFrom?'成交回訪 · ':'')+esc(x.title)+' · '+esc(x.phase):'尚無進行中商機'}<small>${x?money(x.amount):''} ${esc(x?.erpQuote||'')}</small></span>
+     <span class="${x?.nextDate&&x.nextDate<K.TODAY?'hot':''}">${x?esc(x.nextDate||x.closeDate):''}<small>${esc(x?.nextAction||x?.po||'')}</small></span><b>›</b></button>`).join('')
+  }
   function crmPage(){
    const s=crmState(),{clients,byId,deals,open,late,today,won}=crmData();
-   const c=byId.get(s.client),items=c?deals.filter(x=>x.clientId===c.id):[];
+   const c=byId.get(s.client),items=c?deals.filter(x=>x.clientId===c.id).map(x=>Policy.care(db(),x)||x):[];
+   items.sort((x,y)=>Number(y.id===s.highlight)-Number(x.id===s.highlight));
    const top=`<div class="page-head"><div><p class="eyebrow">CRM　／　${isLead()?'團隊':'我的客戶'}</p><h1>${c?esc(c.name):'客戶與商機'}</h1></div>
    ${c||s.form?'<button class="btn ghost" data-back>回客戶列表</button>':'<button class="btn" id="addClient">＋ 新增客戶</button>'}</div>`;
    if(s.form==='client')return top+crmCard(c||{});
    if(c&&s.form==='deal')return top+dealCard(items.find(x=>x.id===s.deal)||{},c);
    if(c){
     const related=db().forms.filter(f=>f.type==='ship'&&Policy.norm(f.values.customer)===Policy.norm(c.name)&&(isLead()||f.applicant===ui.session||f.steps.some(x=>x.who===ui.session)));
-    return top+`<section class="card crmProfile"><div><h2>${esc(c.contact)}　${c.phone?`<a href="tel:${esc(c.phone.replace(/[^+0-9]/g,''))}">${esc(c.phone)}</a>`:''}</h2>
+    return top+contactSuccess(s,c)+`<section class="card crmProfile"><div><h2>${esc(c.contact)}　${c.phone?`<a href="tel:${esc(c.phone.replace(/[^+0-9]/g,''))}">${esc(c.phone)}</a>`:''}</h2>
     <p>${esc(c.email)} · 負責人 ${esc(K.emp(c.owner)?.name)}　${esc(c.erp||'未建 ERP 編號')}　${esc(c.tax)}</p>
     <button class="btn ghost sm" data-edit-client>編輯客戶</button></div>
     <div><b>信用額度與帳款</b>${c.asOf?`<p>額度 ${money(c.limit)} · 應收 ${money(c.balance)} · <strong class="${c.overdue?'hot':''}">逾期 ${money(c.overdue)}</strong></p><small>${esc(c.source)}　對帳日 ${esc(c.asOf)} ${c.asOf!==K.TODAY?' · 需更新':''}</small>`:'<p>尚未核對，請由主管補齊資料</p>'}</div></section>
     <div class="card"><div class="crmFlex"><h2>商機 · ${items.length}</h2>${c.active?'<button id="addDeal" class="btn">＋ 新增商機</button>':''}</div>
-    ${items.map(x=>`<article class="crmDealRow"><div><b>${esc(x.title)}　${esc(x.phase)}</b><p>${money(x.amount)} · ${esc(x.closeDate)}　${esc(x.erpQuote)}　${esc(x.po)}</p><small>${esc(x.items)}</small></div>
-     ${Policy.openDeal(x)?`<div><b class="${x.nextDate<K.TODAY?'hot':''}">${esc(x.nextDate)}　${esc(x.nextAction)}</b></div><button class="btn ghost" data-deal="${esc(x.id)}">更新商機</button>`:x.phase==='已成交'?`<button class="btn ghost" data-crmship="${esc(x.id)}">帶入出貨申請</button>`:`<p>${esc(x.reason)}</p>`}</article>`).join('')||'<p class="empty">還沒有商機</p>'}</div>
+    ${items.map(x=>`<article class="crmDealRow ${s.highlight===x.id?'isPicked':''}"><div><b>${esc(x.title)}　${esc(x.phase)}</b><p>${money(x.amount)} · ${esc(x.closeDate)}　${esc(x.erpQuote)}　${esc(x.po)}</p><small>${esc(x.items)}</small></div>
+     ${Policy.openDeal(x)?`<div><b class="${x.nextDate<K.TODAY?'hot':''}">${esc(x.nextDate)}　${esc(x.nextAction)}</b></div><div class="mActions"><button class="btn ghost" data-deal="${esc(x.id)}">更新商機</button>${decisionControl('deal',x.id)}</div>`:x.phase==='已成交'?shipmentOption(c,x,related):`<p>${esc(x.reason)}</p>`}</article>`).join('')||'<p class="empty">還沒有商機</p>'}</div>
     ${crmHistory(c,items)}
     <section class="card"><h2>出貨申請 · ${related.length}</h2>${related.map(f=>`<button class="crmRow" data-crmopen="${esc(f.id)}"><b>${esc(f.no)} · ${esc(f.values.orderNo)}</b><span>${money(f.values.amount)}</span><span>${esc(({approved:'完成',running:'簽核中',returned:'退回',withdrawn:'撤回'})[f.status])} ›</span></button>`).join('')}</section>`
    }
    const choices=[['all','全部客戶',clients.length+' 家'],['late','跟進逾期',late.length+' 件'],['today','今日跟進',today.length+' 件'],['open','洽談金額',money(sumAmount(open))],['won','本月成交',money(sumAmount(won))]];
-   const pool=({late,today,open,won})[s.focus];
-   const rows=pool?pool.map(x=>[byId.get(x.clientId),x]):clients.map(c=>[c,open.find(x=>x.clientId===c.id)]);
-   const q=Policy.norm(s.query);
+   if(s.focus==='due')choices.splice(1,0,['due','今天與逾期',(late.length+today.length)+' 件']);
    return top+`<div class="crmStats">${choices.map(([k,n,num])=>`<button data-filter="${k}" class="${k===s.focus?'sel':''}"><span>${n}</span><b class="${k==='late'&&late.length?'hot':''}">${num}</b></button>`).join('')}</div>
    <section class="card"><div class="crmFlex">
     <input id="crmQuery" type="search" aria-label="搜尋客戶或商機" placeholder="搜尋客戶、電話、ERP 或 PO" value="${esc(s.query)}">
     ${isLead()?`<select id="crmOwner" aria-label="負責人"><option value="">全部負責人</option>${owners(s.owner)}</select>`:''}
     <button class="btn ghost" id="crmClear">清除篩選</button></div>
     <p class="crmHint">金額為未稅新台幣。本月成交依實際成交日統計，尚未扣除退貨。點選客戶可記錄聯繫或新增商機。</p>
-    <div id="crmRows">${rows.map(([c,x])=>{
-      const terms=[c.name,c.erp,c.phone,c.email,c.tax,c.contact,K.emp(c.owner)?.name,...deals.filter(z=>z.clientId===c.id).flatMap(z=>[z.title,z.po,z.erpQuote])].join('|');
-      return `<button class="crmRow" data-client="${esc(c.id)}" data-terms="${esc(Policy.norm(terms))}" ${Policy.norm(terms).includes(q)?'':'hidden'}>
-      <span><b>${esc(c.name)}${c.active?'':' · 停用'}</b><small>${esc(c.contact)}　${esc(c.erp)}　${esc(c.phone)}</small></span>
-      <span>${esc(K.emp(c.owner)?.name)}<small>${c.overdue?'逾期應收 '+money(c.overdue):c.asOf?'對帳 '+esc(c.asOf):'信用待核對'}</small></span>
-      <span>${x?esc(x.title)+' · '+esc(x.phase):'尚無進行中商機'}<small>${x?money(x.amount):''}</small></span>
-      <span class="${x?.nextDate&&x.nextDate<K.TODAY?'hot':''}">${x?esc(x.nextDate||x.closeDate):''}<small>${esc(x?.nextAction||x?.po||'')}</small></span><b>›</b></button>`
-    }).join('')}</div><p id="crmNone" class="empty" hidden>這個範圍沒有符合的資料</p></section>
+    <div id="crmRows"></div><p id="crmNone" class="empty" hidden>這個範圍沒有符合的資料</p></section>
     ${isLead()?`<details class="card"><summary>ERP 客戶匯入與匯出</summary><p>UTF-8 CSV，每批最多 500 筆。只新增，不覆蓋原資料。請以文字保留統編及電話開頭的 0。</p>
     <div class="crmFlex"><button class="btn ghost" id="crmTemplate">下載範本</button><button class="btn ghost" id="crmOut">匯出客戶</button><button class="btn ghost" id="dealOut">匯出商機</button>
     <input type="file" id="crmFile" accept=".csv"></div><p id="crmCheck" role="status"></p><button class="btn" id="crmImport" hidden>確認新增</button></details>`:''}`
@@ -4783,16 +5338,21 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     };
     on('#addClient',()=>change({client:'',form:'client'}));
     on('[data-edit-client]',()=>change({form:'client'}));
-    on('[data-back]',()=>change({client:'',form:false,deal:''}));
+    on('[data-back]',()=>change({client:'',form:false,deal:'',highlight:'',contacted:null}));
     on('[data-cancel]',()=>change({form:false,deal:''}));
     on('#addDeal',()=>change({form:'deal',deal:''}));
     on('[data-deal]',b=>change({form:'deal',deal:b.dataset.deal}));
-    on('[data-client]',b=>change({client:b.dataset.client}));
+    on('[data-link-care]',b=>change({link:b.dataset.linkCare,highlight:b.dataset.linkCare,contacted:null}));
+    on('[data-next-contact]',b=>{
+      const x=crmData().planned.find(x=>x.id===b.dataset.nextContact);
+      if(x)change({client:x.clientId,link:x.id,highlight:x.id,contacted:null})
+    });
     on('[data-filter]',b=>change({focus:b.dataset.filter}));
     on('#crmClear',()=>change({focus:'all',query:'',owner:''}));
     on('[data-crmship]',b=>{
       const x=db().deals.find(x=>x.id===b.dataset.crmship);
       const v={customer:c.name,orderNo:x.po,shipType:'一般出貨',items:x.items,amount:x.amount};
+      if(b.dataset.remaining)Object.assign(v,{shipType:'分批出貨',amount:Number(b.dataset.remaining),ordered:Number(b.dataset.total),qty:Number(b.dataset.quantity)});
       v.credit=Policy.creditOf(db(),c,v)?.status||'';
       Object.assign(ui,{backToClient:true,bpmNew:'ship',bpmOpen:null,bpmEdit:null,bpmTab:'new',bpmPrefill:v});
       location.hash='#/bpm'
@@ -4802,43 +5362,65 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     if($('#crmQuery')){
      const filter=()=>{
        s.query=$('#crmQuery').value;
-       $$('[data-terms]').forEach(b=>b.hidden=!b.dataset.terms.includes(Policy.norm(s.query)));
-       $('#crmNone').hidden=!!$('[data-terms]:not([hidden])')
+       $('#crmRows').innerHTML=customerRows(crmData(),s);
+       $('#crmNone').hidden=!!$('#crmRows [data-client]');
+       on('[data-client]',b=>change({client:b.dataset.client,highlight:b.dataset.picked,contacted:null,link:!isLead()&&['due','today','late'].includes(s.focus)?b.dataset.picked:''}))
      };$('#crmQuery').oninput=filter;filter()
     }
     const dealForm=$('#crmDeal'),contact=$('#crmContact');
     if(dealForm){
       const phase=dealForm.elements.namedItem('phase');
+      const carry=$('#carryFollow');
       const reflect=changed=>{
         const won=phase.value==='已成交',lost=phase.value==='未成交';
+        $('#carryChoice').hidden=!won;
+        const scheduled=!lost&&(!won||carry.checked);
         for(const key of ['nextDate','nextAction','reason','po','items']){
           const field=dealForm.elements.namedItem(key);
-          field.closest('label').hidden=key==='reason'?!lost:key.startsWith('next')?won||lost:lost;
-          field.required=key.startsWith('next')?!won&&!lost:key==='reason'?lost:won
+          field.closest('label').hidden=key==='reason'?!lost:key.startsWith('next')?!scheduled:lost;
+          field.required=key.startsWith('next')?scheduled:key==='reason'?lost:won
         }
         if(changed&&(won||lost)){
           const close=dealForm.elements.namedItem('closeDate');if(!close.value||close.value>K.TODAY)close.value=K.TODAY
         }
       };
-      reflect(false);phase.onchange=()=>reflect(true)
+      reflect(false);phase.onchange=()=>reflect(true);carry.onchange=()=>reflect(false)
     }
     if(contact){
       const select=contact.elements.namedItem('dealId'),buttons=document.createElement('div');
-      buttons.className='nextTools wide';buttons.innerHTML='<span>安排下次聯繫</span><button type="button" data-after="1">明天</button><button type="button" data-after="3">三天後</button><button type="button" data-after="7">一週後</button>';
-      contact.querySelector('.actions').before(buttons);
-      const selection=()=>{
-        const linked=!!select.value;
-        for(const key of ['nextAction','nextDate']){
-          const control=contact.elements.namedItem(key);
-          control.closest('label').hidden=!linked;control.required=linked;
-          if(!linked)control.value=''
-        }
-        buttons.hidden=!linked;
+      buttons.className='nextTools wide';
+      buttons.innerHTML='<span>下次聯絡</span><button type="button" data-after="1">明天</button><button type="button" data-after="3">三天後</button><button type="button" data-after="7">一週後</button>';
+      const help=document.createElement('div'),report=document.createElement('div');
+      help.className='followTools wide';report.className='wide';
+      const action=contact.elements.namedItem('nextAction'),date=contact.elements.namedItem('nextDate');
+      date.min=K.TODAY;
+      date.closest('label').before(buttons);action.closest('label').after(help,report);
+      const finish=$('#finishCare');
+      const showNext=enabled=>{
+        for(const control of [action,date]){control.closest('label').hidden=!enabled;control.required=enabled;control.disabled=!enabled}
+        buttons.hidden=help.hidden=!enabled;
       };
-      select.onchange=selection;selection();
+      finish.onchange=()=>showNext(!finish.checked);
+      const selection=()=>{
+        const deal=db().deals.find(x=>x.id===select.value),linked=!!deal;
+        for(const control of [action,date]){control.closest('label').hidden=!linked;control.required=linked;control.value=''}
+        finish.checked=false;$('#finishCareBox').hidden=!Policy.care(db(),deal);showNext(linked);
+        const task=linked&&myTasks().find(t=>t.kind==='deal'&&t.ref===deal.id&&t.owner===Policy.person(ui.session)&&['open','blocked'].includes(t.status));
+        report.innerHTML=task?`<label class="reportPick"><input type="checkbox" id="contactReport" value="${esc(task.id)}"><span>同時以聯絡結果送主管驗收<br>${esc(task.title)}</span></label>`:'';
+        if(!linked)return;
+        help.innerHTML=`<span>快速填入</span>${[...new Set(['確認到貨','追蹤報價','確認規格',Policy.care(db(),deal)?.nextAction||deal.nextAction])].filter(Boolean).map(a=>`<button type="button" class="btn ghost" data-next-template="${esc(a)}">${esc(a)}</button>`).join('')}`;
+        for(const b of $$('[data-next-template]',help))b.onclick=()=>{action.value=b.dataset.nextTemplate;action.focus();dirty=true}
+      };
+      if(s.highlight&&[...select.options].some(o=>o.value===s.highlight))select.value=s.highlight;
+      let prior=select.value;
+      select.onchange=()=>{
+       if(select.value===prior)return;
+       if((date.value||action.value||$('#contactReport')?.checked)&&!confirm('切換商機會清除下次安排與送驗收選擇，確定切換？')){select.value=prior;return}
+       selection();prior=select.value
+      };selection();
       for(const b of $$('[data-after]',buttons))b.onclick=()=>{
-        contact.elements.namedItem('nextDate').value=K.iso(Date.parse(K.TODAY)+Number(b.dataset.after)*86400000);
-        contact.elements.namedItem('nextAction').focus();dirty=true
+        date.value=K.iso(Date.parse(K.TODAY)+Number(b.dataset.after)*86400000);
+        action.focus();dirty=true
       }
     }
     for(const f of $$('form.crmForm',root)){
@@ -4857,26 +5439,46 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
       }else if(f.id==='crmDeal'){
         table='deals';old=d.deals.find(x=>x.id===s.deal);
         v={id,clientId:c.id,...old,...fields,amount:Number(fields.amount),at};
+        if(v.phase==='已成交'&&$('#carryFollow').checked)v.care={nextDate:v.nextDate,nextAction:v.nextAction};
         if(!Policy.openDeal(v)){v.nextDate='';v.nextAction=''}
+        if(old&&v.phase==='已成交'&&old.nextDate>=K.TODAY&&!v.care&&!confirm('原有跟進安排將結束，確定成交後不再提醒？'))return;
       }else{
         table='activities';v={id,clientId:c.id,...fields,at,by:actor};
         if(fields.dealId){
           const prev=d.deals.find(x=>x.id===fields.dealId);
-          update={...prev,at,nextDate:v.nextDate,nextAction:v.nextAction};
-          const why=Policy.checkSale('deals',update,prev,d,actor,K.TODAY);
-          if(why)return fail(why)
+          const care=Policy.care(d,prev);
+          if(care)v.careFrom=care.careFrom;
+          if(care&&$('#finishCare').checked){v.nextDate='';v.nextAction=''}
+          else{
+           if(!fields.nextDate||fields.nextDate<K.TODAY)return fail('下次聯絡日已過，請選今天或以後');
+           if(fields.nextDate===K.TODAY&&!confirm('下次聯絡日仍是今天，會留在今日待聯絡。確定儲存？'))return;
+          }
+          if(!care){
+           update={...prev,at,nextDate:v.nextDate,nextAction:v.nextAction};
+           const why=Policy.checkSale('deals',update,prev,d,actor,K.TODAY);
+           if(why)return fail(why)
+          }
         }else if(v.nextDate||v.nextAction)return fail('排定下一步前，請先選擇要跟進的商機')
       }
       const msg=Policy.checkSale(table,v,old,d,actor,K.TODAY);if(msg)return fail(msg);
+      const send=table==='activities'&&$('#contactReport:checked');
+      if(send){
+       const item=d.commitments.find(t=>t.id===send.value);
+       try{
+        if(!item)throw Error('找不到對應的會議交辦');
+        const record=Policy.nextTask(item,{op:'report',note:v.summary,activity:v.id},actor,{...d,activities:[...d.activities,v]},at);
+        Object.assign(item,record)
+       }catch(e){return fail(e.message)}
+      }
       if(old)Object.assign(old,v);else d[table].push(v);
       if(update)Object.assign(d.deals.find(x=>x.id===update.id),update);
-      await save('已儲存'+(table==='clients'?'客戶':table==='deals'?'商機':'聯絡紀錄'),{client:table==='clients'?v.id:s.client,form:false,owner:table==='clients'&&s.owner&&s.owner!==v.owner?'':s.owner,deal:''})
+      await save('已儲存'+(table==='clients'?'客戶':table==='deals'?'商機':'聯絡紀錄')+(send?'並送驗收':''),{client:table==='clients'?v.id:s.client,form:false,owner:table==='clients'&&s.owner&&s.owner!==v.owner?'':s.owner,deal:'',highlight:table==='deals'?v.id:'',contacted:table==='activities'?{client:c.id,deal:v.dealId,date:v.nextDate,task:!!send}:null})
      }
     }
     if($('#crmFile')){
       on('#crmTemplate',()=>download('客戶匯入範本.csv',csv([Policy.crmHeader]),'text/csv'));
       on('#crmOut',()=>download('客戶主檔.csv',csv([Policy.crmHeader,...visibleClients().map(c=>Policy.crmFields.map(k=>c[k]))]),'text/csv'));
-      on('#dealOut',()=>download('商機.csv',csv([['商機ID','ERP客戶編號','客戶','負責人','報價單號','PO','商機','未稅金額','階段','成交日','跟進日','下一步','品項','未成交原因'],...db().deals.map(x=>{const c=db().clients.find(c=>c.id===x.clientId);return [x.id,c.erp,c.name,c.owner,x.erpQuote,x.po,x.title,x.amount,x.phase,x.closeDate,x.nextDate,x.nextAction,x.items,x.reason]})]),'text/csv'));
+      on('#dealOut',()=>download('商機.csv',csv([['商機ID','ERP客戶編號','客戶','負責人','報價單號','PO','商機','未稅金額','階段','成交日','跟進日','下一步','品項','未成交原因'],...db().deals.map(x=>{x=Policy.care(db(),x)||x;const c=db().clients.find(c=>c.id===x.clientId);return [x.id,c.erp,c.name,c.owner,x.erpQuote,x.po,x.title,x.amount,x.phase,x.closeDate,x.nextDate,x.nextAction,x.items,x.reason]})]),'text/csv'));
       let pending=[];
       $('#crmFile').onchange=async e=>{
         const file=e.target.files[0];$('#crmImport').hidden=true;pending=[];
@@ -4920,29 +5522,31 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
      ${active.map(action).join('')||'<p class="clearMsg">目前沒有待處理事項</p>'}
      ${idle.length?`<details id="doneKinds"><summary>其餘 ${idle.length} 類無待辦</summary>${idle.map(action).join('')}</details>`:''}</section>
      <section class="orderHero">
-       <a href="#/stock" data-late><span>逾期未交訂單　${m||'尚無月報'}</span><b>${stock&&stock.overdueAmt!=null?money(stock.overdueAmt):'待登錄'} <em>${stock?.overdueCnt!=null?stock.overdueCnt+' 筆':''} ↗</em></b></a>
-       <p>${stock?'月報更新 '+esc(stock.at?.replace('T',' ')||'日期待確認'):'請至庫存管理登錄月報'}</p>
+       <a href="#/stock" data-late><span>逾期未交訂單 · 月報　${m||'尚無月報'}</span><b>${stock&&stock.overdueAmt!=null?money(stock.overdueAmt):'待登錄'} <em>${stock?.overdueCnt!=null?stock.overdueCnt+' 筆':''} ↗</em></b></a>
+       <p>${stock?'快照更新 '+esc(stock.at?.replace('T',' ')||'日期待確認'):'請至庫存管理登錄月報'}</p>
        ${list.map(o=>`<a href="#/stock" data-order="${esc(o.id)}"><span>${esc(o.customer.replace('（示範）',''))} · ${esc(K.emp(o.owner)?.name)}</span><b>${money(o.amount)} ›</b><i style="--share:${Math.max(1,Math.round(o.amount/list[0].amount*100))}%"></i></a>`).join('')||'<p>沒有未結案的訂單明細</p>'}
      </section>
    </div>`
   }
   function salesDay(e){
-   const {byId,open}=crmData(true);
-   const today=open.filter(x=>x.nextDate<=K.TODAY).slice(0,4);
+   const {byId,planned:open}=crmData(true);
+   const due=open.filter(x=>x.nextDate<=K.TODAY),today=due.slice(0,4);
+   const promised=due.find(x=>x.careFrom);
+   if(promised&&!today.includes(promised))today[today.length-1]=promised;
    const next=today.length?today:open.slice(0,1);
    const actions=db().activities.filter(x=>x.by===e.id&&x.at.startsWith(K.TODAY));
    const logs=db().logs.filter(x=>x.empId===e.id&&x.date===K.TODAY);
-   return `<section class="workPanel salesDay"><div class="workTitle"><h2>${today.length?'待聯絡客戶':'接下來的聯絡安排'}</h2><a href="#/crm" data-crmlink="open">全部商機 ›</a></div>
+   return `<section class="workPanel salesDay"><div class="workTitle"><h2>${today.length?'待聯絡 '+due.length+' 件':'接下來的聯絡安排'}</h2>${due.length?`<a href="#/crm" data-due-all data-crmlink="due">${due.length>4?'還有 '+(due.length-4)+' 件，':''}看全部 ›</a>`:'<a href="#/crm" data-crmlink="open">全部商機 ›</a>'}</div>
     ${next.map(x=>{const c=byId.get(x.clientId);return `<a class="todayClient" href="#/crm" data-touchclient="${esc(c.id)}" data-touchdeal="${esc(x.id)}">
      <span class="duePill ${x.nextDate<K.TODAY?'dangerPill':''}">${x.nextDate===K.TODAY?'今天':x.nextDate<K.TODAY?'逾 '+(Date.parse(K.TODAY)-Date.parse(x.nextDate))/86400000+' 天':x.nextDate.slice(5)}</span>
-     <div><b>${esc(c.name)} · ${esc(c.contact)}</b><span>${esc(x.title)}　${esc(x.nextAction)}</span></div><strong>記錄聯絡 ›</strong>
+     <div><b>${esc(c.name)} · ${esc(c.contact)}</b><span>${x.careFrom?'成交回訪 · ':''}${esc(x.title)}　${esc(x.nextAction)}</span></div><strong>記錄聯絡 ›</strong>
     </a>`}).join('')||'<p>目前沒有排定的聯絡。<a href="#/crm">建立客戶或新增商機 ›</a></p>'}
     <div class="daySummary">今天已記錄　聯絡 <b>${actions.length}</b> 次　日常 <b>${logs.length}</b> 筆</div>
    </section>`
   }
   function bindDay(root,v){
-   for(const a of $$('[data-crmlink],[data-touchclient],.crmRail',root))a.addEventListener('click',()=>{
-     ui.crm=null;Object.assign(crmState(),{focus:a.dataset.crmlink||'all',client:a.dataset.touchclient||'',link:a.dataset.touchdeal||''})
+   for(const a of $$('[data-crmlink],[data-touchclient]',root))a.addEventListener('click',()=>{
+     ui.crm=null;Object.assign(crmState(),{focus:a.dataset.crmlink||'all',client:a.dataset.touchclient||'',link:a.dataset.touchdeal||'',highlight:a.dataset.touchdeal||''})
    });
    for(const a of $$('[data-recheck]',root))a.onclick=()=>ui.showReturned=true;
    if(v==='approve'&&ui.showReturned){const d=$('#searchReview')?.closest('details');if(d)d.open=true;ui.showReturned=false}
@@ -4970,6 +5574,420 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
   }
 
 
+  // 日會以目前的商機、訂單與簽核為議程。決議另存事件，回報不等同驗收。
+  const canAssign=()=>['gm','admin'].includes(role());
+  const meetingState=()=>ui.meeting||={tab:'agenda',owner:'',filter:'live',selected:'',create:null,query:''};
+  const personName=id=>id==='gm'?'總經理':K.emp(Policy.person(id))?.name||id||'原紀錄';
+  const taskStatus={open:'待回報',blocked:'需協助',review:'待驗收',closed:'已驗收',cancelled:'已取消'};
+  const eventName={create:'交辦',progress:'更新進度',block:'請求協助',report:'送驗收',return:'主管回覆',close:'驗收結案',revise:'調整交辦',cancel:'取消'};
+  const taskLate=t=>Policy.unfinished(t)&&t.due<K.nowStamp();
+  const taskDate=d=>d.startsWith(K.TODAY)?'今天 '+d.slice(11):d.replace('T',' ');
+  const compactDue=d=>d.startsWith(K.TODAY)?taskDate(d):d.slice(5).replace('T',' ').replace('-','/');
+  const byUrgency=(a,b)=>Number(taskLate(b))-Number(taskLate(a))||Number(b.status==='blocked')-Number(a.status==='blocked')||a.due.localeCompare(b.due);
+  const myTasks=()=> (db().commitments||[]).filter(t=>isLead()||t.owner===Policy.person(ui.session)&&Policy.linkOwner(db(),t)===t.owner).sort(byUrgency);
+  const activeOrders=()=>db().orders.filter(o=>o.status!=='已結案'&&(isLead()||o.owner===ui.session)).sort((a,b)=>Number(b.status==='待驗收')-Number(a.status==='待驗收')||a.month.localeCompare(b.month)||(a.follow||a.due).localeCompare(b.follow||b.due)||b.amount-a.amount);
+  function taskSource(kind,ref){
+   if(kind==='deal'){
+    const x=db().deals.find(x=>x.id===ref),c=visibleClients().find(c=>c.id===x?.clientId);
+    if(x&&c)return {name:c.name+' · '+x.title,owner:c.owner,lead:x.nextAction,client:c.id,open:Policy.openDeal(x)||!!Policy.care(db(),x)}
+   }
+   if(kind==='order'){
+    const o=db().orders.find(o=>o.id===ref&&(isLead()||o.owner===ui.session));
+    if(o)return {name:o.customer+' · '+o.po,owner:o.owner,lead:'確認交期與出貨安排'}
+   }
+   return {name:kind==='other'?'一般決議':'原案件已移交'}
+  }
+  function taskLink(t,short=false){
+   const e=t.history.at(-1),late=taskLate(t),source=taskSource(t.kind,t.ref);
+   return `<button type="button" class="meetingRow taskBtn ${late?'dueRed':''}" data-open-task="${esc(t.id)}">
+     <span class="lineLead"><b>${short&&isLead()?esc(personName(t.owner))+' · ':''}${esc(t.title)}</b>${!short?`<span>${esc(source.name)} · ${esc(personName(t.owner))} · ${esc(taskDate(t.due))}${late?' 到期未結':''}</span>`:''}
+     ${!short&&e.note?`<span>${esc(eventName[e.op])}　${esc(e.note)}</span>`:''}</span>
+     <span class="workState ${late||t.status==='blocked'?'red':t.status==='review'?'amber':''}">${short?esc(compactDue(t.due))+' · ':''}${late?'逾期 · ':''}<span class="keepWords">${taskStatus[t.status]} ›</span></span></button>`
+  }
+  function meetHome(){
+   const active=myTasks().filter(Policy.unfinished),manager=isLead(),late=active.filter(taskLate).length;
+   const waiting=active.filter(t=>t.status==='review'),help=active.filter(t=>t.status==='blocked');
+   const pick=manager?[...help,...waiting,...active.filter(taskLate)]:active.filter(t=>t.status!=='review');
+   const orders=activeOrders(),prior=orders.filter(o=>o.month<K.TODAY.slice(0,7));
+   const verify=orders.filter(o=>o.status==='待驗收'),past=orders.filter(o=>o.follow&&o.follow<K.TODAY);
+   const links=`<a href="#/meeting" data-meet-home><span class="dayIcon" aria-hidden="true">${navIcon('meeting')}</span><b>${manager?'今日會議':'我的交辦'}</b><span>${active.length?'未結 '+active.length+' 件':'查看議程'} ›</span></a>`;
+   return `<section class="meetingStrip"><div class="meetTop">${links}
+    <div class="meetSignals">
+    ${active.length?`${late?`<a href="#/meeting" data-meet-filter="late" class="hot">逾期 ${late}</a>`:''}
+    ${help.length?`<a href="#/meeting" data-meet-filter="blocked" class="hot">需協助 ${help.length}</a>`:''}${waiting.length?`<a href="#/meeting" data-meet-filter="review">待驗收 ${waiting.length}</a>`:''}`:''}
+    ${manager&&verify.length?`<a href="#/meeting" data-order-list="review">訂單待驗 ${verify.length} ›</a>`:''}
+    ${past.length?`<a href="#/meeting" data-order-list="past" class="hot">回報逾期 ${past.length} ›</a>`:''}
+    ${manager&&prior.length?`<a href="#/meeting" data-prior data-order-list="prior" class="hot">舊月未結 ${prior.length} ›</a>`:''}
+    <a href="#/meeting" data-handoff>今日交接 ›</a></div></div>
+    ${pick.length?taskLink(pick[0],true):''}</section>`
+  }
+  function decisionControl(kind,id){
+   const t=myTasks().find(x=>x.kind===kind&&x.ref===id&&Policy.unfinished(x));
+   if(t)return `<button class="btn ghost" type="button" data-open-task="${esc(t.id)}">${taskStatus[t.status]} ›</button>`;
+   return canAssign()?`<button type="button" class="btn ghost assign" data-assign-${kind}="${esc(id)}">交辦</button>`:''
+  }
+  function matchTask(t,k){return k==='all'||k==='live'&&Policy.unfinished(t)||k==='late'&&taskLate(t)||k==='finished'&&!Policy.unfinished(t)||t.status===k}
+  function taskFilters(tasks,s){
+   const filters=[['live','未結'],['late','逾期'],['blocked','需協助'],['review','待驗收'],['finished','已結束'],['all','全部']];
+   return `<div class="chipLine">${filters.map(([k,n])=>`<button aria-pressed="${s.filter===k}" data-task-filter="${k}">${n} ${tasks.filter(t=>matchTask(t,k)).length}</button>`).join('')}</div>`
+  }
+  function meetingModel(owner=''){
+   const {byId,planned:open,deals}=crmData(true),same=id=>!owner||Policy.person(id)===owner;
+   const filtered=open.filter(x=>same(byId.get(x.clientId)?.owner)),due=filtered.filter(x=>x.nextDate<=K.TODAY);
+   const won=deals.filter(x=>x.phase==='已成交'&&x.closeDate===K.TODAY&&same(byId.get(x.clientId)?.owner));
+   const tomorrow=K.iso(Date.parse(K.TODAY)+864e5),next=filtered.filter(x=>x.nextDate===tomorrow);
+   const tasks=myTasks().filter(t=>same(t.owner)),orders=activeOrders().filter(o=>same(o.owner));
+   const forms=db().forms.filter(f=>same(f.applicant)&&(isLead()||f.applicant===ui.session||f.steps.some(x=>x.who===ui.session)));
+   const waiting=forms.filter(f=>['ship','purchase'].includes(f.type)&&(f.status==='running'||f.status==='returned')).sort((a,b)=>Number(b.steps[b.cur]?.who===ui.session)-Number(a.steps[a.cur]?.who===ui.session)||a.createdAt.localeCompare(b.createdAt));
+   const contacts=db().activities.filter(a=>byId.has(a.clientId)&&(isLead()||a.by===ui.session)&&same(a.by)&&a.at.startsWith(K.TODAY)).sort((a,b)=>b.at.localeCompare(a.at));
+   const reports=Object.values(db().reports).filter(r=>(isLead()||r.empId===ui.session)&&same(r.empId)&&['submitted','returned'].includes(r.status));
+   return {byId,open:filtered,won,due,next,tomorrow,tasks,orders,forms,waiting,contacts,reports}
+  }
+  function agendaBox(title,n,body,id=''){
+   const order=id==='orderAgenda';
+   const tools=!id||!n?'':`<div class="agendaTools">
+    <input aria-label="搜尋${title}" id="${id}Find" type="search" placeholder="${order?'搜尋訂單、客戶或承辦人':'客戶、商機或報價編號'}">
+    ${order?`<select id="orderRange" aria-label="訂單範圍">
+      <option value="all">所有未結</option><option value="prior">舊月未結</option><option value="past">回報逾期</option><option value="review">訂單待驗收</option><option value="none">未排回報日</option>
+    </select>`:''}</div>`;
+   return `<section class="mBox" ${id?'id="'+id+'"':''}><div class="workTitle"><h2>${title}</h2><b>${n}</b></div>${tools}${body||'<div class="emptyLine">目前沒有待辦</div>'}
+    ${tools?'<p class="agendaEmpty" hidden>沒有符合的項目</p><button type="button" class="btn ghost agendaMore" hidden></button>':''}</section>`
+  }
+  function bindAgendaLists(s){
+   for(const id of ['orderAgenda','caseAgenda']){
+    const section=document.getElementById(id),q=document.getElementById(id+'Find');
+    if(!q)continue;
+    const range=$('#orderRange',section),more=$('.agendaMore',section);
+    const data=$$('.meetingRow',section).map(el=>({el,terms:Policy.norm(el.textContent+' '+(el.dataset.quote||''))}));
+    const state=s[id]||={term:'',range:'all',expanded:false};
+    q.value=state.term;if(range)range.value=state.range;
+    const apply=()=>{
+     const find=Policy.norm(q.value),all=!!find||state.expanded;let hits=0;
+     for(const {el,terms} of data){
+      const match=terms.includes(find)&&(!range||range.value==='all'||el.dataset.category?.split(' ').includes(range.value));
+      if(match)hits++;el.hidden=!match||!all&&hits>5
+     }
+     $('.workTitle b',section).textContent=hits===data.length?String(hits):hits+' / '+data.length;
+     $('.agendaEmpty',section).hidden=hits>0;
+     more.hidden=!!find||hits<=5;
+     more.textContent=state.expanded?'收合清單':'再看 '+Math.max(0,hits-5)+' 筆 ›'
+    };
+    more.onclick=()=>{state.expanded=!state.expanded;apply();if(!state.expanded)section.scrollIntoView({block:'start'})};
+    q.oninput=()=>{state.term=q.value;state.expanded=false;apply()};
+    if(range)range.onchange=()=>{state.range=range.value;state.expanded=false;apply()};
+    apply()
+   }
+  }
+  function sourceAnchor(kind,id){
+   const info=taskSource(kind,id);
+   if(!info.owner)return '';
+   if(kind==='deal')return `<a class="btn ghost" href="#/crm" data-case="${esc(id)}" data-case-client="${esc(info.client)}">${!isLead()&&info.open?'記錄聯絡':'查看商機'} ›</a>`;
+   return `<a class="btn ghost" href="#/${isLead()?'stock':'home'}" data-go-order="${esc(id)}">查看訂單 ›</a>`
+  }
+  function reportLink(r){
+   const href=isLead()?'approve':'weekly',who=esc(personName(r.empId));
+   const text=`第 ${Number(r.week)} 週 · ${who} · ${r.status==='returned'?'退回待補':'已送審'}`;
+   return role()==='data'?`<div class="meetingRow">${text}</div>`:`<a class="meetingRow" href="#/${href}" ${isLead()?'data-review-id="'+esc(r.empId+'|'+r.week)+'"':'data-returnweek="'+r.week+'"'}><b>${text}</b><span>查看 ›</span></a>`
+  }
+  function weekReturns(e){
+   const list=Object.values(db().reports).filter(r=>r.empId===e.id&&r.status==='returned').sort((a,b)=>a.week-b.week);
+   return list.length?`<section class="weekReturns">${list.map(reportLink).join('')}</section>`:''
+  }
+  function agendaPage(model){
+   const {tasks,orders,due,byId,waiting,reports}=model;
+   const priority=tasks.filter(t=>Policy.unfinished(t)&&(t.due.slice(0,10)<=K.TODAY||t.status!=='open'||!isLead()));
+   const cases=due.map(x=>{const c=byId.get(x.clientId);
+    return `<div class="meetingRow" data-quote="${esc(x.erpQuote)}"><span class="lineLead"><b>${x.careFrom?'成交回訪 · ':''}${esc(c.name)} · ${esc(x.title)}</b>
+    <span>${esc(personName(c.owner))} · ${money(x.amount)} · <strong class="${x.nextDate<K.TODAY?'hot':''}">${x.nextDate<K.TODAY?x.nextDate+' 逾期':'今天'}</strong></span>
+    <span>${esc(x.nextAction)}</span></span><div class="mActions">${sourceAnchor('deal',x.id)}${decisionControl('deal',x.id)}</div></div>`
+   }).join('');
+   const orderRows=orders.map(o=>`<div class="meetingRow" data-category="${o.month<K.TODAY.slice(0,7)?'prior ':''}${o.status==='待驗收'?'review':!o.follow?'none':o.follow<K.TODAY?'past':'active'}" ${o.month<K.TODAY.slice(0,7)?'data-prior-order':''}><span class="lineLead"><b>${esc(o.customer)} · ${esc(o.po)}</b>
+    <span>${esc(personName(o.owner))} · ${money(o.amount)} · ${esc(o.status)}</span>
+    <span class="${!o.follow||o.follow<=K.TODAY?'hot':''}">${o.month<K.TODAY.slice(0,7)?'舊月未結 · ':''}${o.status==='待驗收'?'請核對結案依據':o.follow?'回報日 '+esc(o.follow):'未安排回報日'} · 原交期 ${esc(o.due)}</span>
+    ${o.note?`<span>${esc(o.note)}</span>`:''}</span><div class="mActions">${sourceAnchor('order',o.id)}${decisionControl('order',o.id)}</div></div>`).join('');
+   const forms=waiting.map(f=>`<a class="meetingRow" href="#/bpm" data-meet-form="${esc(f.id)}"><span class="lineLead"><b>${esc(B.TPL[f.type]?.name||'表單')} · ${esc(f.no)}</b><span>${esc(B.who(f.applicant))} · ${esc(B.summary(f))}</span></span><b class="${B.overdue(f)||f.status==='returned'?'hot':''}">${f.status==='returned'?'退回待補':f.steps[f.cur]?.who===ui.session?'待我處理':esc(curStepText(f))} ›</b></a>`).join('');
+   return `${priority.length?agendaBox('今日交辦與待處理決議',priority.length,priority.map(t=>taskLink(t)).join('')):''}
+   <div class="agendaGrid"><div>${agendaBox('到期聯絡',due.length,cases,'caseAgenda')}${agendaBox('出貨與採購簽核',waiting.length,forms)}${agendaBox('週報待辦',reports.length,reports.map(reportLink).join(''))}</div>
+   <div>${agendaBox('未結訂單追蹤',orders.length,orderRows,'orderAgenda')}</div></div>`
+  }
+  function minuteTools(model){
+   const s=meetingState(),at=K.nowStamp().slice(11),kind=at<'11:00'?'晨會':at<'16:00'?'進度會議':'日終交接';
+   const records=(db().minutes||[]).filter(x=>!s.owner||x.scope===s.owner);
+   const scope=s.owner?personName(s.owner):'全體人員';
+   return `<details class="minuteBox" id="minuteSaveBox">
+    <summary>留存會議紀錄 · ${esc(scope)}</summary>
+    <form id="minuteSave">
+     <div class="mActions"><select name="kind" aria-label="會議類型">${['晨會','進度會議','日終交接'].map(n=>`<option ${n===kind?'selected':''}>${n}</option>`).join('')}</select>
+     <button type="submit" class="btn">確認留存</button></div>
+     <label>會議結論與出席人員（選填）<textarea rows="2" maxlength="1500" name="notes" placeholder="輸入補充重點，後續待辦請使用新增交辦"></textarea></label>
+     <p>保留此刻的交接內容，限主管查閱。定稿後不可覆寫。</p>
+     <div role="alert" class="errorMsg"></div><button type="button" class="btn ghost" id="recheckMinute" hidden>保留補充並更新清單</button>
+    </form>
+   </details>
+   <details id="minuteArchive" class="minuteBox"><summary>歷次會議紀錄 · ${records.length} 筆</summary>
+    <div class="mActions"><label>紀錄日期<input id="minuteDay" type="date" max="${K.TODAY}" value="${esc(s.minuteDay||'')}"></label><button class="btn ghost" id="minuteReset">最近紀錄</button></div>
+    <div id="archiveRows"></div>
+   </details>`
+  }
+  function bindMinutes(root,s){
+   const form=$('#minuteSave');if(!form||!canAssign())return;
+   let edited=false,working=false;
+   guard={dirty:()=>edited||working,flush:()=>false,msg:'會議補充尚未留存，確定放棄？'};
+   form.oninput=()=>edited=true;
+   const note=form.elements.namedItem('notes'),kind=form.elements.namedItem('kind');
+   const rows=$('#archiveRows'),day=$('#minuteDay'),archive=$('#minuteArchive');
+   const refreshRows=()=>{
+    s.minuteDay=day.value;
+    const entries=[...(db().minutes||[])].reverse().filter(m=>(!s.owner||m.scope===s.owner)&&(!day.value||m.at.startsWith(day.value)));
+    const view=day.value?entries:entries.slice(0,10);
+    rows.innerHTML=(view.length?'':'<p>沒有符合的會議紀錄</p>')+
+     (entries.length>view.length?'<p>先列最近十筆，指定日期可查更早紀錄。</p>':'')+
+     view.map(m=>`<details class="archiveEntry" id="minute-${esc(m.id)}"><summary>${esc(m.at.replace('T',' '))} · ${esc(m.kind)} · ${esc(m.scope?personName(m.scope):'全體')} · ${esc(personName(m.by))}</summary>
+     <div class="mActions"><button class="btn ghost" data-download-minute="${esc(m.id)}">下載這份紀錄</button></div>
+     <p class="minuteOriginal">${esc(m.notes)}${m.notes?'<br><br>':''}${esc(m.text)}</p>
+     ${m.tasks.length?`<h3>查看決議最新進度</h3>${m.tasks.map(key=>myTasks().find(t=>t.id===key)).filter(Boolean).map(t=>taskLink(t)).join('')}`:''}
+     </details>`).join('');
+    for(const b of $$('[data-download-minute]',rows))b.onclick=()=>{
+     const m=view.find(x=>x.id===b.dataset.downloadMinute);
+     download('會議紀錄_'+m.at.replace(':','')+'.txt',[m.kind+' · '+personName(m.by),m.notes,m.text].filter(Boolean).join('\r\n\r\n'),'text/plain')
+    };
+    for(const b of $$('[data-open-task]',rows))b.onclick=()=>{
+     if(!canLeave())return;guard=null;s.selected=b.dataset.openTask;render()
+    }
+   };
+   day.onchange=refreshRows;$('#minuteReset').onclick=()=>{day.value='';refreshRows()};refreshRows();
+   if(s.savedMinute){
+    const id=s.savedMinute;s.savedMinute='';archive.open=true;const row=document.getElementById('minute-'+id);if(row)row.open=true
+   }
+   if(s.minuteDraft){
+    kind.value=s.minuteDraft.kind;note.value=s.minuteDraft.notes;edited=true;s.minuteDraft=null;$('#minuteSaveBox').open=true
+   }
+   $('#recheckMinute').onclick=async()=>{
+    s.minuteDraft={kind:kind.value,notes:note.value};edited=false;$$('[data-touched]',form).forEach(x=>delete x.dataset.touched);
+    await K.Store.refresh();
+    if(form.isConnected)render();
+    toast('請核對最新內容後再留存')
+   };
+   form.onsubmit=async e=>{
+    e.preventDefault();if(working)return;
+    const draft={id:crypto.randomUUID(),at:K.nowStamp(),by:ui.session,kind:kind.value,scope:s.owner||'',notes:note.value.trim(),text:$('#handoff').innerText.trim(),version:K.Store.minuteVersion(),tasks:meetingModel(s.owner).tasks.filter(t=>Policy.unfinished(t)||t.history.some(e=>e.at.startsWith(K.TODAY))).map(t=>t.id)};
+    const err=$('.errorMsg',form);
+    if(!confirm('將目前的「'+draft.kind+'」留存給主管查閱。定稿後不可修改，確定留存？'))return;
+    working=true;form.inert=true;
+    try{
+     await K.Store.archiveMinute(draft);
+     edited=false;working=false;guard=null;
+     s.savedMinute=draft.id;s.minuteDay='';form.reset();$$('[data-touched]',form).forEach(x=>delete x.dataset.touched);
+     await K.Store.refresh();
+     if(form.isConnected)render();
+     toast('已留存會議紀錄')
+    }catch(e){err.textContent=e.message;$('#recheckMinute').hidden=false}
+    finally{working=false;form.inert=false}
+   }
+  }
+  function handoffPage(model){
+   const {byId,won,due,next,orders,tasks,contacts,forms,waiting,reports,tomorrow}=model;
+   const label=meetingState().owner?personName(meetingState().owner):isLead()?'全體人員':personName(ui.session);
+   const shipping=forms.filter(f=>f.type==='ship'&&f.status==='approved'&&f.closedAt?.startsWith(K.TODAY));
+   const lines=(title,rows)=>`<div class="summaryGroup"><h3>${esc(title)}　${rows.length}</h3>${rows.length?`<ul>${rows.map(r=>'<li>'+esc(r)+'</li>').join('')}</ul>`:'<p>無</p>'}</div>`;
+   const describe=x=>{const c=byId.get(x.clientId);return personName(c.owner)+' · '+c.name+' · '+x.title};
+   const schedule=x=>x.nextDate+(x.careFrom?' · 成交回訪':'')+' · '+describe(x)+'　'+x.nextAction;
+   const ongoing=tasks.filter(Policy.unfinished);
+   const logs=tasks.flatMap(t=>t.history.filter(e=>e.at.startsWith(K.TODAY)).map(e=>({t,e}))).sort((a,b)=>a.e.at.localeCompare(b.e.at));
+   const orderLogs=db().orders.filter(o=>(isLead()||o.owner===ui.session)&&(!meetingState().owner||o.owner===meetingState().owner))
+     .flatMap(o=>(o.history||[]).filter(e=>e.at?.startsWith(K.TODAY)).map(e=>e.at.slice(11)+' · '+personName(e.by)+' · '+o.po+' · '+e.status+'　'+e.note)).sort();
+   const decisions=logs.map(({t,e})=>e.at.slice(11)+' · '+personName(e.by)+' '+eventName[e.op]+' · '+t.title+'　'+taskSource(t.kind,t.ref).name+' · '+personName(e.owner)+' 於 '+e.due.replace('T',' ')+' 前'+(e.note?'　'+e.note:''));
+   const events=contacts.map(a=>a.at.slice(11)+' · '+personName(a.by)+' · '+byId.get(a.clientId).name+' · '+(db().deals.find(x=>x.id===a.dealId)?.title||a.kind)+'　'+a.summary);
+   return `<section class="mBox"><div class="minuteTools"><button class="btn" id="minuteDownload">下載會議紀錄</button><button class="btn ghost" id="minuteCopy">複製文字</button><button class="btn ghost" id="minutePrint">列印</button></div>
+   ${canAssign()?minuteTools(model):''}
+   <article id="handoff"><div class="meetingTitle"><h2>${esc(label)} · 會議與交接</h2><span>臺北時間 ${K.nowStamp().replace('T',' ')}</span></div>
+   <p class="hintLine">聯絡 ${contacts.length} 次　成交 ${won.length} 件 · ${money(sumAmount(won))}　已完成出貨流程 ${shipping.length} 筆</p>
+   ${lines('交接中的決議',ongoing.map(t=>(taskLate(t)?'逾期 · ':'')+taskStatus[t.status]+' · '+personName(t.owner)+' · '+t.due.replace('T',' ')+' · '+t.title+'　'+taskSource(t.kind,t.ref).name+'　'+t.history.at(-1).note))}
+   ${lines('今日決議與回報',decisions)}
+   ${lines('今天仍到期或逾期的聯絡',due.map(schedule))}
+   ${lines('明日聯絡 '+tomorrow,next.map(schedule))}
+   ${lines('今日聯絡結果',events)}
+   ${lines('今日成交，未稅新台幣',won.map(x=>describe(x)+' · '+x.po+' · '+money(x.amount)))}
+   ${lines('出貨流程完成，依倉庫登錄',shipping.map(f=>f.no+' · '+B.summary(f)+' · '+money(f.values.amount)+'　'+(f.log.at(-1)?.comment||'')))}
+   ${lines('今天的訂單回報',orderLogs)}
+   ${lines('跨月及本月未結追蹤',orders.map(o=>personName(o.owner)+' · '+o.customer+' · '+o.po+' · '+o.status+' · '+(o.follow?'回報 '+o.follow:o.status==='待驗收'?'待確認':'未排回報')+'　'+o.note))}
+   ${lines('出貨及採購待處理',waiting.map(f=>f.no+' · '+B.who(f.applicant)+' · '+B.summary(f)+' · '+(f.status==='returned'?'退回　'+(f.log.at(-1)?.comment||''):curStepText(f))))}
+   ${lines('週報追蹤',reports.map(r=>personName(r.empId)+' · 第 '+r.week+' 週 · '+(r.status==='returned'?'退回待補':'待審核')))}
+   </article></section>`
+  }
+  const staffOptions=(owner,all=false)=>db().employees.filter(e=>all||Policy.inOffice(e,K.TODAY)).map(e=>`<option value="${esc(e.id)}" ${owner===e.id?'selected':''}>${esc(e.name)} · ${esc(e.id)}</option>`).join('');
+  function pickDue(previous){
+   const time=K.nowStamp().slice(11),tomorrow=K.iso(Date.parse(K.TODAY)+864e5);
+   const value=previous||(time<'11:00'?K.TODAY+'T12:00':time<'16:00'?K.TODAY+'T17:00':tomorrow+'T10:00');
+   return `<label>截止日<input required name="dueDate" type="date" min="${K.TODAY}" value="${esc(value.slice(0,10))}"></label>
+   <label>截止時間<input type="time" required name="dueTime" value="${esc(value.slice(11))}"></label>
+   <div class="mActions wide">${[[K.TODAY+'T12:00','中午'],[K.TODAY+'T17:00','今天 17:00'],[tomorrow+'T10:00','明早 10:00']].filter(([d])=>d>K.nowStamp()).map(([d,n])=>`<button type="button" class="btn ghost" data-pick-due="${d}">${n}</button>`).join('')}</div>`
+  }
+  function assignPanel(s){
+   const {kind,ref}=s.create,src=taskSource(kind,ref);
+   const owner=src.owner||s.owner;
+   return `<section class="mBox decision"><div class="meetingTitle"><h2>新增交辦</h2><button type="button" data-meet-back class="btn ghost">返回</button></div>
+    <p class="hintLine">${esc(src.name)}</p>
+    <form id="meetCreate" class="decisionGrid">
+     <label class="wide">要完成的事與驗收條件<input name="title" maxlength="200" required placeholder="例如，確認數量並附客戶回函編號" value="${esc(src.lead||'')}"></label>
+     <label class="wide">負責人<select name="owner" required ${src.owner?'disabled':''}><option value="">選擇一位負責人</option>${staffOptions(owner)}</select></label>
+     ${pickDue()}
+     <label class="wide">補充說明（選填）<textarea name="note" rows="2" maxlength="1500" placeholder="例如，承諾交期有風險時請先回報"></textarea></label>
+     <div class="wide errorMsg" role="alert"></div><div class="mActions wide"><button class="btn" type="submit">確認交辦</button><button type="button" data-meet-back class="btn ghost">取消</button></div>
+    </form></section>`
+  }
+  function awaitingOrder(t){
+   if(t?.kind!=='order'||t.status!=='review'||!canAssign()||t.owner===Policy.person(ui.session))return;
+   const o=db().orders.find(o=>o.id===t.ref);
+   if(o?.status==='待驗收'&&t.history.at(-1)?.orderReceipt===o.history?.length&&o.note===t.history.at(-1)?.note)return o
+  }
+  function decisionPage(t){
+   const source=taskSource(t.kind,t.ref),mine=t.owner===Policy.person(ui.session),boss=canAssign(),open=Policy.unfinished(t);
+   const command=(op,label,primary=false)=>`<button class="btn ${primary?'':'ghost'}" type="button" data-command="${op}">${label}</button>`;
+   const controls=(mine&&t.status!=='review'?command('report','送主管驗收',true)+command('progress','更新進度')+command('block','需要協助'):'')+
+    (boss?((t.status==='review'&&!mine?command('close','驗收結案',true):'')+command('return',t.status==='review'?'退回補充':'回覆負責人',t.status==='blocked')):'');
+   return `<div class="decisionLayout"><section class="mBox decision">
+    <div class="meetingTitle"><b class="workState ${taskLate(t)?'red':''}">${taskLate(t)?'逾期 · ':''}${taskStatus[t.status]}</b><button type="button" class="btn ghost" data-meet-back>返回清單</button></div>
+    <h2>${esc(t.title)}</h2><p>${esc(source.name)}</p>
+    <div class="hintLine">${esc(personName(t.owner))} · ${esc(taskDate(t.due))} 前</div>
+    <div class="mActions">${sourceAnchor(t.kind,t.ref)}</div>
+    ${t.history.at(-1).note?`<p class="lastReply"><b>${esc(personName(t.history.at(-1).by))} · ${eventName[t.history.at(-1).op]}</b><br>${esc(t.history.at(-1).note)}</p>`:''}
+    ${open&&controls?`<div id="decisionEdit">
+     <label>${mine?'進度、結果或需要的協助':'回覆或調整原因'}<textarea id="taskNote" maxlength="1500" rows="3" placeholder="${!mine&&t.status==='review'?'驗收通過可免填，退回請說明缺少什麼':'請寫明結果、下一步或阻礙'}"></textarea></label>
+     ${awaitingOrder(t)?`<label class="reportPick"><input type="checkbox" id="closeOrderAlso">驗收通過時，同時結束訂單追蹤 ${esc(awaitingOrder(t).po)}</label>`:''}
+     <div class="errorMsg" role="alert"></div><div class="mActions">${controls}</div>
+     ${boss?`<details id="adjustTask"><summary>調整交辦或取消</summary><div class="decisionGrid">
+      ${t.status!=='review'?`${t.kind==='other'?`<label class="wide">負責人<select name="owner">${staffOptions(t.owner)}</select></label>`:'<p class="wide">關聯案件由原負責人接手。換人前請先取消交辦並移交原案。</p>'}
+       ${pickDue(t.due)}<div class="wide">${command('revise','儲存調整')}</div>`:''}
+       <div class="wide">${command('cancel','取消交辦')}</div></div></details>`:''}
+    </div>`:open&&mine?'<p>已送主管驗收，請留意退補通知。</p>':''}
+   </section><section class="mBox"><h2>決議歷程</h2>${[...t.history].reverse().map(e=>`<div class="decisionEvent">
+    <b>${esc(personName(e.by))} · ${esc(eventName[e.op])}</b><span>${esc(e.at.replace('T',' '))}${e.activity?' · 來自聯絡紀錄':''}</span>
+    ${['create','revise'].includes(e.op)?`<span>${esc(personName(e.owner))} · ${esc(e.due.replace('T',' '))} 前</span>`:''}
+    ${e.note?`<p>${esc(e.note)}</p>`:''}</div>`).join('')}</section></div>`
+  }
+  function meetingBoard(){
+   const s=meetingState(),t=myTasks().find(t=>t.id===s.selected);
+   const model=meetingModel(s.owner),{tasks,due,orders,waiting}=model;
+   const live=tasks.filter(Policy.unfinished),urgent=live.filter(taskLate);
+   const detail=t||s.create&&canAssign();
+   const tabs=[['agenda','會議議程'],['track','決議追蹤'],['handoff','今日交接']];
+   const rows=tasks.filter(t=>matchTask(t,s.filter));
+   const tracking=`<section class="mBox"><div class="meetingTitle"><h2>決議追蹤</h2><input type="search" id="taskSearch" aria-label="搜尋決議或歷程" placeholder="搜尋決議、案件或回覆" value="${esc(s.query)}"></div>
+     ${taskFilters(tasks,s)}
+     ${rows.map(t=>`<div data-task-key="${esc(t.id)}">${taskLink(t)}</div>`).join('')}
+     <p id="noMatch" class="emptyLine">沒有符合條件的決議</p></section>`;
+   return `<div id="meetingBoard">
+    <header class="page-head"><div class="dayHead"><h1>${isLead()?'會議管理':'交辦與交接'}</h1><span>${K.TODAY.replaceAll('-','/')}</span></div>
+    ${detail?'':`<div class="mActions">${isLead()?`<select id="meetOwner" aria-label="依負責人篩選"><option value="">全體人員</option>${staffOptions(s.owner,true)}</select>`:''}${canAssign()?'<button class="btn" id="meetNew">＋ 新增交辦</button>':''}</div>`}</header>
+    ${detail?(t?decisionPage(t):assignPanel(s)):`<nav class="meetingTabs" aria-label="會議流程">${tabs.map(([key,title])=>`<button type="button" data-meet-tab="${key}" aria-pressed="${s.tab===key}">${title}</button>`).join('')}</nav>
+     ${s.tab==='agenda'?`<div class="agendaSummary"><a href="#/meeting" data-scroll-agenda="caseAgenda">到期聯絡 <b>${due.length}</b> ›</a><a href="#/meeting" data-scroll-agenda="orderAgenda">未結訂單 <b>${orders.length}</b> ›</a><a href="#/meeting" data-meet-filter="live">未結決議 <b>${live.length}</b> ›</a><a href="#/meeting" data-meet-filter="late" class="${urgent.length?'attention':''}">逾期決議 <b>${urgent.length}</b> ›</a></div>${agendaPage(model)}`:s.tab==='track'?tracking:handoffPage(model)}`}
+   </div>`
+  }
+  function meetingPulse(root,v){
+   if(['home','dashboard','meeting'].includes(v))return;
+   const queue=myTasks().filter(t=>Policy.unfinished(t)&&(canAssign()&&['blocked','review'].includes(t.status)||t.owner===Policy.person(ui.session)&&t.status==='open'||taskLate(t)));
+   if(!queue.length)return;
+   const t=queue[0],text=queue.length===1?(t.status==='review'?'待驗收':t.status==='blocked'?'需協助':taskLate(t)?'交辦逾期':'交辦待回報')+' · '+t.title:'會議待處理 '+queue.length+' 件';
+   const b=document.createElement('button');b.type='button';b.className='meetingPulse';
+   if(queue.length===1)b.dataset.openTask=t.id;else b.dataset.meetFilter='live';
+   b.textContent=text+' ›';root.prepend(b);
+  }
+  function bindMeeting(root,v){
+   meetingPulse(root,v);
+   const on=(q,fn)=>$$(q,root).forEach(el=>el.addEventListener('click',e=>fn(el,e)));
+   const s=meetingState(),selected=myTasks().find(t=>t.id===s.selected);
+   let edited=false;
+   const visit=patch=>{
+    if(!canLeave())return;
+    guard=null;
+    if(v!=='meeting')ui.meeting={tab:'agenda',owner:'',filter:'live',query:'',selected:'',create:null};
+    Object.assign(meetingState(),{create:null,selected:''},patch);
+    if(v==='meeting')render();else location.hash='#/meeting'
+   };
+   on('[data-meet-home]',(b,e)=>{e.preventDefault();visit({tab:'agenda'})});
+   on('[data-meet-tab]',b=>visit({tab:b.dataset.meetTab}));
+   on('[data-handoff]',(b,e)=>{e.preventDefault();visit({tab:'handoff'})});
+   on('[data-meet-back]',()=>visit({}));
+   on('[data-meet-filter]',(b,e)=>{e.preventDefault();visit({tab:'track',filter:b.dataset.meetFilter,query:''})});
+   on('[data-task-filter]',b=>visit({filter:b.dataset.taskFilter}));
+   on('[data-open-task]',b=>visit({selected:b.dataset.openTask}));
+   on('[data-order-list]',(b,e)=>{e.preventDefault();ui.orderJump=true;visit({tab:'agenda',orderAgenda:{range:b.dataset.orderList,term:'',expanded:false}})});
+   on('[data-scroll-agenda]',(b,e)=>{
+    e.preventDefault();const id=b.dataset.scrollAgenda;
+    const q=document.getElementById(id+'Find');if(q){q.value='';q.oninput();if(id==='orderAgenda'){$('#orderRange').value='all';$('#orderRange').onchange()}}
+    document.getElementById(id)?.scrollIntoView({block:'start'})
+   });
+   on('[data-returnweek]',b=>{ui.weeklyWeek=Number(b.dataset.returnweek)});
+   on('[data-review-id]',b=>{ui.approveOpen=b.dataset.reviewId;ui.showReturned=true;ui.scrollReview=true});
+   on('[data-case]',b=>{ui.crm=null;const x=db().deals.find(x=>x.id===b.dataset.case);Object.assign(crmState(),{client:b.dataset.caseClient,highlight:b.dataset.case,link:!isLead()&&x&&(Policy.openDeal(x)||Policy.care(db(),x))?x.id:''})});
+   on('[data-go-order]',b=>{const o=db().orders.find(x=>x.id===b.dataset.goOrder);if(o){ui.stockMonth=o.month;ui.focusOrder=o.id}});
+   on('[data-meet-form]',b=>{const f=formById(b.dataset.meetForm);Object.assign(ui,{bpmTab:f?.applicant===ui.session?'mine':f?.steps[f.cur]?.who===ui.session?'todo':isLead()?'all':'todo',bpmNew:null,bpmOpen:f?.id,bpmEdit:null,bpmPrefill:null,backToClient:false})});
+   if(v==='home'&&ui.focusOrder){
+    const target=document.getElementById('item-'+ui.focusOrder);ui.focusOrder=null;
+    if(target){target.open=true;requestAnimationFrame(()=>target.scrollIntoView({block:'center'}))}
+   }
+   if(v==='approve'&&ui.scrollReview){ui.scrollReview=false;const row=$$('[data-toggle]',root).find(a=>a.dataset.toggle===ui.approveOpen)||$('#searchReview');requestAnimationFrame(()=>row?.scrollIntoView({block:'center'}))}
+   on('[data-assign-deal]',b=>visit({create:{kind:'deal',ref:b.dataset.assignDeal}}));
+   on('[data-assign-order]',b=>visit({create:{kind:'order',ref:b.dataset.assignOrder}}));
+   if(v!=='meeting')return;
+   bindAgendaLists(s);
+   if(ui.orderJump){ui.orderJump=false;requestAnimationFrame(()=>$('#orderAgenda')?.scrollIntoView({block:'start'}))}
+   const owner=$('#meetOwner');
+   if(owner)owner.onchange=()=>visit({owner:owner.value,caseAgenda:null,orderAgenda:null});
+   on('#meetNew',()=>visit({create:{kind:'other',ref:''}}));
+   const search=$('#taskSearch');
+   if(search){
+    const keys=new Map(myTasks().map(t=>[t.id,Policy.norm([t.title,personName(t.owner),taskSource(t.kind,t.ref).name,...t.history.map(e=>e.note)].join('|'))]));
+    const filter=()=>{
+     s.query=search.value;let hits=0;
+     for(const el of $$('[data-task-key]',root)){el.hidden=!keys.get(el.dataset.taskKey)?.includes(Policy.norm(s.query));if(!el.hidden)hits++}
+     $('#noMatch').hidden=hits>0
+    };
+    search.oninput=filter;filter()
+   }
+   const handoff=$('#handoff');
+   if(handoff){
+    bindMinutes(root,s);
+    const minutes=()=>handoff.innerText.trim().replaceAll('\n','\r\n');
+    on('#minuteDownload',()=>download('會議交接_'+K.TODAY+'.txt',minutes(),'text/plain'));
+    on('#minutePrint',()=>window.print());
+    on('#minuteCopy',async()=>{try{await navigator.clipboard.writeText(minutes());toast('已複製目前範圍的交接紀錄')}catch{toast('未取得剪貼簿權限，請下載紀錄','err')}})
+   }
+   const form=$('#meetCreate')||$('#decisionEdit');
+   if(!form)return;
+   guard={dirty:()=>edited,flush:()=>false,msg:'這筆會議記錄尚未儲存，確定放棄？'};
+   form.oninput=()=>edited=true;
+   const el=k=>$('[name="'+k+'"]',form);
+   on('[data-pick-due]',b=>{const d=b.dataset.pickDue;el('dueTime').value=d.slice(11);el('dueDate').value=d.slice(0,10);edited=true});
+   let saving=false;
+   const commit=async op=>{
+    if(saving)return;
+    const now=K.nowStamp(),change=['create','revise'].includes(op),src=s.create;
+    const note=(selected?$('#taskNote'):el('note')).value.trim(),err=$('.errorMsg',form);
+    err.textContent='';
+    try{
+     const input={op,note};
+     if(change)Object.assign(input,{owner:el('owner')?.value||selected?.owner,due:el('dueDate').value+'T'+el('dueTime').value});
+     if(!selected)Object.assign(input,{id:crypto.randomUUID(),...src,title:el('title').value});
+     const t=Policy.nextTask(selected,input,ui.session,db(),now);
+     const order=op==='close'&&$('#closeOrderAlso:checked')&&awaitingOrder(selected);
+     if(['close','cancel'].includes(op)&&!confirm((op==='close'?'確認已達驗收條件，結束':'確定要取消')+'「'+t.title+'」'+(order?'，同時結束訂單 '+order.po+' 的追蹤':'')+'？'))return;
+     if(order)Object.assign(order,Policy.nextOrder(order,{status:'已結案',note:note||'主管已驗收交辦 · '+t.title},ui.session,now));
+     saving=true;form.inert=true;
+     if(selected)Object.assign(selected,t);else db().commitments.push(t);
+     if(saveOk(op==='create'?'已交辦給 '+personName(t.owner):'已記錄'+eventName[op])&&await K.Store.flush()){
+      edited=false;form.inert=false;
+      visit({selected:'',tab:'track',filter:Policy.unfinished(t)?'live':'finished',query:'',owner:s.owner&&t.owner!==s.owner?'':s.owner})
+     }
+    }catch(e){err.textContent=e.message;err.scrollIntoView({block:'center'});if(selected&&!note)$('#taskNote').focus({preventScroll:true})}
+    finally{saving=false;if(form.isConnected)form.inert=false}
+   };
+   if(s.create)form.onsubmit=e=>{e.preventDefault();commit('create')};
+   on('[data-command]',b=>commit(b.dataset.command))
+  }
+
+
   $('#logout').onclick = async () => {
     if (!canLeave()) return;
     if(!await K.Store.flush())return toast('有未儲存的修改，請先保留輸入','err');
@@ -4981,7 +5999,7 @@ addEventListener('beforeunload',e=>{if(inflight){e.preventDefault();e.returnValu
     safeReplaceState(null, '', location.pathname + location.search);
   };
   let lastHash = location.hash;
-  window.addEventListener('hashchange', () => { if (render()) lastHash = location.hash; else safeReplaceState(null, '', lastHash || location.pathname); });
+  window.addEventListener('hashchange', () => { if(document.getElementById('renewForm')){safeReplaceState(null,'',lastHash||location.pathname);return} if (render()) lastHash = location.hash; else {safeReplaceState(null, '', lastHash || location.pathname);$('#pageList').value=currentView()} });
   window.addEventListener('beforeunload', ev => {
     if ((guard && guard.dirty() && !guard.flush()) || (K.Store.hasPending())) { ev.preventDefault(); ev.returnValue = ''; }
   });
